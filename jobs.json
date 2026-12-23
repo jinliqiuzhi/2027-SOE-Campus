@@ -1,7 +1,2200 @@
 {
-  "updated": "2026-12-22",
-  "from": "2026-11-23",
+  "updated": "2026-12-23",
+  "from": "2026-11-24",
   "jobs": [
+    {
+      "id": 1221407,
+      "title": "创新药药化研究(J13347)",
+      "company": "上海实业控股",
+      "brand": "上海实业控股",
+      "company_logo_url": null,
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://siic.zhiye.com/campus/detail?jobAdId=3c162990-971a-4bd1-a4e0-fc0c9e7d7b84",
+      "status": "open",
+      "cities": [
+        "常州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "常州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "医药研发",
+      "education_min": "phd",
+      "years_min": null,
+      "years_max": null,
+      "industries": [],
+      "majors": [
+        "药物化学"
+      ],
+      "graduation_requirement": "应届毕业生",
+      "major_requirement": "药物化学、有机化学等相关专业，博士研究生学历。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "小分子药物化学基础",
+        "先导化合物发现与优化",
+        "构效关系分析",
+        "合成路线设计",
+        "成药性优化策略",
+        "常用药物化学设计方法",
+        "ADME / PK",
+        "分子优化判断",
+        "英文文献阅读",
+        "专利检索",
+        "竞品分析",
+        "信息整合能力",
+        "项目调研",
+        "技术分析"
+      ],
+      "posted_at": "2026-12-22T17:00:07.690850",
+      "first_seen_at": "2026-12-22T22:18:37.689719",
+      "last_seen_at": "2026-12-22T22:20:00.333119"
+    },
+    {
+      "id": 1221350,
+      "title": "创新药药化研究(J13347)",
+      "company": "上海实业环境",
+      "brand": "上海实业环境",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1ntqFW1h4bUt2vxCvt3sst5Q.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://siic.zhiye.com/campus/detail?jobAdId=3c162990-971a-4bd1-a4e0-fc0c9e7d7b84",
+      "status": "open",
+      "cities": [
+        "常州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "常州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "药物合成",
+      "education_min": "phd",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "药物化学"
+      ],
+      "graduation_requirement": "应届毕业生",
+      "major_requirement": "药物化学、有机化学等相关专业，博士研究生学历。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 15000,
+      "salary_max": 25000,
+      "skills": [
+        "小分子药物化学基础",
+        "先导化合物发现与优化",
+        "构效关系分析",
+        "合成路线设计",
+        "成药性优化策略",
+        "常用药物化学设计方法",
+        "分子优化判断",
+        "英文文献阅读",
+        "专利检索",
+        "竞品分析",
+        "信息整合能力",
+        "项目调研",
+        "技术分析"
+      ],
+      "posted_at": "2026-12-22T17:00:07.690850",
+      "first_seen_at": "2026-12-22T22:00:31.361344",
+      "last_seen_at": "2026-12-22T22:01:39.682570"
+    },
+    {
+      "id": 1221400,
+      "title": "创新药药化研究(J13347)",
+      "company": "上海医药",
+      "brand": "上海医药",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/22RzU723hFKQ4bgARP2LldBT.png",
+      "company_tags": [
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://sph.zhiye.com/campus/detail?jobAdId=a52e8c98-8d57-4b02-9b0c-a91ab5609fd8",
+      "status": "open",
+      "cities": [
+        "常州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "常州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "生物医药",
+      "category_l3": "药物合成",
+      "education_min": "phd",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "药物化学"
+      ],
+      "graduation_requirement": "应届毕业生",
+      "major_requirement": "药物化学、有机化学等相关专业，博士研究生学历。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "小分子药物化学基础",
+        "先导化合物发现与优化",
+        "构效关系分析",
+        "合成路线设计",
+        "成药性优化策略",
+        "常用药物化学设计方法",
+        "分子优化判断",
+        "英文文献阅读",
+        "专利检索",
+        "竞品分析",
+        "信息整合能力"
+      ],
+      "posted_at": "2026-12-22T09:46:59",
+      "first_seen_at": "2026-12-22T22:14:29.431630",
+      "last_seen_at": "2026-12-22T22:15:29.494653"
+    },
+    {
+      "id": 1220141,
+      "title": "【2026校招】会展客户专员-北京",
+      "company": "中青博联整合营销顾问股份有限公司",
+      "brand": "中青博联整合营销顾问",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/on5F32oTgPo3iUyrJ29amJa.ico",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232560780795447655",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "市场/公关/广告",
+      "subcategory": "市场营销",
+      "category_l3": "会务/会展执行",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "传媒/文娱"
+      ],
+      "majors": [
+        "会展",
+        "工商管理",
+        "市场营销",
+        "旅游管理"
+      ],
+      "graduation_requirement": "【2026校招】会展客户专员-北京\n本科应届毕业生，专业不限。",
+      "major_requirement": "本科应届毕业生，专业不限。会展、旅游管理、工商管理、市场营销、外语类相关专业优先（其它专业学生如对M.I.C.E行业有兴趣亦可）",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2026
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 5000,
+      "salary_max": 7000,
+      "skills": [
+        "CET4级（含）以上",
+        "英文听、说、读、写、译能力",
+        "办公软件及设备",
+        "excel函数功能"
+      ],
+      "posted_at": "2026-12-22T08:43:39",
+      "first_seen_at": "2026-12-22T19:29:18.922309",
+      "last_seen_at": "2026-12-22T19:30:23.030170"
+    },
+    {
+      "id": 1219964,
+      "title": "【2026校招】会展客户专员-北京",
+      "company": "中青博联整合营销顾问股份有限公司",
+      "brand": "中青博联整合营销顾问",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/on5F32oTgPo3iUyrJ29amJa.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232560780795447655",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "市场/公关/广告",
+      "subcategory": "市场营销",
+      "category_l3": "会务/会展执行",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "传媒/文娱"
+      ],
+      "majors": [
+        "会展",
+        "工商管理",
+        "市场营销",
+        "旅游管理"
+      ],
+      "graduation_requirement": "【2026校招】会展客户专员-北京\n本科应届毕业生，专业不限。",
+      "major_requirement": "本科应届毕业生，专业不限。会展、旅游管理、工商管理、市场营销、外语类相关专业优先（其它专业学生如对M.I.C.E行业有兴趣亦可）",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2026
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 5000,
+      "salary_max": 7000,
+      "skills": [
+        "CET4级（含）以上",
+        "英文听、说、读、写、译能力",
+        "沟通和协调能力",
+        "发现问题的敏锐洞察力及问题处理应变能力",
+        "办公软件及设备",
+        "excel函数功能"
+      ],
+      "posted_at": "2026-12-22T08:43:39",
+      "first_seen_at": "2026-12-22T19:19:51.901227",
+      "last_seen_at": "2026-12-22T19:41:22.002436"
+    },
+    {
+      "id": 1220572,
+      "title": "综合管理岗",
+      "company": "航天新长征大道科技有限公司",
+      "brand": "航天新长征大道科技",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=232558629453039760",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "人力/财务/行政",
+      "subcategory": "行政",
+      "category_l3": "企业党建",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": "2026或2027 届应届毕业生，硕士学历，专业不限。",
+      "major_requirement": "专业不限",
+      "major_status": "unrestricted",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2026,
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "党的基本理论、方针政策",
+        "沟通协调",
+        "活动策划",
+        "组织执行能力",
+        "文字功底",
+        "中共党员（含预备党员）"
+      ],
+      "posted_at": "2026-12-22T08:22:25",
+      "first_seen_at": "2026-12-22T20:19:18.657750",
+      "last_seen_at": "2026-12-22T20:20:18.433648"
+    },
+    {
+      "id": 1221489,
+      "title": "天津象屿铝业-人力资源岗(J18161)",
+      "company": "天津象屿铝业",
+      "brand": "天津象屿铝业",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2kKLz7GAtWp2whNcD3RSnLY.png",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://xiangyu.zhiye.com/campus/detail?jobAdId=f1e1f3fe-8eea-49fe-aad9-45ccecc499fd",
+      "status": "open",
+      "cities": [
+        "天津"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "天津",
+          "city": "天津"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "人力/财务/行政",
+      "subcategory": "人力资源",
+      "category_l3": "人力资源专员/助理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "工商管理",
+        "人力资源管理"
+      ],
+      "graduation_requirement": "2027应届毕业生，本科及以上学历",
+      "major_requirement": "人力资源、工商管理、劳动保障等专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届毕业生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-22T08:00:30",
+      "first_seen_at": "2026-12-22T22:38:22.334704",
+      "last_seen_at": "2026-12-22T22:39:15.580627"
+    },
+    {
+      "id": 1219696,
+      "title": "物流体系-仓储管理专员",
+      "company": "北方华创科技集团股份有限公司",
+      "brand": "北方华创",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4e0o6Y39T3GhORK8p2aP2t2.png",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://career.naura.com/campus/detail?jobAdId=50c32739-cace-4948-974d-7de9699978f1",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "仓储",
+      "category_l3": "仓库管理员",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [
+        "物流管理",
+        "物流工程",
+        "采购管理",
+        "供应链管理"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "采购管理、物流管理、物流工程、供应链管理或相近专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Excel",
+        "WMS/TMS"
+      ],
+      "posted_at": "2026-12-22T07:29:29",
+      "first_seen_at": "2026-12-22T19:07:40.041383",
+      "last_seen_at": "2026-12-22T19:08:31.989542"
+    },
+    {
+      "id": 1219681,
+      "title": "财务会计",
+      "company": "北京环境特性研究所",
+      "brand": "北京环境特性研究所",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232552996620208273",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "人力/财务/行政",
+      "subcategory": "财务",
+      "category_l3": "会计",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [],
+      "graduation_requirement": "应届生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 20000,
+      "salary_max": 25000,
+      "skills": [],
+      "posted_at": "2026-12-22T07:26:13",
+      "first_seen_at": "2026-12-22T19:07:02.115617",
+      "last_seen_at": "2026-12-22T20:03:18.622353"
+    },
+    {
+      "id": 1219682,
+      "title": "安全生产管理",
+      "company": "北京环境特性研究所",
+      "brand": "北京环境特性研究所",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232552680805894279",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "环保",
+      "category_l3": "EHS工程师",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "通信",
+        "半导体/电子"
+      ],
+      "majors": [],
+      "graduation_requirement": "应届生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 20000,
+      "salary_max": 25000,
+      "skills": [],
+      "posted_at": "2026-12-22T07:22:59",
+      "first_seen_at": "2026-12-22T19:07:02.115617",
+      "last_seen_at": "2026-12-22T20:03:12.770263"
+    },
+    {
+      "id": 1220086,
+      "title": "审计岗",
+      "company": "中国国际医药卫生有限公司",
+      "brand": "中国国际医药卫生",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=232550761425275028",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "人力/财务/行政",
+      "subcategory": "财务",
+      "category_l3": "审计",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "经济学",
+        "会计学",
+        "财务管理",
+        "审计学"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "审计、经济学、会计学、财务管理等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英语CET-6及以上",
+        "常用office办公软件",
+        "财务软件操作"
+      ],
+      "posted_at": "2026-12-22T07:03:21",
+      "first_seen_at": "2026-12-22T19:25:27.102153",
+      "last_seen_at": "2026-12-22T19:26:21.630532"
+    },
+    {
+      "id": 1220026,
+      "title": "审计岗",
+      "company": "中国国际医药卫生有限公司",
+      "brand": "中国国际医药卫生",
+      "company_logo_url": null,
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=232550761425275028",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "人力/财务/行政",
+      "subcategory": "财务",
+      "category_l3": "审计",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "经济学",
+        "会计学",
+        "财务管理",
+        "审计学"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "审计、经济学、会计学、财务管理等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英语CET-6及以上",
+        "常用office办公软件",
+        "财务软件操作"
+      ],
+      "posted_at": "2026-12-22T07:03:21",
+      "first_seen_at": "2026-12-22T19:22:15.872487",
+      "last_seen_at": "2026-12-22T19:23:26.533201"
+    },
+    {
+      "id": 1221409,
+      "title": "校招-血管与肿瘤介入科医生岗(J10296)",
+      "company": "首颐医疗",
+      "brand": "首颐医疗",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/PmItOn6iWX4rE9nm2jtdwS.ico",
+      "company_tags": [
+        "unicorn"
+      ],
+      "url": "https://syhci.zhiye.com/campus/detail?jobAdId=e709dec7-b25a-4c5f-b6f0-b00419e4de18",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "医疗健康",
+      "subcategory": "医生/医技",
+      "category_l3": "放射科医生",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "医药/医疗"
+      ],
+      "majors": [
+        "临床医学",
+        "医学影像学"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "临床医学，医学影像及相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-22T06:48:21",
+      "first_seen_at": "2026-12-22T22:18:50.059884",
+      "last_seen_at": "2026-12-22T22:20:11.560626"
+    },
+    {
+      "id": 1220135,
+      "title": "人力资源管理",
+      "company": "株洲硬质合金集团有限公司",
+      "brand": "株洲硬质合金集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1Fzgtz3Y5gk1ManCy2tZnGx.png",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232548097572472967",
+      "status": "open",
+      "cities": [
+        "株洲"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖南",
+          "city": "株洲"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "人力/财务/行政",
+      "subcategory": "人力资源",
+      "category_l3": "人力资源专员/助理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [],
+      "graduation_requirement": "应届生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 6000,
+      "salary_max": 7000,
+      "skills": [],
+      "posted_at": "2026-12-22T06:37:47",
+      "first_seen_at": "2026-12-22T19:29:06.612169",
+      "last_seen_at": "2026-12-22T19:30:21.039594"
+    },
+    {
+      "id": 1220394,
+      "title": "业务架构师（储备）【2027校园招聘】",
+      "company": "中国一汽",
+      "brand": "中国一汽",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/a0k6r3i5Ohr33x1vE2NiulI.png",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://faw-zhaopin.hotjob.cn/SU62d7ff10bef57c58929dbfdb/mc/position/detail?postId=6b2a1850fb4887e02180e9f2&recruitType=1",
+      "status": "open",
+      "cities": [
+        "长春"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "吉林",
+          "city": "长春"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "项目管理",
+      "category_l3": "实施顾问",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "汽车"
+      ],
+      "majors": [
+        "统计学",
+        "数据科学",
+        "计算机科学与技术",
+        "软件工程",
+        "信息管理与信息系统",
+        "人力资源管理",
+        "工业工程"
+      ],
+      "graduation_requirement": "业务架构师（储备）【2027校园招聘】\n本科及以上学历应届毕业生，人力资源管理、信息管理与信息系统、计算机科学与技术、软件工程、工业工程、统计学、数据科学等相关专业",
+      "major_requirement": "人力资源管理、信息管理与信息系统、计算机科学与技术、软件工程、工业工程、统计学、数据科学等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "常用办公软件",
+        "AI工具",
+        "规范的书面文档表达能力",
+        "企业级业务系统的功能构成与实施方法论",
+        "「需求—数据模型—接口—权限—流程配置」的基本关系",
+        "SQL",
+        "Excel 高级功能",
+        "Python 基础",
+        "数据清洗",
+        "口径核对",
+        "基础分析能力",
+        "主流 AI 工具",
+        "信息检索",
+        "结构化分析",
+        "文档与原型产出",
+        "事实核验与口径校验",
+        "业务流程建模与结构化文档撰写能力",
+        "图示清晰表达业务意图"
+      ],
+      "posted_at": "2026-12-22T06:27:25",
+      "first_seen_at": "2026-12-22T19:46:05.012356",
+      "last_seen_at": "2026-12-22T19:59:27.489974"
+    },
+    {
+      "id": 1219720,
+      "title": "725所专用投递岗（2027届）",
+      "company": "中国船舶集团有限公司第七二五研究所",
+      "brand": "中国船舶集团有限公司第七二五研究所",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1K9JXt2mAdyZ3GDdhe1VzmDr.png",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://xiaoyuan.zhaopin.com/job/CCL1226837610J40916734405",
+      "status": "open",
+      "cities": [
+        "洛阳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "河南",
+          "city": "洛阳"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": null,
+      "subcategory": null,
+      "category_l3": null,
+      "education_min": "none",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [],
+      "graduation_requirement": "725所专用投递岗（2027届）",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "unlimited",
+      "experience_requirement": "经验要求：不限",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 10000,
+      "salary_max": 20000,
+      "skills": [],
+      "posted_at": "2026-12-21T17:44:47.034000",
+      "first_seen_at": "2026-12-22T19:09:07.404797",
+      "last_seen_at": "2026-12-22T20:01:06.264393"
+    },
+    {
+      "id": 1221082,
+      "title": "品管科科员",
+      "company": "河钢股份",
+      "brand": "河钢股份",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2cXBCe4Ds18g35VijOn33Ij.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://biz.hbisco.com/gf/hrpc/recruit/campus/detail/2640074168984494080",
+      "status": "open",
+      "cities": [
+        "衡水"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "河北",
+          "city": "衡水"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "材料科学与工程",
+        "金属材料工程"
+      ],
+      "graduation_requirement": "我们希望你是2027届应届毕业生，拥有本科及以上学历；",
+      "major_requirement": "材料科学与工程、金属材料工程等相关工科类专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-21T16:00:00",
+      "first_seen_at": "2026-12-22T20:53:17.238800",
+      "last_seen_at": "2026-12-22T20:55:13.905315"
+    },
+    {
+      "id": 1221081,
+      "title": "生产科科员",
+      "company": "河钢股份",
+      "brand": "河钢股份",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2cXBCe4Ds18g35VijOn33Ij.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://biz.hbisco.com/gf/hrpc/recruit/campus/detail/2640074863108251648",
+      "status": "open",
+      "cities": [
+        "衡水"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "河北",
+          "city": "衡水"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "生产营运",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "材料科学与工程",
+        "金属材料工程"
+      ],
+      "graduation_requirement": "我们希望你是2027届应届毕业生，拥有本科及以上学历；",
+      "major_requirement": "材料科学与工程、金属材料工程等相关工科类专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-21T16:00:00",
+      "first_seen_at": "2026-12-22T20:53:17.238800",
+      "last_seen_at": "2026-12-22T20:55:20.710611"
+    },
+    {
+      "id": 1221080,
+      "title": "技术科科员",
+      "company": "河钢股份",
+      "brand": "河钢股份",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2cXBCe4Ds18g35VijOn33Ij.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://biz.hbisco.com/gf/hrpc/recruit/campus/detail/2640075580317480960",
+      "status": "open",
+      "cities": [
+        "衡水"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "河北",
+          "city": "衡水"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "电气/自动化",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "机械设计制造及其自动化",
+        "电气工程及其自动化",
+        "自动化"
+      ],
+      "graduation_requirement": "我们希望你是2027届应届毕业生，拥有本科及以上学历；",
+      "major_requirement": "机械设计制造及其自动化、电气工程及其自动化、自动化等相关工科类专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-21T16:00:00",
+      "first_seen_at": "2026-12-22T20:53:17.238800",
+      "last_seen_at": "2026-12-22T20:55:47.809979"
+    },
+    {
+      "id": 1221079,
+      "title": "技术员",
+      "company": "河钢股份",
+      "brand": "河钢股份",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2cXBCe4Ds18g35VijOn33Ij.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://biz.hbisco.com/gf/hrpc/recruit/campus/detail/2640076330158373888",
+      "status": "open",
+      "cities": [
+        "衡水"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "河北",
+          "city": "衡水"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "生产营运",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "机械设计制造及其自动化",
+        "电气工程及其自动化",
+        "自动化"
+      ],
+      "graduation_requirement": "我们希望你是2027届应届毕业生，拥有本科及以上学历；",
+      "major_requirement": "机械设计制造及其自动化、电气工程及其自动化、自动化等相关工科类专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-21T16:00:00",
+      "first_seen_at": "2026-12-22T20:53:17.238800",
+      "last_seen_at": "2026-12-22T20:55:35.638197"
+    },
+    {
+      "id": 1221078,
+      "title": "安全生产科科员",
+      "company": "河钢股份",
+      "brand": "河钢股份",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2cXBCe4Ds18g35VijOn33Ij.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://biz.hbisco.com/gf/hrpc/recruit/campus/detail/2640077851113666560",
+      "status": "open",
+      "cities": [
+        "衡水"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "河北",
+          "city": "衡水"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "生产安全员",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "材料科学与工程",
+        "金属材料工程"
+      ],
+      "graduation_requirement": "我们希望你是2027届应届毕业生，拥有本科及以上学历；",
+      "major_requirement": "材料科学与工程、金属材料工程等相关工科类专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届 / 无经验",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-21T16:00:00",
+      "first_seen_at": "2026-12-22T20:53:17.238800",
+      "last_seen_at": "2026-12-22T20:55:18.108652"
+    },
+    {
+      "id": 1220134,
+      "title": "机械工艺工程师",
+      "company": "株洲硬质合金集团有限公司",
+      "brand": "株洲硬质合金集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1Fzgtz3Y5gk1ManCy2tZnGx.png",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232548983308814478",
+      "status": "open",
+      "cities": [
+        "株洲"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖南",
+          "city": "株洲"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "机械设计/制造",
+      "category_l3": "工艺工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "机械工程",
+        "机械设计制造及其自动化"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "机械工程、机械设计制造及其自动化等相关专业，本科以上学历；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 7000,
+      "salary_max": 11000,
+      "skills": [],
+      "posted_at": "2026-12-21T16:00:00",
+      "first_seen_at": "2026-12-22T19:29:06.612169",
+      "last_seen_at": "2026-12-22T19:30:15.375939"
+    },
+    {
+      "id": 1220032,
+      "title": "商务岗",
+      "company": "中设国际商务运输代理有限责任公司",
+      "brand": "中设国际商务运输代理",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1XNoALPFvq44vDDFt19dOw1.png",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232560612670965906",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "水/空/陆运操作",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "国际经济与贸易",
+        "英语",
+        "法语",
+        "物流管理"
+      ],
+      "graduation_requirement": "2027 届应届本科及以上学历，国际经济与贸易、物流管理、英语、报关与国际货运等相关专业优先考虑，法语专业1人；",
+      "major_requirement": "国际经济与贸易、物流管理、英语、报关与国际货运等相关专业优先考虑，法语专业1人",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英语开展工作交流"
+      ],
+      "posted_at": "2026-12-21T16:00:00",
+      "first_seen_at": "2026-12-22T19:22:38.883153",
+      "last_seen_at": "2026-12-22T19:23:25.766320"
+    },
+    {
+      "id": 1219765,
+      "title": "风电防雷设计及监测",
+      "company": "中国东方电气集团有限公司",
+      "brand": "中国东方电气集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2PrjqI110AOe3Xv0Lv3i5my0.png",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232542971109578760",
+      "status": "open",
+      "cities": [
+        "成都"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "四川",
+          "city": "成都"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "电气/自动化",
+      "category_l3": "电气设计工程师",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "电气工程及其自动化"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "电气工程及相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "文献检索阅读能力",
+        "国内外防雷接地标准",
+        "AutoCAD等电气制图软件",
+        "风电机组电气系统拓扑",
+        "防雷设计与电气主回路、控制系统配合"
+      ],
+      "posted_at": "2026-12-21T16:00:00",
+      "first_seen_at": "2026-12-22T19:11:32.526366",
+      "last_seen_at": "2026-12-22T19:12:24.853302"
+    },
+    {
+      "id": 1219745,
+      "title": "风电防雷设计及监测",
+      "company": "中国东方电气集团有限公司",
+      "brand": "中国东方电气集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2PrjqI110AOe3Xv0Lv3i5my0.png",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232542971109578760",
+      "status": "open",
+      "cities": [
+        "成都"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "四川",
+          "city": "成都"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "电气/自动化",
+      "category_l3": "电气设计工程师",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "电气工程及其自动化"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "硕士研究生及以上学历，电气工程及相关专业，有高电压技术、防雷接地工程、电磁兼容相关研究经历优先；",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "文献检索阅读能力",
+        "国内外防雷接地标准",
+        "AutoCAD等电气制图软件",
+        "风电机组电气系统拓扑",
+        "防雷设计与电气主回路、控制系统配合"
+      ],
+      "posted_at": "2026-12-21T16:00:00",
+      "first_seen_at": "2026-12-22T19:09:48.947943",
+      "last_seen_at": "2026-12-22T19:13:29.002316"
+    },
+    {
+      "id": 1219732,
+      "title": "风电防雷设计及监测",
+      "company": "中国东方电气集团有限公司",
+      "brand": "中国东方电气集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2PrjqI110AOe3Xv0Lv3i5my0.png",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232542971109578760",
+      "status": "open",
+      "cities": [
+        "成都"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "四川",
+          "city": "成都"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "电气/自动化",
+      "category_l3": "电气设计工程师",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "电气工程及其自动化"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "电气工程及相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "文献检索阅读能力",
+        "国内外防雷接地标准",
+        "AutoCAD等电气制图软件",
+        "风电机组电气系统拓扑",
+        "防雷设计与电气主回路、控制系统配合"
+      ],
+      "posted_at": "2026-12-21T16:00:00",
+      "first_seen_at": "2026-12-22T19:09:39.553546",
+      "last_seen_at": "2026-12-22T19:14:27.870725"
+    },
+    {
+      "id": 1219728,
+      "title": "风电防雷设计及监测",
+      "company": "中国东方电气集团有限公司",
+      "brand": "中国东方电气集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2PrjqI110AOe3Xv0Lv3i5my0.png",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232542971109578760",
+      "status": "open",
+      "cities": [
+        "成都"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "四川",
+          "city": "成都"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "电气/自动化",
+      "category_l3": "电气设计工程师",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "电气工程及其自动化"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "硕士研究生及以上学历，电气工程及相关专业，有高电压技术、防雷接地工程、电磁兼容相关研究经历优先",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "文献检索阅读能力",
+        "国内外防雷接地标准",
+        "AutoCAD等电气制图软件",
+        "风电机组电气系统拓扑",
+        "防雷设计与电气主回路、控制系统配合"
+      ],
+      "posted_at": "2026-12-21T16:00:00",
+      "first_seen_at": "2026-12-22T19:09:29.968985",
+      "last_seen_at": "2026-12-22T19:14:26.649211"
+    },
+    {
+      "id": 1219712,
+      "title": "风电防雷设计及监测",
+      "company": "中国东方电气集团有限公司",
+      "brand": "中国东方电气集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2PrjqI110AOe3Xv0Lv3i5my0.png",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232542971109578760",
+      "status": "open",
+      "cities": [
+        "成都"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "四川",
+          "city": "成都"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "电气/自动化",
+      "category_l3": "电气设计工程师",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [
+        "电气工程及其自动化"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "硕士研究生及以上学历，电气工程及相关专业，有高电压技术、防雷接地工程、电磁兼容相关研究经历优先",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "文献检索阅读能力",
+        "国内外防雷接地标准",
+        "AutoCAD等电气制图软件",
+        "风电机组电气系统拓扑",
+        "防雷设计与电气主回路、控制系统配合"
+      ],
+      "posted_at": "2026-12-21T16:00:00",
+      "first_seen_at": "2026-12-22T19:09:05.376830",
+      "last_seen_at": "2026-12-22T20:03:39.616293"
+    },
+    {
+      "id": 1219704,
+      "title": "现场监理员",
+      "company": "中国葛洲坝集团勘测设计有限公司",
+      "brand": "中国葛洲坝集团勘测设计",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/sh25g41a6q5qcGZK2NV1TY.png",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232551089537288327",
+      "status": "open",
+      "cities": [
+        "宜昌"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖北",
+          "city": "宜昌"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "房地产/建筑",
+      "subcategory": "工程管理",
+      "category_l3": "工程监理",
+      "education_min": "college",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "建筑/房地产"
+      ],
+      "majors": [],
+      "graduation_requirement": "2027届专科及以上学历应届毕业大学生。毕业生所学专业基本符合公司招聘要求，应取得毕业证及相应的学位证。",
+      "major_requirement": "毕业生所学专业基本符合公司招聘要求",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 5000,
+      "salary_max": 6000,
+      "skills": [],
+      "posted_at": "2026-12-21T16:00:00",
+      "first_seen_at": "2026-12-22T19:08:16.549066",
+      "last_seen_at": "2026-12-22T19:09:21.766247"
+    },
+    {
+      "id": 1219673,
+      "title": "安全班安全监督岗",
+      "company": "连云港新东方国际货柜码头有限公司",
+      "brand": "连云港新东方国际货柜码头",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1SkdGYqdU9h2oQdNE3irANx.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232558119325014024",
+      "status": "open",
+      "cities": [
+        "连云港"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "连云港"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "生产安全员",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [],
+      "graduation_requirement": "应届生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 5000,
+      "salary_max": 8000,
+      "skills": [
+        "英语水平良好",
+        "CET-4以上证书",
+        "组织协调能力",
+        "沟通能力",
+        "洞察力",
+        "分析能力",
+        "办公软件"
+      ],
+      "posted_at": "2026-12-21T16:00:00",
+      "first_seen_at": "2026-12-22T19:06:48.871189",
+      "last_seen_at": "2026-12-22T20:05:17.563482"
+    },
+    {
+      "id": 1219672,
+      "title": "信息发展部信息化运维岗",
+      "company": "连云港新东方国际货柜码头有限公司",
+      "brand": "连云港新东方国际货柜码头",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1SkdGYqdU9h2oQdNE3irANx.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232558526122166414",
+      "status": "open",
+      "cities": [
+        "连云港"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "连云港"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "运维/技术支持",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [],
+      "graduation_requirement": "应届生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 5000,
+      "salary_max": 10000,
+      "skills": [
+        "英语水平良好",
+        "CET-4以上证书",
+        "主流的开发语言，如Java、C+、Python等",
+        "数据库操作，包括SQL语言以及常用的数据库管理系统",
+        "编程习惯和代码规范",
+        "软件开发流程，包括需求分析、设计、编码、测试等各个环节"
+      ],
+      "posted_at": "2026-12-21T16:00:00",
+      "first_seen_at": "2026-12-22T19:06:48.871189",
+      "last_seen_at": "2026-12-22T20:05:33.046740"
+    },
+    {
+      "id": 1219671,
+      "title": "设备维修工程技术岗",
+      "company": "连云港新东方国际货柜码头有限公司",
+      "brand": "连云港新东方国际货柜码头",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1SkdGYqdU9h2oQdNE3irANx.ico",
+      "company_tags": [
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232559260142143623",
+      "status": "open",
+      "cities": [
+        "连云港"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "连云港"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "生产营运",
+      "category_l3": "生产设备管理",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [
+        "机械工程",
+        "机械设计制造及其自动化",
+        "通信工程"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "专业要求：机械工程、电气工程、机械设计、通信工程等相关专业",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 5000,
+      "salary_max": 8000,
+      "skills": [
+        "设备维修保障能力",
+        "组织计划能力",
+        "沟通能力"
+      ],
+      "posted_at": "2026-12-21T16:00:00",
+      "first_seen_at": "2026-12-22T19:06:48.871189",
+      "last_seen_at": "2026-12-22T20:05:18.411563"
+    },
+    {
+      "id": 1219648,
+      "title": "供应链管理岗",
+      "company": "中远海运化工物流有限公司",
+      "brand": "中远海运化工物流",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4d1f9dzx6rW1ZdXus135MrQ.png",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232548619729766548",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "供应链/物流",
+      "subcategory": "物流",
+      "category_l3": "供应链专员",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [],
+      "graduation_requirement": "境内院校应届毕业生需于2027年8月1日前取得毕业证书、境外院校应届毕业生需于2027年12月31日前取得毕业证书的毕业生;",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": true,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "外语听说读写能力",
+        "文字写作水平"
+      ],
+      "posted_at": "2026-12-21T16:00:00",
+      "first_seen_at": "2026-12-22T19:05:27.716726",
+      "last_seen_at": "2026-12-22T19:06:17.771871"
+    },
+    {
+      "id": 1219646,
+      "title": "安全教育岗",
+      "company": "南通中远海运川崎船舶工程有限公司",
+      "brand": "南通中远海运川崎船舶工程",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3Q7dZobOOu42fhC193pZgMa.ico",
+      "company_tags": [
+        "soe",
+        "foreign"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232549450285844628",
+      "status": "open",
+      "cities": [
+        "南通"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "南通"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "教育培训",
+      "subcategory": "职业培训",
+      "category_l3": "培训师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": "本科学历，文科相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 8000,
+      "salary_max": 9000,
+      "skills": [],
+      "posted_at": "2026-12-21T16:00:00",
+      "first_seen_at": "2026-12-22T19:05:27.716726",
+      "last_seen_at": "2026-12-22T19:06:52.910353"
+    },
+    {
+      "id": 1219644,
+      "title": "安全班安全监督岗",
+      "company": "连云港新东方国际货柜码头有限公司",
+      "brand": "连云港新东方国际货柜码头",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1SkdGYqdU9h2oQdNE3irANx.ico",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232558119325014024",
+      "status": "open",
+      "cities": [
+        "连云港"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "连云港"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "质量安全",
+      "category_l3": "生产安全员",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [],
+      "graduation_requirement": "应届生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 5000,
+      "salary_max": 8000,
+      "skills": [
+        "英语水平良好",
+        "CET-4以上证书",
+        "组织协调能力",
+        "沟通能力",
+        "洞察力",
+        "分析能力",
+        "办公软件"
+      ],
+      "posted_at": "2026-12-21T16:00:00",
+      "first_seen_at": "2026-12-22T19:05:27.716726",
+      "last_seen_at": "2026-12-22T19:06:14.270862"
+    },
+    {
+      "id": 1219643,
+      "title": "信息发展部信息化运维岗",
+      "company": "连云港新东方国际货柜码头有限公司",
+      "brand": "连云港新东方国际货柜码头",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1SkdGYqdU9h2oQdNE3irANx.ico",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232558526122166414",
+      "status": "open",
+      "cities": [
+        "连云港"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "江苏",
+          "city": "连云港"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "技术",
+      "subcategory": "运维/技术支持",
+      "category_l3": "运维工程师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "交通/物流"
+      ],
+      "majors": [],
+      "graduation_requirement": "应届生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 5000,
+      "salary_max": 10000,
+      "skills": [
+        "英语水平良好",
+        "CET-4以上证书",
+        "Java",
+        "C+",
+        "Python",
+        "数据库操作，包括SQL语言以及常用的数据库管理系统",
+        "编程习惯和代码规范",
+        "编写高质量、可维护的代码",
+        "软件开发流程，包括需求分析、设计、编码、测试等各个环节"
+      ],
+      "posted_at": "2026-12-21T16:00:00",
+      "first_seen_at": "2026-12-22T19:05:27.716726",
+      "last_seen_at": "2026-12-22T19:06:18.397142"
+    },
+    {
+      "id": 1219614,
+      "title": "现场监理员",
+      "company": "中国葛洲坝集团勘测设计有限公司",
+      "brand": "中国葛洲坝集团勘测设计",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/sh25g41a6q5qcGZK2NV1TY.png",
+      "company_tags": [
+        "soe",
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232551089537288327",
+      "status": "open",
+      "cities": [
+        "宜昌"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "湖北",
+          "city": "宜昌"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "房地产/建筑",
+      "subcategory": "工程管理",
+      "category_l3": "工程监理",
+      "education_min": "college",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "建筑/房地产"
+      ],
+      "majors": [],
+      "graduation_requirement": "2027届专科及以上学历应届毕业大学生。毕业生所学专业基本符合公司招聘要求，应取得毕业证及相应的学位证。",
+      "major_requirement": "毕业生所学专业基本符合公司招聘要求",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 5000,
+      "salary_max": 6000,
+      "skills": [],
+      "posted_at": "2026-12-21T16:00:00",
+      "first_seen_at": "2026-12-22T19:04:38.184581",
+      "last_seen_at": "2026-12-22T19:05:13.996974"
+    },
+    {
+      "id": 1220073,
+      "title": "财务管理",
+      "company": "商丘中电环保发电有限公司",
+      "brand": "商丘中电环保发电",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232430115726821511",
+      "status": "open",
+      "cities": [
+        "商丘"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "河南",
+          "city": "商丘"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "人力/财务/行政",
+      "subcategory": "财务",
+      "category_l3": "财务经理/主管",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [],
+      "majors": [],
+      "graduation_requirement": "应届生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 7000,
+      "salary_max": 10000,
+      "skills": [],
+      "posted_at": "2026-12-21T11:01:01",
+      "first_seen_at": "2026-12-22T19:24:50.996425",
+      "last_seen_at": "2026-12-22T19:27:18.512244"
+    },
+    {
+      "id": 1220022,
+      "title": "财务管理",
+      "company": "商丘中电环保发电有限公司",
+      "brand": "商丘中电环保发电",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232430115726821511",
+      "status": "open",
+      "cities": [
+        "商丘"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "河南",
+          "city": "商丘"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "人力/财务/行政",
+      "subcategory": "财务",
+      "category_l3": "财务经理/主管",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": 7000,
+      "salary_max": 10000,
+      "skills": [],
+      "posted_at": "2026-12-21T11:01:01",
+      "first_seen_at": "2026-12-22T19:21:46.044380",
+      "last_seen_at": "2026-12-22T19:23:13.271417"
+    },
     {
       "id": 1218282,
       "title": "中交疏浚2027届总部直选生校园招聘(J49578)",
@@ -62,7 +2255,7 @@
       "skills": [],
       "posted_at": "2026-12-21T09:46:41",
       "first_seen_at": "2026-12-21T20:05:35.813287",
-      "last_seen_at": "2026-12-21T20:08:59.407903"
+      "last_seen_at": "2026-12-22T20:21:27.917643"
     },
     {
       "id": 1218007,
@@ -136,7 +2329,7 @@
       ],
       "posted_at": "2026-12-21T09:25:09",
       "first_seen_at": "2026-12-21T19:45:21.557017",
-      "last_seen_at": "2026-12-21T19:52:33.363726"
+      "last_seen_at": "2026-12-22T20:03:23.337322"
     },
     {
       "id": 1218008,
@@ -199,7 +2392,7 @@
       ],
       "posted_at": "2026-12-21T09:23:23",
       "first_seen_at": "2026-12-21T19:45:21.557017",
-      "last_seen_at": "2026-12-21T19:52:28.424528"
+      "last_seen_at": "2026-12-22T20:03:23.337322"
     },
     {
       "id": 1218009,
@@ -268,7 +2461,7 @@
       ],
       "posted_at": "2026-12-21T09:20:57",
       "first_seen_at": "2026-12-21T19:45:21.557017",
-      "last_seen_at": "2026-12-21T19:52:45.119476"
+      "last_seen_at": "2026-12-22T20:03:23.337322"
     },
     {
       "id": 1218010,
@@ -341,7 +2534,7 @@
       ],
       "posted_at": "2026-12-21T09:19:23",
       "first_seen_at": "2026-12-21T19:45:21.557017",
-      "last_seen_at": "2026-12-21T19:51:42.159731"
+      "last_seen_at": "2026-12-22T20:03:23.337322"
     },
     {
       "id": 1218012,
@@ -401,7 +2594,7 @@
       ],
       "posted_at": "2026-12-21T09:16:50",
       "first_seen_at": "2026-12-21T19:45:21.557017",
-      "last_seen_at": "2026-12-21T19:51:36.963846"
+      "last_seen_at": "2026-12-22T20:03:23.337322"
     },
     {
       "id": 1217775,
@@ -454,7 +2647,7 @@
       "skills": [],
       "posted_at": "2026-12-21T09:00:00",
       "first_seen_at": "2026-12-21T19:24:56.844609",
-      "last_seen_at": "2026-12-21T19:37:14.197906"
+      "last_seen_at": "2026-12-22T19:24:50.996425"
     },
     {
       "id": 1217774,
@@ -512,7 +2705,7 @@
       ],
       "posted_at": "2026-12-21T09:00:00",
       "first_seen_at": "2026-12-21T19:24:56.844609",
-      "last_seen_at": "2026-12-21T19:37:23.181858"
+      "last_seen_at": "2026-12-22T19:24:50.996425"
     },
     {
       "id": 1217701,
@@ -565,7 +2758,7 @@
       "skills": [],
       "posted_at": "2026-12-21T09:00:00",
       "first_seen_at": "2026-12-21T19:21:42.334429",
-      "last_seen_at": "2026-12-21T19:43:16.755199"
+      "last_seen_at": "2026-12-22T19:21:46.044380"
     },
     {
       "id": 1217700,
@@ -623,7 +2816,7 @@
       ],
       "posted_at": "2026-12-21T09:00:00",
       "first_seen_at": "2026-12-21T19:21:42.334429",
-      "last_seen_at": "2026-12-21T19:43:35.079504"
+      "last_seen_at": "2026-12-22T19:21:46.044380"
     },
     {
       "id": 1218281,
@@ -681,7 +2874,7 @@
       ],
       "posted_at": "2026-12-21T08:16:45",
       "first_seen_at": "2026-12-21T20:05:35.813287",
-      "last_seen_at": "2026-12-21T20:08:26.156438"
+      "last_seen_at": "2026-12-22T20:21:27.917643"
     },
     {
       "id": 1217863,
@@ -738,7 +2931,7 @@
       ],
       "posted_at": "2026-12-21T08:00:37",
       "first_seen_at": "2026-12-21T19:27:43.213874",
-      "last_seen_at": "2026-12-21T19:30:43.396772"
+      "last_seen_at": "2026-12-22T19:27:31.237429"
     },
     {
       "id": 1217609,
@@ -788,7 +2981,7 @@
       "skills": [],
       "posted_at": "2026-12-21T08:00:00",
       "first_seen_at": "2026-12-21T19:19:40.928312",
-      "last_seen_at": "2026-12-21T20:19:10.606829"
+      "last_seen_at": "2026-12-22T19:19:51.901227"
     },
     {
       "id": 1217608,
@@ -840,7 +3033,7 @@
       ],
       "posted_at": "2026-12-21T08:00:00",
       "first_seen_at": "2026-12-21T19:19:40.928312",
-      "last_seen_at": "2026-12-21T20:20:08.846352"
+      "last_seen_at": "2026-12-22T19:19:51.901227"
     },
     {
       "id": 1217607,
@@ -894,7 +3087,7 @@
       ],
       "posted_at": "2026-12-21T08:00:00",
       "first_seen_at": "2026-12-21T19:19:40.928312",
-      "last_seen_at": "2026-12-21T20:20:06.172888"
+      "last_seen_at": "2026-12-22T19:19:51.901227"
     },
     {
       "id": 1217606,
@@ -944,7 +3137,7 @@
       "skills": [],
       "posted_at": "2026-12-21T08:00:00",
       "first_seen_at": "2026-12-21T19:19:40.928312",
-      "last_seen_at": "2026-12-21T20:20:07.583536"
+      "last_seen_at": "2026-12-22T19:19:51.901227"
     },
     {
       "id": 1217605,
@@ -994,7 +3187,7 @@
       "skills": [],
       "posted_at": "2026-12-21T08:00:00",
       "first_seen_at": "2026-12-21T19:19:40.928312",
-      "last_seen_at": "2026-12-21T20:20:09.080378"
+      "last_seen_at": "2026-12-22T19:19:51.901227"
     },
     {
       "id": 1217325,
@@ -1053,7 +3246,7 @@
       ],
       "posted_at": "2026-12-21T07:55:54",
       "first_seen_at": "2026-12-21T19:06:51.462016",
-      "last_seen_at": "2026-12-21T20:32:17.764105"
+      "last_seen_at": "2026-12-22T19:06:34.153735"
     },
     {
       "id": 1217768,
@@ -1114,7 +3307,7 @@
       ],
       "posted_at": "2026-12-21T07:51:59",
       "first_seen_at": "2026-12-21T19:24:56.844609",
-      "last_seen_at": "2026-12-21T19:38:18.662754"
+      "last_seen_at": "2026-12-22T19:24:50.996425"
     },
     {
       "id": 1217694,
@@ -1174,7 +3367,7 @@
       ],
       "posted_at": "2026-12-21T07:51:59",
       "first_seen_at": "2026-12-21T19:21:42.334429",
-      "last_seen_at": "2026-12-21T19:44:38.669812"
+      "last_seen_at": "2026-12-22T19:21:46.044380"
     },
     {
       "id": 1217864,
@@ -1233,7 +3426,7 @@
       ],
       "posted_at": "2026-12-21T07:42:59",
       "first_seen_at": "2026-12-21T19:27:43.213874",
-      "last_seen_at": "2026-12-21T19:30:21.596948"
+      "last_seen_at": "2026-12-22T19:27:31.237429"
     },
     {
       "id": 1217865,
@@ -1297,7 +3490,7 @@
       ],
       "posted_at": "2026-12-21T07:39:29",
       "first_seen_at": "2026-12-21T19:27:43.213874",
-      "last_seen_at": "2026-12-21T19:30:37.635728"
+      "last_seen_at": "2026-12-22T19:27:31.237429"
     },
     {
       "id": 1217866,
@@ -1362,7 +3555,62 @@
       ],
       "posted_at": "2026-12-21T07:32:51",
       "first_seen_at": "2026-12-21T19:27:43.213874",
-      "last_seen_at": "2026-12-21T19:30:38.603931"
+      "last_seen_at": "2026-12-22T19:27:31.237429"
+    },
+    {
+      "id": 1219503,
+      "title": "海外销售",
+      "company": "青岛云路先进材料技术股份有限公司",
+      "brand": "青岛云路先进材料技术",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe",
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232408795643381908",
+      "status": "open",
+      "cities": [
+        "青岛"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "山东",
+          "city": "青岛"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "销售",
+      "subcategory": "外贸销售",
+      "category_l3": "海外销售",
+      "education_min": "bachelor",
+      "years_min": 1,
+      "years_max": 3,
+      "industries": [
+        "机械/制造"
+      ],
+      "majors": [],
+      "graduation_requirement": "可接受应届生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "1_3",
+      "experience_requirement": "1-3年海外销售/国际贸易工作经验，可接受应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "英语流利可作为工作语言",
+        "国际贸易基本术语及操作流程",
+        "国际市场开发基本流程"
+      ],
+      "posted_at": "2026-12-21T07:32:12",
+      "first_seen_at": "2026-12-22T19:01:09.974758",
+      "last_seen_at": "2026-12-22T20:53:09.131433"
     },
     {
       "id": 1217867,
@@ -1425,7 +3673,7 @@
       ],
       "posted_at": "2026-12-21T07:28:34",
       "first_seen_at": "2026-12-21T19:27:43.213874",
-      "last_seen_at": "2026-12-21T19:29:22.618742"
+      "last_seen_at": "2026-12-22T19:27:31.237429"
     },
     {
       "id": 1218250,
@@ -1487,7 +3735,7 @@
       ],
       "posted_at": "2026-12-21T07:16:07",
       "first_seen_at": "2026-12-21T20:01:43.352377",
-      "last_seen_at": "2026-12-21T20:02:34.191855"
+      "last_seen_at": "2026-12-22T20:17:37.587907"
     },
     {
       "id": 1217724,
@@ -1550,7 +3798,7 @@
       ],
       "posted_at": "2026-12-21T07:15:16",
       "first_seen_at": "2026-12-21T19:23:03.512154",
-      "last_seen_at": "2026-12-21T19:42:16.097461"
+      "last_seen_at": "2026-12-22T19:23:05.554832"
     },
     {
       "id": 1217666,
@@ -1621,7 +3869,7 @@
       ],
       "posted_at": "2026-12-21T07:15:16",
       "first_seen_at": "2026-12-21T19:20:28.424455",
-      "last_seen_at": "2026-12-21T19:21:25.116632"
+      "last_seen_at": "2026-12-22T19:20:44.781968"
     },
     {
       "id": 1217354,
@@ -1674,7 +3922,7 @@
       ],
       "posted_at": "2026-12-21T06:28:35",
       "first_seen_at": "2026-12-21T19:07:10.902003",
-      "last_seen_at": "2026-12-21T19:08:45.900456"
+      "last_seen_at": "2026-12-22T19:07:02.115617"
     },
     {
       "id": 1217614,
@@ -1730,7 +3978,7 @@
       ],
       "posted_at": "2026-12-21T06:24:59",
       "first_seen_at": "2026-12-21T19:19:40.928312",
-      "last_seen_at": "2026-12-21T19:55:21.576883"
+      "last_seen_at": "2026-12-22T19:19:51.901227"
     },
     {
       "id": 1217340,
@@ -1786,7 +4034,7 @@
       ],
       "posted_at": "2026-12-21T06:24:59",
       "first_seen_at": "2026-12-21T19:07:04.890131",
-      "last_seen_at": "2026-12-21T20:31:18.160237"
+      "last_seen_at": "2026-12-22T19:07:45.167117"
     },
     {
       "id": 1217770,
@@ -1841,7 +4089,7 @@
       ],
       "posted_at": "2026-12-21T05:54:27",
       "first_seen_at": "2026-12-21T19:24:56.844609",
-      "last_seen_at": "2026-12-21T19:38:23.552566"
+      "last_seen_at": "2026-12-22T19:24:50.996425"
     },
     {
       "id": 1217696,
@@ -1896,14 +4144,14 @@
       ],
       "posted_at": "2026-12-21T05:54:27",
       "first_seen_at": "2026-12-21T19:21:42.334429",
-      "last_seen_at": "2026-12-21T19:43:30.152100"
+      "last_seen_at": "2026-12-22T19:21:46.044380"
     },
     {
       "id": 1219053,
       "title": "英语翻译",
       "company": "酒泉钢铁（集团）有限责任公司",
       "brand": "酒泉钢铁",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2734fK2XVHsT14mQ6x4xdekO.png",
       "company_tags": [
         "soe"
       ],
@@ -1947,7 +4195,7 @@
       ],
       "posted_at": "2026-12-21T03:52:34",
       "first_seen_at": "2026-12-21T20:56:22.838487",
-      "last_seen_at": "2026-12-21T21:04:06.710598"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1218977,
@@ -2002,7 +4250,7 @@
       ],
       "posted_at": "2026-12-21T03:30:45",
       "first_seen_at": "2026-12-21T20:56:22.838487",
-      "last_seen_at": "2026-12-21T21:07:31.651784"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1218978,
@@ -2054,7 +4302,7 @@
       ],
       "posted_at": "2026-12-21T03:29:54",
       "first_seen_at": "2026-12-21T20:56:22.838487",
-      "last_seen_at": "2026-12-21T21:07:17.800212"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1217772,
@@ -2111,7 +4359,7 @@
       "skills": [],
       "posted_at": "2026-12-21T03:07:18",
       "first_seen_at": "2026-12-21T19:24:56.844609",
-      "last_seen_at": "2026-12-21T19:37:17.256200"
+      "last_seen_at": "2026-12-22T19:24:50.996425"
     },
     {
       "id": 1217698,
@@ -2160,7 +4408,7 @@
       "skills": [],
       "posted_at": "2026-12-21T03:07:18",
       "first_seen_at": "2026-12-21T19:21:42.334429",
-      "last_seen_at": "2026-12-21T19:44:38.341450"
+      "last_seen_at": "2026-12-22T19:21:46.044380"
     },
     {
       "id": 1217541,
@@ -2245,7 +4493,7 @@
       ],
       "posted_at": "2026-12-21T03:02:41",
       "first_seen_at": "2026-12-21T19:17:14.640377",
-      "last_seen_at": "2026-12-21T20:24:53.805405"
+      "last_seen_at": "2026-12-22T19:17:15.380515"
     },
     {
       "id": 1217371,
@@ -2334,7 +4582,7 @@
       ],
       "posted_at": "2026-12-21T03:02:41",
       "first_seen_at": "2026-12-21T19:07:52.170362",
-      "last_seen_at": "2026-12-21T20:31:04.406010"
+      "last_seen_at": "2026-12-22T19:08:12.161712"
     },
     {
       "id": 1217543,
@@ -2387,7 +4635,7 @@
       "skills": [],
       "posted_at": "2026-12-21T03:02:13",
       "first_seen_at": "2026-12-21T19:17:14.640377",
-      "last_seen_at": "2026-12-21T19:19:23.029899"
+      "last_seen_at": "2026-12-22T19:17:15.380515"
     },
     {
       "id": 1217373,
@@ -2440,7 +4688,7 @@
       "skills": [],
       "posted_at": "2026-12-21T03:02:13",
       "first_seen_at": "2026-12-21T19:07:52.170362",
-      "last_seen_at": "2026-12-21T20:29:22.605464"
+      "last_seen_at": "2026-12-22T19:08:12.161712"
     },
     {
       "id": 1217544,
@@ -2496,7 +4744,7 @@
       "skills": [],
       "posted_at": "2026-12-21T03:00:56",
       "first_seen_at": "2026-12-21T19:17:14.640377",
-      "last_seen_at": "2026-12-21T19:19:39.884387"
+      "last_seen_at": "2026-12-22T19:17:15.380515"
     },
     {
       "id": 1218283,
@@ -2553,7 +4801,7 @@
       ],
       "posted_at": "2026-12-21T01:58:53",
       "first_seen_at": "2026-12-21T20:05:35.813287",
-      "last_seen_at": "2026-12-21T20:07:24.058544"
+      "last_seen_at": "2026-12-22T20:21:27.917643"
     },
     {
       "id": 1217777,
@@ -2606,7 +4854,7 @@
       "skills": [],
       "posted_at": "2026-12-21T01:32:16",
       "first_seen_at": "2026-12-21T19:24:56.844609",
-      "last_seen_at": "2026-12-21T19:37:19.027668"
+      "last_seen_at": "2026-12-22T19:24:50.996425"
     },
     {
       "id": 1217703,
@@ -2659,7 +4907,7 @@
       "skills": [],
       "posted_at": "2026-12-21T01:32:16",
       "first_seen_at": "2026-12-21T19:21:42.334429",
-      "last_seen_at": "2026-12-21T19:43:13.428031"
+      "last_seen_at": "2026-12-22T19:21:46.044380"
     },
     {
       "id": 1219309,
@@ -2714,7 +4962,7 @@
       "skills": [],
       "posted_at": "2026-12-21T01:28:30",
       "first_seen_at": "2026-12-21T21:48:22.737758",
-      "last_seen_at": "2026-12-21T21:52:27.968580"
+      "last_seen_at": "2026-12-22T21:42:22.644368"
     },
     {
       "id": 1217776,
@@ -2767,7 +5015,7 @@
       "skills": [],
       "posted_at": "2026-12-21T01:00:00",
       "first_seen_at": "2026-12-21T19:24:56.844609",
-      "last_seen_at": "2026-12-21T19:37:14.304030"
+      "last_seen_at": "2026-12-22T19:24:50.996425"
     },
     {
       "id": 1217702,
@@ -2820,7 +5068,7 @@
       "skills": [],
       "posted_at": "2026-12-21T01:00:00",
       "first_seen_at": "2026-12-21T19:21:42.334429",
-      "last_seen_at": "2026-12-21T19:43:18.900161"
+      "last_seen_at": "2026-12-22T19:21:46.044380"
     },
     {
       "id": 1219370,
@@ -2883,7 +5131,7 @@
       ],
       "posted_at": "2026-12-21T00:44:46",
       "first_seen_at": "2026-12-21T22:12:46.160383",
-      "last_seen_at": "2026-12-21T22:14:37.108189"
+      "last_seen_at": "2026-12-22T22:12:23.071759"
     },
     {
       "id": 1218689,
@@ -2945,7 +5193,7 @@
       ],
       "posted_at": "2026-12-21T00:00:00",
       "first_seen_at": "2026-12-21T20:46:43.238263",
-      "last_seen_at": "2026-12-21T20:48:27.919415"
+      "last_seen_at": "2026-12-22T20:49:00.299088"
     },
     {
       "id": 1218688,
@@ -3008,7 +5256,7 @@
       ],
       "posted_at": "2026-12-21T00:00:00",
       "first_seen_at": "2026-12-21T20:46:43.238263",
-      "last_seen_at": "2026-12-21T20:48:27.413207"
+      "last_seen_at": "2026-12-22T20:49:00.299088"
     },
     {
       "id": 1218686,
@@ -3069,7 +5317,7 @@
       ],
       "posted_at": "2026-12-21T00:00:00",
       "first_seen_at": "2026-12-21T20:46:43.238263",
-      "last_seen_at": "2026-12-21T20:48:30.960677"
+      "last_seen_at": "2026-12-22T20:49:00.299088"
     },
     {
       "id": 1218685,
@@ -3121,7 +5369,7 @@
       "skills": [],
       "posted_at": "2026-12-21T00:00:00",
       "first_seen_at": "2026-12-21T20:46:43.238263",
-      "last_seen_at": "2026-12-21T20:48:25.180501"
+      "last_seen_at": "2026-12-22T20:49:00.299088"
     },
     {
       "id": 1218684,
@@ -3182,7 +5430,7 @@
       ],
       "posted_at": "2026-12-21T00:00:00",
       "first_seen_at": "2026-12-21T20:46:43.238263",
-      "last_seen_at": "2026-12-21T20:48:54.585745"
+      "last_seen_at": "2026-12-22T20:49:00.299088"
     },
     {
       "id": 1218683,
@@ -3236,7 +5484,7 @@
       ],
       "posted_at": "2026-12-21T00:00:00",
       "first_seen_at": "2026-12-21T20:46:43.238263",
-      "last_seen_at": "2026-12-21T20:48:14.601826"
+      "last_seen_at": "2026-12-22T20:49:00.299088"
     },
     {
       "id": 1218682,
@@ -3294,7 +5542,7 @@
       ],
       "posted_at": "2026-12-21T00:00:00",
       "first_seen_at": "2026-12-21T20:46:43.238263",
-      "last_seen_at": "2026-12-21T20:48:41.243469"
+      "last_seen_at": "2026-12-22T20:49:00.299088"
     },
     {
       "id": 1218681,
@@ -3351,7 +5599,7 @@
       ],
       "posted_at": "2026-12-21T00:00:00",
       "first_seen_at": "2026-12-21T20:46:43.238263",
-      "last_seen_at": "2026-12-21T20:48:34.770871"
+      "last_seen_at": "2026-12-22T20:49:00.299088"
     },
     {
       "id": 1218680,
@@ -3408,7 +5656,7 @@
       ],
       "posted_at": "2026-12-21T00:00:00",
       "first_seen_at": "2026-12-21T20:46:43.238263",
-      "last_seen_at": "2026-12-21T20:48:34.850624"
+      "last_seen_at": "2026-12-22T20:49:00.299088"
     },
     {
       "id": 1218679,
@@ -3465,7 +5713,7 @@
       ],
       "posted_at": "2026-12-21T00:00:00",
       "first_seen_at": "2026-12-21T20:46:43.238263",
-      "last_seen_at": "2026-12-21T20:48:22.507614"
+      "last_seen_at": "2026-12-22T20:49:00.299088"
     },
     {
       "id": 1218678,
@@ -3526,14 +5774,14 @@
       ],
       "posted_at": "2026-12-21T00:00:00",
       "first_seen_at": "2026-12-21T20:46:43.238263",
-      "last_seen_at": "2026-12-21T20:48:32.969065"
+      "last_seen_at": "2026-12-22T20:49:00.299088"
     },
     {
       "id": 1217956,
       "title": "产品线规划与管理岗（2027届-惠州）",
       "company": "德赛西威",
       "brand": "德赛西威",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2U6Umu2g4lK022RKGq4bWbaL.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1DEI2N3oN0sI4C5xZC2uFNmY.png",
       "company_tags": [
         "listed"
       ],
@@ -3589,14 +5837,14 @@
       ],
       "posted_at": "2026-12-20T23:45:08.284000",
       "first_seen_at": "2026-12-21T19:37:50.879055",
-      "last_seen_at": "2026-12-21T19:40:14.778093"
+      "last_seen_at": "2026-12-22T19:37:36.031123"
     },
     {
       "id": 1217951,
       "title": "产品线规划与管理岗（2027届-惠州）",
       "company": "德赛西威",
       "brand": "德赛西威",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2U6Umu2g4lK022RKGq4bWbaL.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1DEI2N3oN0sI4C5xZC2uFNmY.png",
       "company_tags": [
         "listed"
       ],
@@ -3647,7 +5895,364 @@
       ],
       "posted_at": "2026-12-20T23:45:08.284000",
       "first_seen_at": "2026-12-21T19:37:34.773401",
-      "last_seen_at": "2026-12-21T19:38:20.496490"
+      "last_seen_at": "2026-12-22T19:37:19.365101"
+    },
+    {
+      "id": 1220072,
+      "title": "化学环保准备岗",
+      "company": "国核浙能核能有限公司",
+      "brand": "国核浙能核能",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232437691696810126",
+      "status": "open",
+      "cities": [
+        "台州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "台州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "环保",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [],
+      "majors": [],
+      "graduation_requirement": "应届生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-20T16:00:00",
+      "first_seen_at": "2026-12-22T19:24:50.996425",
+      "last_seen_at": "2026-12-22T19:27:16.000431"
+    },
+    {
+      "id": 1220071,
+      "title": "综合计划岗",
+      "company": "国核浙能核能有限公司",
+      "brand": "国核浙能核能",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232438623536941201",
+      "status": "open",
+      "cities": [
+        "台州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "台州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "人力/财务/行政",
+      "subcategory": "其他职能职位",
+      "category_l3": "其他职能职位",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-20T16:00:00",
+      "first_seen_at": "2026-12-22T19:24:50.996425",
+      "last_seen_at": "2026-12-22T19:27:20.554752"
+    },
+    {
+      "id": 1220070,
+      "title": "工程合同岗",
+      "company": "国核浙能核能有限公司",
+      "brand": "国核浙能核能",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232438958712162444",
+      "status": "open",
+      "cities": [
+        "台州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "台州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "房地产/建筑",
+      "subcategory": "工程管理",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-20T16:00:00",
+      "first_seen_at": "2026-12-22T19:24:50.996425",
+      "last_seen_at": "2026-12-22T19:27:23.019512"
+    },
+    {
+      "id": 1220069,
+      "title": "综合管理岗",
+      "company": "国电投绿能国际有限公司",
+      "brand": "国电投绿能国际",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/49ZXub4iReuO3GjFNu1zeRxz.png",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232432158956849302",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "人力/财务/行政",
+      "subcategory": "行政",
+      "category_l3": "行政专员/助理",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "中国语言文学类",
+        "工商管理",
+        "公共管理类"
+      ],
+      "graduation_requirement": null,
+      "major_requirement": "硕士研究生，工商管理、中国语言文学、公共管理、电气工程等相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "公文写作规范",
+        "会议纪要、基础报告等文稿撰写",
+        "英语可作为工作语言",
+        "雅思6.5分及以上或同等英语水平",
+        "文字表达能力",
+        "逻辑思维能力"
+      ],
+      "posted_at": "2026-12-20T16:00:00",
+      "first_seen_at": "2026-12-22T19:24:50.996425",
+      "last_seen_at": "2026-12-22T19:27:34.397430"
+    },
+    {
+      "id": 1220021,
+      "title": "化学环保准备岗",
+      "company": "国核浙能核能有限公司",
+      "brand": "国核浙能核能",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232437691696810126",
+      "status": "open",
+      "cities": [
+        "台州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "台州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "生产制造",
+      "subcategory": "环保",
+      "category_l3": null,
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [],
+      "majors": [],
+      "graduation_requirement": "应届生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-20T16:00:00",
+      "first_seen_at": "2026-12-22T19:21:46.044380",
+      "last_seen_at": "2026-12-22T19:23:42.213169"
+    },
+    {
+      "id": 1220020,
+      "title": "综合计划岗",
+      "company": "国核浙能核能有限公司",
+      "brand": "国核浙能核能",
+      "company_logo_url": null,
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232438623536941201",
+      "status": "open",
+      "cities": [
+        "台州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "台州"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "人力/财务/行政",
+      "subcategory": "其他职能职位",
+      "category_l3": "其他职能职位",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [],
+      "majors": [],
+      "graduation_requirement": "应届生",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [],
+      "posted_at": "2026-12-20T16:00:00",
+      "first_seen_at": "2026-12-22T19:21:46.044380",
+      "last_seen_at": "2026-12-22T19:23:37.759819"
+    },
+    {
+      "id": 1220018,
+      "title": "综合管理岗",
+      "company": "国电投绿能国际有限公司",
+      "brand": "国电投绿能国际",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/49ZXub4iReuO3GjFNu1zeRxz.png",
+      "company_tags": [
+        "soe"
+      ],
+      "url": "https://www.iguopin.com/job/detail?id=232432158956849302",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "campus",
+      "category": "人力/财务/行政",
+      "subcategory": "行政",
+      "category_l3": "文员",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "能源",
+        "化工/材料"
+      ],
+      "majors": [
+        "中国语言文学类",
+        "工商管理",
+        "公共管理类"
+      ],
+      "graduation_requirement": "应届生",
+      "major_requirement": "硕士研究生，工商管理、中国语言文学、公共管理、电气工程等相关专业。",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "应届生",
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "公文写作规范",
+        "会议纪要、基础报告等文稿撰写",
+        "英语可作为工作语言",
+        "雅思6.5分及以上或同等英语水平",
+        "文字表达能力",
+        "逻辑思维能力"
+      ],
+      "posted_at": "2026-12-20T16:00:00",
+      "first_seen_at": "2026-12-22T19:21:46.044380",
+      "last_seen_at": "2026-12-22T19:34:32.787620"
     },
     {
       "id": 1219057,
@@ -3703,7 +6308,7 @@
       "skills": [],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T20:56:22.838487",
-      "last_seen_at": "2026-12-21T21:04:42.908788"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1219056,
@@ -3755,7 +6360,7 @@
       "skills": [],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T20:56:22.838487",
-      "last_seen_at": "2026-12-21T21:04:08.501221"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1219055,
@@ -3805,7 +6410,7 @@
       "skills": [],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T20:56:22.838487",
-      "last_seen_at": "2026-12-21T21:04:15.574595"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1219054,
@@ -3855,110 +6460,7 @@
       "skills": [],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T20:56:22.838487",
-      "last_seen_at": "2026-12-21T21:04:14.875158"
-    },
-    {
-      "id": 1218510,
-      "title": "精轧",
-      "company": "河钢股份",
-      "brand": "河钢股份",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2cXBCe4Ds18g35VijOn33Ij.ico",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://biz.hbisco.com/gf/hrpc/recruit/campus/detail/2639213324805432320",
-      "status": "open",
-      "cities": [
-        "承德"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "河北",
-          "city": "承德"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "普工",
-      "category_l3": "普工/操作工",
-      "education_min": "college",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "机械/制造"
-      ],
-      "majors": [
-        "材料类"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "材料类专业\n智能轧钢技术、轧钢工程技术、材料成型及控制技术等相关专业。",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-20T16:00:00",
-      "first_seen_at": "2026-12-21T20:34:41.075887",
-      "last_seen_at": "2026-12-21T20:36:23.386473"
-    },
-    {
-      "id": 1218509,
-      "title": "镀锌工艺技术",
-      "company": "河钢股份",
-      "brand": "河钢股份",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2cXBCe4Ds18g35VijOn33Ij.ico",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://biz.hbisco.com/gf/hrpc/recruit/campus/detail/2639382364660286464",
-      "status": "open",
-      "cities": [
-        "承德"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "河北",
-          "city": "承德"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "其他生产制造职位",
-      "category_l3": "其他生产制造职位",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "机械/制造"
-      ],
-      "majors": [
-        "材料成型及控制工程",
-        "材料类"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "材料类\n材料成型及控制工程、材料类、轧钢类等相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-20T16:00:00",
-      "first_seen_at": "2026-12-21T20:34:41.075887",
-      "last_seen_at": "2026-12-21T20:36:25.536374"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1217792,
@@ -4009,7 +6511,7 @@
       "skills": [],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:25:26.327494",
-      "last_seen_at": "2026-12-21T19:27:20.253725"
+      "last_seen_at": "2026-12-22T19:25:27.102153"
     },
     {
       "id": 1217779,
@@ -4064,14 +6566,14 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:25:03.646825",
-      "last_seen_at": "2026-12-21T19:37:39.200070"
+      "last_seen_at": "2026-12-22T19:25:05.466364"
     },
     {
       "id": 1217773,
       "title": "涉外法务岗",
       "company": "国电投绿能国际有限公司",
       "brand": "国电投绿能国际",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3Ht6xy1UPw3l2c4Phx2sGGAI.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/49ZXub4iReuO3GjFNu1zeRxz.png",
       "company_tags": [
         "soe"
       ],
@@ -4123,7 +6625,7 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:24:56.844609",
-      "last_seen_at": "2026-12-21T19:37:36.390134"
+      "last_seen_at": "2026-12-22T19:24:50.996425"
     },
     {
       "id": 1217771,
@@ -4170,14 +6672,14 @@
       "skills": [],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:24:56.844609",
-      "last_seen_at": "2026-12-21T19:38:07.919663"
+      "last_seen_at": "2026-12-22T19:24:50.996425"
     },
     {
       "id": 1217769,
       "title": "审计岗",
       "company": "国电投绿能国际有限公司",
       "brand": "国电投绿能国际",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3Ht6xy1UPw3l2c4Phx2sGGAI.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/49ZXub4iReuO3GjFNu1zeRxz.png",
       "company_tags": [
         "soe"
       ],
@@ -4229,7 +6731,7 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:24:56.844609",
-      "last_seen_at": "2026-12-21T19:38:31.218395"
+      "last_seen_at": "2026-12-22T19:24:50.996425"
     },
     {
       "id": 1217710,
@@ -4281,14 +6783,14 @@
       "skills": [],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:22:13.979718",
-      "last_seen_at": "2026-12-21T19:23:20.260502"
+      "last_seen_at": "2026-12-22T19:22:15.872487"
     },
     {
       "id": 1217699,
       "title": "涉外法务岗",
       "company": "国电投绿能国际有限公司",
       "brand": "国电投绿能国际",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3Ht6xy1UPw3l2c4Phx2sGGAI.png",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/49ZXub4iReuO3GjFNu1zeRxz.png",
       "company_tags": [
         "soe"
       ],
@@ -4341,7 +6843,7 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:21:42.334429",
-      "last_seen_at": "2026-12-21T19:43:28.985767"
+      "last_seen_at": "2026-12-22T19:21:46.044380"
     },
     {
       "id": 1217697,
@@ -4388,66 +6890,7 @@
       "skills": [],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:21:42.334429",
-      "last_seen_at": "2026-12-21T19:43:16.017964"
-    },
-    {
-      "id": 1217695,
-      "title": "审计岗",
-      "company": "国电投绿能国际有限公司",
-      "brand": "国电投绿能国际",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3Ht6xy1UPw3l2c4Phx2sGGAI.png",
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=232402409228339345",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "人力/财务/行政",
-      "subcategory": "财务",
-      "category_l3": "审计",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "能源",
-        "化工/材料"
-      ],
-      "majors": [
-        "金融学类",
-        "法学",
-        "工商管理类",
-        "会计学",
-        "审计学"
-      ],
-      "graduation_requirement": "应届生",
-      "major_requirement": "硕士研究生，审计类、会计类、金融学类、法学、工商管理类等相关专业。",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "英语可作为工作语言",
-        "雅思6.5分及以上同等英语能力"
-      ],
-      "posted_at": "2026-12-20T16:00:00",
-      "first_seen_at": "2026-12-21T19:21:42.334429",
-      "last_seen_at": "2026-12-21T19:44:22.441594"
+      "last_seen_at": "2026-12-22T19:21:46.044380"
     },
     {
       "id": 1217432,
@@ -4498,14 +6941,14 @@
       "skills": [],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:11:21.274400",
-      "last_seen_at": "2026-12-21T19:12:11.356863"
+      "last_seen_at": "2026-12-22T19:11:23.116090"
     },
     {
       "id": 1217359,
       "title": "焊接工艺师",
       "company": "湖南航天诚远精密机械有限公司",
       "brand": "湖南航天诚远精密机械",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1uXTqcvmgXr2pj9eN266sgs.png",
       "company_tags": [
         "soe"
       ],
@@ -4550,14 +6993,14 @@
       "skills": [],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:07:10.902003",
-      "last_seen_at": "2026-12-21T19:08:09.657828"
+      "last_seen_at": "2026-12-22T19:07:02.115617"
     },
     {
       "id": 1217358,
       "title": "项目调度",
       "company": "湖南航天诚远精密机械有限公司",
       "brand": "湖南航天诚远精密机械",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1uXTqcvmgXr2pj9eN266sgs.png",
       "company_tags": [
         "soe"
       ],
@@ -4604,7 +7047,7 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:07:10.902003",
-      "last_seen_at": "2026-12-21T19:08:18.197691"
+      "last_seen_at": "2026-12-22T19:07:02.115617"
     },
     {
       "id": 1217357,
@@ -4658,7 +7101,7 @@
       "skills": [],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:07:10.902003",
-      "last_seen_at": "2026-12-21T19:08:23.790551"
+      "last_seen_at": "2026-12-22T19:07:02.115617"
     },
     {
       "id": 1217356,
@@ -4719,7 +7162,7 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:07:10.902003",
-      "last_seen_at": "2026-12-21T19:08:29.831834"
+      "last_seen_at": "2026-12-22T19:07:02.115617"
     },
     {
       "id": 1217355,
@@ -4772,7 +7215,7 @@
       "skills": [],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:07:10.902003",
-      "last_seen_at": "2026-12-21T19:08:23.955233"
+      "last_seen_at": "2026-12-22T19:07:02.115617"
     },
     {
       "id": 1217353,
@@ -4824,14 +7267,14 @@
       "skills": [],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:07:10.902003",
-      "last_seen_at": "2026-12-21T19:08:44.089612"
+      "last_seen_at": "2026-12-22T19:07:02.115617"
     },
     {
       "id": 1217350,
       "title": "电装主管工艺师",
       "company": "湖南航天诚远精密机械有限公司",
       "brand": "湖南航天诚远精密机械",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1uXTqcvmgXr2pj9eN266sgs.png",
       "company_tags": [
         "soe"
       ],
@@ -4881,7 +7324,7 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:07:10.902003",
-      "last_seen_at": "2026-12-21T20:30:21.047698"
+      "last_seen_at": "2026-12-22T19:07:02.115617"
     },
     {
       "id": 1217339,
@@ -4932,177 +7375,14 @@
       "skills": [],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:06:59.710227",
-      "last_seen_at": "2026-12-21T20:31:21.677573"
-    },
-    {
-      "id": 1217337,
-      "title": "调度室调度操作岗",
-      "company": "连云港新东方国际货柜码头有限公司",
-      "brand": "连云港新东方国际货柜码头",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1SkdGYqdU9h2oQdNE3irANx.ico",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=232411030636988560",
-      "status": "open",
-      "cities": [
-        "连云港"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "江苏",
-          "city": "连云港"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "供应链/物流",
-      "subcategory": "物流",
-      "category_l3": "调度员",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "交通/物流"
-      ],
-      "majors": [
-        "交通运输",
-        "物流管理"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "本科及以上学历，交通运输、物流管理、国际航运等专业；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 5000,
-      "salary_max": 8000,
-      "skills": [
-        "英语水平良好",
-        "大学英语四级（CET-4）以上证书",
-        "谈判能力",
-        "日常办公软件"
-      ],
-      "posted_at": "2026-12-20T16:00:00",
-      "first_seen_at": "2026-12-21T19:06:56.378098",
-      "last_seen_at": "2026-12-21T20:32:20.517683"
-    },
-    {
-      "id": 1217336,
-      "title": "供电及设施码头操作岗",
-      "company": "连云港新东方国际货柜码头有限公司",
-      "brand": "连云港新东方国际货柜码头",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1SkdGYqdU9h2oQdNE3irANx.ico",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=232412330367916030",
-      "status": "open",
-      "cities": [
-        "连云港"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "江苏",
-          "city": "连云港"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "电气/自动化",
-      "category_l3": null,
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "交通/物流"
-      ],
-      "majors": [],
-      "graduation_requirement": "应届生",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 5000,
-      "salary_max": 8000,
-      "skills": [
-        "设施维修保障能力",
-        "组织计划能力",
-        "沟通能力"
-      ],
-      "posted_at": "2026-12-20T16:00:00",
-      "first_seen_at": "2026-12-21T19:06:56.378098",
-      "last_seen_at": "2026-12-21T20:32:23.795078"
-    },
-    {
-      "id": 1217335,
-      "title": "财务部财务会计岗",
-      "company": "连云港新东方国际货柜码头有限公司",
-      "brand": "连云港新东方国际货柜码头",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1SkdGYqdU9h2oQdNE3irANx.ico",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=232412605849798798",
-      "status": "open",
-      "cities": [
-        "连云港"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "江苏",
-          "city": "连云港"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "人力/财务/行政",
-      "subcategory": "财务",
-      "category_l3": null,
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "交通/物流"
-      ],
-      "majors": [
-        "会计学",
-        "财务管理",
-        "审计学"
-      ],
-      "graduation_requirement": "应届生",
-      "major_requirement": "统招本科及以上学历，会计学、审计学、财务管理、税务等相关专业，持有初级会计专业技术资格证书优先；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 5000,
-      "salary_max": 8000,
-      "skills": [],
-      "posted_at": "2026-12-20T16:00:00",
-      "first_seen_at": "2026-12-21T19:06:56.378098",
-      "last_seen_at": "2026-12-21T20:32:15.427673"
+      "last_seen_at": "2026-12-22T19:06:51.909820"
     },
     {
       "id": 1217334,
       "title": "科研管理岗",
       "company": "北矿科技股份有限公司",
       "brand": "北矿科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/361XCk1KbVjq1HbbxcY8Kl3.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4l8KPbLI1cVssCOs2wx4z6.png",
       "company_tags": [
         "soe",
         "listed"
@@ -5151,14 +7431,14 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:06:54.699306",
-      "last_seen_at": "2026-12-21T20:32:14.901244"
+      "last_seen_at": "2026-12-22T19:06:39.218455"
     },
     {
       "id": 1217333,
       "title": "研发工程师",
       "company": "江苏北矿金属循环利用科技有限公司",
       "brand": "江苏北矿金属循环利用科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/32iKeU134clU3Nxp2bzqdYe.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2hXlVK3ZbSoe3FToyx22GoZO.png",
       "company_tags": [
         "soe"
       ],
@@ -5212,7 +7492,7 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:06:54.699306",
-      "last_seen_at": "2026-12-21T20:32:32.062396"
+      "last_seen_at": "2026-12-22T19:06:39.218455"
     },
     {
       "id": 1217307,
@@ -5277,7 +7557,7 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:06:03.131071",
-      "last_seen_at": "2026-12-21T19:07:24.849799"
+      "last_seen_at": "2026-12-22T19:05:27.716726"
     },
     {
       "id": 1217306,
@@ -5338,7 +7618,7 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:06:03.131071",
-      "last_seen_at": "2026-12-21T19:07:31.245058"
+      "last_seen_at": "2026-12-22T19:05:27.716726"
     },
     {
       "id": 1217305,
@@ -5395,7 +7675,7 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:06:03.131071",
-      "last_seen_at": "2026-12-21T19:07:17.832857"
+      "last_seen_at": "2026-12-22T19:05:27.716726"
     },
     {
       "id": 1217304,
@@ -5455,14 +7735,14 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:06:03.131071",
-      "last_seen_at": "2026-12-21T19:07:23.791528"
+      "last_seen_at": "2026-12-22T19:05:27.716726"
     },
     {
       "id": 1217296,
       "title": "通用管理岗",
       "company": "广东中远海运重工有限公司",
       "brand": "广东中远海运重工",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/lB0gSiTz3cskYp4tTc1F.png",
       "company_tags": [
         "soe"
       ],
@@ -5511,14 +7791,14 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:06:03.131071",
-      "last_seen_at": "2026-12-21T20:34:25.655467"
+      "last_seen_at": "2026-12-22T19:05:27.716726"
     },
     {
       "id": 1217295,
       "title": "生产管理/技术设计岗",
       "company": "广东中远海运重工有限公司",
       "brand": "广东中远海运重工",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/lB0gSiTz3cskYp4tTc1F.png",
       "company_tags": [
         "soe"
       ],
@@ -5567,14 +7847,14 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:06:03.131071",
-      "last_seen_at": "2026-12-21T20:34:25.958076"
+      "last_seen_at": "2026-12-22T19:05:27.716726"
     },
     {
       "id": 1217294,
       "title": "生产操作工",
       "company": "广东中远海运重工有限公司",
       "brand": "广东中远海运重工",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/lB0gSiTz3cskYp4tTc1F.png",
       "company_tags": [
         "soe"
       ],
@@ -5623,14 +7903,14 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:06:03.131071",
-      "last_seen_at": "2026-12-21T20:34:30.141692"
+      "last_seen_at": "2026-12-22T19:05:27.716726"
     },
     {
       "id": 1217292,
       "title": "财务管理岗",
       "company": "中远海运（广州）有限公司",
       "brand": "中远海运",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/lB0gSiTz3cskYp4tTc1F.png",
       "company_tags": [
         "soe"
       ],
@@ -5680,14 +7960,14 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:06:03.131071",
-      "last_seen_at": "2026-12-21T20:34:18.316166"
+      "last_seen_at": "2026-12-22T19:05:27.716726"
     },
     {
       "id": 1217289,
       "title": "航运管理岗",
       "company": "中远海运（广州）有限公司",
       "brand": "中远海运",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/lB0gSiTz3cskYp4tTc1F.png",
       "company_tags": [
         "soe"
       ],
@@ -5737,14 +8017,14 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:06:03.131071",
-      "last_seen_at": "2026-12-21T20:37:39.177930"
+      "last_seen_at": "2026-12-22T19:05:27.716726"
     },
     {
       "id": 1217288,
       "title": "产品研发岗",
       "company": "中远海运（广州）有限公司",
       "brand": "中远海运",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/lB0gSiTz3cskYp4tTc1F.png",
       "company_tags": [
         "soe"
       ],
@@ -5797,14 +8077,14 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:06:03.131071",
-      "last_seen_at": "2026-12-21T20:37:38.299490"
+      "last_seen_at": "2026-12-22T19:05:27.716726"
     },
     {
       "id": 1217287,
       "title": "引擎开发工程师",
       "company": "中远海运（广州）有限公司",
       "brand": "中远海运",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/lB0gSiTz3cskYp4tTc1F.png",
       "company_tags": [
         "soe"
       ],
@@ -5868,14 +8148,14 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:06:03.131071",
-      "last_seen_at": "2026-12-21T20:37:35.649437"
+      "last_seen_at": "2026-12-22T19:05:27.716726"
     },
     {
       "id": 1217286,
       "title": "电子海图制图算法工程师",
       "company": "中远海运（广州）有限公司",
       "brand": "中远海运",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/lB0gSiTz3cskYp4tTc1F.png",
       "company_tags": [
         "soe"
       ],
@@ -5945,98 +8225,39 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T19:06:03.131071",
-      "last_seen_at": "2026-12-21T20:37:31.199844"
+      "last_seen_at": "2026-12-22T19:05:27.716726"
     },
     {
-      "id": 1217272,
-      "title": "调度室调度操作岗",
-      "company": "连云港新东方国际货柜码头有限公司",
-      "brand": "连云港新东方国际货柜码头",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1SkdGYqdU9h2oQdNE3irANx.ico",
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=232411030636988560",
+      "id": 1220655,
+      "title": "短视频运营理财顾问",
+      "company": "东莞证券股份有限公司佛山禅城季华五路证券营业部",
+      "brand": "东莞证券股份有限公司佛山禅城季华五路证券营业部",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MgsLdAEKOJ32PfEXDcHFH.png",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=232175231563729031",
       "status": "open",
       "cities": [
-        "连云港"
+        "佛山"
       ],
       "locations": [
         {
           "country": "CN",
-          "province": "江苏",
-          "city": "连云港"
+          "province": "广东",
+          "city": "佛山"
         }
       ],
       "recruit_type": "campus",
-      "category": "供应链/物流",
-      "subcategory": "物流",
-      "category_l3": "调度员",
+      "category": "销售",
+      "subcategory": "金融销售",
+      "category_l3": "证券经纪人",
       "education_min": "bachelor",
       "years_min": null,
       "years_max": null,
       "industries": [
-        "交通/物流"
-      ],
-      "majors": [
-        "交通运输",
-        "物流管理"
-      ],
-      "graduation_requirement": "应届生",
-      "major_requirement": "本科及以上学历，交通运输、物流管理、国际航运等专业；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 5000,
-      "salary_max": 8000,
-      "skills": [
-        "英语水平良好",
-        "大学英语四级（CET-4）以上证书",
-        "谈判能力",
-        "日常办公软件"
-      ],
-      "posted_at": "2026-12-20T16:00:00",
-      "first_seen_at": "2026-12-21T19:06:03.131071",
-      "last_seen_at": "2026-12-21T20:38:16.174311"
-    },
-    {
-      "id": 1217271,
-      "title": "供电及设施码头操作岗",
-      "company": "连云港新东方国际货柜码头有限公司",
-      "brand": "连云港新东方国际货柜码头",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1SkdGYqdU9h2oQdNE3irANx.ico",
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=232412330367916030",
-      "status": "open",
-      "cities": [
-        "连云港"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "江苏",
-          "city": "连云港"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "电气/自动化",
-      "category_l3": null,
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "交通/物流"
+        "金融"
       ],
       "majors": [],
-      "graduation_requirement": "应届生",
+      "graduation_requirement": "暂未取得资格证者可协助培训考试（未毕业也可报名）",
       "major_requirement": null,
       "major_status": "unknown",
       "overseas_students": null,
@@ -6046,77 +8267,75 @@
       "accepts_fresh_grad": true,
       "deadline": null,
       "internship": null,
-      "salary_min": 5000,
-      "salary_max": 8000,
+      "salary_min": 6000,
+      "salary_max": 20000,
       "skills": [
-        "设施维修保障能力",
-        "组织计划能力"
+        "证券从业资格",
+        "投资顾问资格证",
+        "证券交易规则和证券投资原理",
+        "股票、债券和基金等的基本知识"
       ],
-      "posted_at": "2026-12-20T16:00:00",
-      "first_seen_at": "2026-12-21T19:06:03.131071",
-      "last_seen_at": "2026-12-21T20:38:27.318820"
+      "posted_at": "2026-12-19T16:53:34",
+      "first_seen_at": "2026-12-22T20:19:18.657750",
+      "last_seen_at": "2026-12-22T20:24:33.591678"
     },
     {
-      "id": 1217148,
-      "title": "图古日格金矿-选冶技术岗(J31760)",
-      "company": "中核（内蒙古）图古日格金矿有限公司",
-      "brand": "中核图古日格金矿",
-      "company_logo_url": null,
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://cnnc.zhiye.com/campus/detail?jobAdId=a7796bc7-991c-4834-9a25-69bcdbc7aa56",
+      "id": 1220656,
+      "title": "互联网短视频理财顾问",
+      "company": "东莞证券股份有限公司佛山禅城季华五路证券营业部",
+      "brand": "东莞证券股份有限公司佛山禅城季华五路证券营业部",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1MgsLdAEKOJ32PfEXDcHFH.png",
+      "company_tags": [],
+      "url": "https://www.iguopin.com/job/detail?id=232175132762707976",
       "status": "open",
       "cities": [
-        "巴彦淖尔"
+        "佛山"
       ],
       "locations": [
         {
           "country": "CN",
-          "province": "内蒙古",
-          "city": "巴彦淖尔"
+          "province": "广东",
+          "city": "佛山"
         }
       ],
       "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "能源/地质",
-      "category_l3": null,
+      "category": "销售",
+      "subcategory": "金融销售",
+      "category_l3": "理财顾问",
       "education_min": "bachelor",
       "years_min": null,
       "years_max": null,
       "industries": [
-        "能源",
-        "化工/材料"
+        "金融"
       ],
-      "majors": [
-        "材料化学",
-        "冶金工程",
-        "化学工程与工艺",
-        "矿物加工工程"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "大学本科及以上学历，矿物加工工程、化学工程与工艺、无机化学、材料化学、冶金工程、矿业工程等相关专业；",
-      "major_status": "required",
+      "majors": [],
+      "graduation_requirement": "1、取得证券从业资格;暂未取得资格证者可协助考试(未毕业也可报名);\n3、应届毕业生，具有金融相关工作经验者或市场销售相关经验者优先录用;",
+      "major_requirement": null,
+      "major_status": "unknown",
       "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
+      "experience_level": "unlimited",
+      "experience_requirement": "经验不限",
       "graduation_years": [],
       "accepts_fresh_grad": true,
       "deadline": null,
       "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-20T01:16:43",
-      "first_seen_at": "2026-12-20T20:12:51.838653",
-      "last_seen_at": "2026-12-21T20:15:30.838269"
+      "salary_min": 6000,
+      "salary_max": 11000,
+      "skills": [
+        "证券从业资格证",
+        "证券交易规则和证券投资原理",
+        "股票、债券和基金等的基本知识"
+      ],
+      "posted_at": "2026-12-19T16:51:52",
+      "first_seen_at": "2026-12-22T20:19:18.657750",
+      "last_seen_at": "2026-12-22T20:24:15.808706"
     },
     {
       "id": 1218930,
       "title": "项目试验检测",
       "company": "浙江交工集团股份有限公司",
       "brand": "浙江交工集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/35OWRO2hMwsO2vjqmf1PygqE.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2igv2lMDV5s1vRiwi3rakXj.png",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=232275493800380563",
       "status": "open",
@@ -6158,14 +8377,14 @@
       "skills": [],
       "posted_at": "2026-12-19T16:00:17",
       "first_seen_at": "2026-12-21T20:56:22.838487",
-      "last_seen_at": "2026-12-21T21:16:32.634098"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1218931,
       "title": "综合行政岗",
       "company": "浙江交工集团股份有限公司",
       "brand": "浙江交工集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/35OWRO2hMwsO2vjqmf1PygqE.ico",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2igv2lMDV5s1vRiwi3rakXj.png",
       "company_tags": [],
       "url": "https://www.iguopin.com/job/detail?id=232275457175718027",
       "status": "open",
@@ -6204,7 +8423,7 @@
       "skills": [],
       "posted_at": "2026-12-19T16:00:00",
       "first_seen_at": "2026-12-21T20:56:22.838487",
-      "last_seen_at": "2026-12-21T21:16:24.479157"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1217151,
@@ -6258,7 +8477,7 @@
       ],
       "posted_at": "2026-12-19T15:12:54.477000",
       "first_seen_at": "2026-12-20T20:12:23.356984",
-      "last_seen_at": "2026-12-21T20:26:22.871382"
+      "last_seen_at": "2026-12-22T20:34:22.608258"
     },
     {
       "id": 1217150,
@@ -6317,7 +8536,7 @@
       ],
       "posted_at": "2026-12-19T15:10:38.267000",
       "first_seen_at": "2026-12-20T20:12:23.356984",
-      "last_seen_at": "2026-12-21T20:26:22.871382"
+      "last_seen_at": "2026-12-22T20:34:22.608258"
     },
     {
       "id": 1217149,
@@ -6372,18 +8591,18 @@
       "salary_min": null,
       "salary_max": null,
       "skills": [
-        "大学英语六级（CET-6）及以上水平"
+        "大学英语六级（CET-6）"
       ],
       "posted_at": "2026-12-19T15:08:25.123000",
       "first_seen_at": "2026-12-20T20:12:23.356984",
-      "last_seen_at": "2026-12-21T20:26:22.871382"
+      "last_seen_at": "2026-12-22T21:10:27.391265"
     },
     {
       "id": 1217297,
       "title": "操作业务岗",
       "company": "广州南沙海港集装箱码头有限公司",
       "brand": "广州南沙海港集装箱码头",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1ecRuh2Hr29f1FcTrf38lOkA.png",
       "company_tags": [
         "soe"
       ],
@@ -6431,7 +8650,7 @@
       ],
       "posted_at": "2026-12-18T16:00:00",
       "first_seen_at": "2026-12-21T19:06:03.131071",
-      "last_seen_at": "2026-12-21T20:34:21.510377"
+      "last_seen_at": "2026-12-22T19:05:27.716726"
     },
     {
       "id": 1215938,
@@ -6483,7 +8702,7 @@
       "skills": [],
       "posted_at": "2026-12-18T08:32:39",
       "first_seen_at": "2026-12-18T20:15:31.559681",
-      "last_seen_at": "2026-12-21T20:15:30.838269"
+      "last_seen_at": "2026-12-22T20:30:50.834148"
     },
     {
       "id": 1215939,
@@ -6539,7 +8758,7 @@
       ],
       "posted_at": "2026-12-18T08:32:16",
       "first_seen_at": "2026-12-18T20:15:31.559681",
-      "last_seen_at": "2026-12-21T20:15:30.838269"
+      "last_seen_at": "2026-12-22T20:30:50.834148"
     },
     {
       "id": 1215940,
@@ -6595,7 +8814,7 @@
       ],
       "posted_at": "2026-12-18T08:31:47",
       "first_seen_at": "2026-12-18T20:15:31.559681",
-      "last_seen_at": "2026-12-21T20:15:30.838269"
+      "last_seen_at": "2026-12-22T20:30:50.834148"
     },
     {
       "id": 1215941,
@@ -6648,14 +8867,14 @@
       "skills": [],
       "posted_at": "2026-12-18T08:30:41",
       "first_seen_at": "2026-12-18T20:15:31.559681",
-      "last_seen_at": "2026-12-21T20:15:30.838269"
+      "last_seen_at": "2026-12-22T20:30:50.834148"
     },
     {
       "id": 1215495,
       "title": "质量管理员",
       "company": "国药控股股份有限公司",
       "brand": "国药控股",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Gx7m156vc7Jok4I1cuzXC.png",
       "company_tags": [
         "soe",
         "listed"
@@ -6705,14 +8924,14 @@
       ],
       "posted_at": "2026-12-18T08:19:25",
       "first_seen_at": "2026-12-18T19:24:40.495434",
-      "last_seen_at": "2026-12-21T19:25:26.327494"
+      "last_seen_at": "2026-12-22T19:25:27.102153"
     },
     {
       "id": 1215412,
       "title": "质量管理员",
       "company": "国药控股股份有限公司",
       "brand": "国药控股",
-      "company_logo_url": null,
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Gx7m156vc7Jok4I1cuzXC.png",
       "company_tags": [
         "soe",
         "listed"
@@ -6762,7 +8981,7 @@
       ],
       "posted_at": "2026-12-18T08:19:25",
       "first_seen_at": "2026-12-18T19:22:16.118167",
-      "last_seen_at": "2026-12-21T19:22:13.979718"
+      "last_seen_at": "2026-12-22T19:22:15.872487"
     },
     {
       "id": 1215773,
@@ -6818,7 +9037,7 @@
       "skills": [],
       "posted_at": "2026-12-18T07:27:25",
       "first_seen_at": "2026-12-18T19:53:16.320408",
-      "last_seen_at": "2026-12-21T19:53:16.966463"
+      "last_seen_at": "2026-12-22T20:09:29.736801"
     },
     {
       "id": 1215173,
@@ -6873,7 +9092,7 @@
       ],
       "posted_at": "2026-12-18T07:25:59",
       "first_seen_at": "2026-12-18T19:07:01.508016",
-      "last_seen_at": "2026-12-21T19:06:49.544489"
+      "last_seen_at": "2026-12-22T19:06:30.610643"
     },
     {
       "id": 1215219,
@@ -6931,7 +9150,7 @@
       ],
       "posted_at": "2026-12-18T07:22:28",
       "first_seen_at": "2026-12-18T19:10:16.922376",
-      "last_seen_at": "2026-12-21T19:12:06.042003"
+      "last_seen_at": "2026-12-22T19:11:10.437317"
     },
     {
       "id": 1215174,
@@ -6987,7 +9206,7 @@
       ],
       "posted_at": "2026-12-18T07:21:48",
       "first_seen_at": "2026-12-18T19:07:01.508016",
-      "last_seen_at": "2026-12-21T19:06:49.544489"
+      "last_seen_at": "2026-12-22T19:06:30.610643"
     },
     {
       "id": 1215175,
@@ -7042,7 +9261,7 @@
       ],
       "posted_at": "2026-12-18T07:16:14",
       "first_seen_at": "2026-12-18T19:07:01.508016",
-      "last_seen_at": "2026-12-21T19:06:49.544489"
+      "last_seen_at": "2026-12-22T19:06:30.610643"
     },
     {
       "id": 1215176,
@@ -7097,7 +9316,7 @@
       ],
       "posted_at": "2026-12-18T07:15:22",
       "first_seen_at": "2026-12-18T19:07:01.508016",
-      "last_seen_at": "2026-12-21T19:06:49.544489"
+      "last_seen_at": "2026-12-22T19:06:30.610643"
     },
     {
       "id": 1215177,
@@ -7154,7 +9373,7 @@
       ],
       "posted_at": "2026-12-18T07:07:04",
       "first_seen_at": "2026-12-18T19:07:01.508016",
-      "last_seen_at": "2026-12-21T19:06:49.544489"
+      "last_seen_at": "2026-12-22T19:06:30.610643"
     },
     {
       "id": 1215449,
@@ -7206,7 +9425,7 @@
       ],
       "posted_at": "2026-12-18T07:02:19",
       "first_seen_at": "2026-12-18T19:23:58.212741",
-      "last_seen_at": "2026-12-21T19:24:56.844609"
+      "last_seen_at": "2026-12-22T19:24:50.996425"
     },
     {
       "id": 1215363,
@@ -7258,7 +9477,7 @@
       ],
       "posted_at": "2026-12-18T07:02:19",
       "first_seen_at": "2026-12-18T19:21:38.845127",
-      "last_seen_at": "2026-12-21T19:21:42.334429"
+      "last_seen_at": "2026-12-22T19:21:46.044380"
     },
     {
       "id": 1215774,
@@ -7314,7 +9533,7 @@
       "skills": [],
       "posted_at": "2026-12-18T05:49:58",
       "first_seen_at": "2026-12-18T19:53:16.320408",
-      "last_seen_at": "2026-12-21T19:53:16.966463"
+      "last_seen_at": "2026-12-22T20:09:29.736801"
     },
     {
       "id": 1215100,
@@ -7367,7 +9586,7 @@
       ],
       "posted_at": "2026-12-18T05:49:26",
       "first_seen_at": "2026-12-18T19:05:58.256159",
-      "last_seen_at": "2026-12-21T19:06:03.131071"
+      "last_seen_at": "2026-12-22T19:05:27.716726"
     },
     {
       "id": 1215220,
@@ -7420,7 +9639,7 @@
       "skills": [],
       "posted_at": "2026-12-18T05:42:39",
       "first_seen_at": "2026-12-18T19:10:16.922376",
-      "last_seen_at": "2026-12-21T19:12:06.042003"
+      "last_seen_at": "2026-12-22T19:11:10.437317"
     },
     {
       "id": 1215199,
@@ -7481,7 +9700,7 @@
       ],
       "posted_at": "2026-12-18T03:44:50",
       "first_seen_at": "2026-12-18T19:07:24.930812",
-      "last_seen_at": "2026-12-21T19:07:10.902003"
+      "last_seen_at": "2026-12-22T19:07:02.115617"
     },
     {
       "id": 1215198,
@@ -7540,7 +9759,7 @@
       ],
       "posted_at": "2026-12-18T03:44:50",
       "first_seen_at": "2026-12-18T19:07:24.930812",
-      "last_seen_at": "2026-12-21T19:07:10.902003"
+      "last_seen_at": "2026-12-22T19:07:02.115617"
     },
     {
       "id": 1216363,
@@ -7589,7 +9808,7 @@
       "skills": [],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T20:56:22.557193",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
+      "last_seen_at": "2026-12-22T20:19:18.657750"
     },
     {
       "id": 1215516,
@@ -7657,7 +9876,7 @@
       "skills": [],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:25:21.557797",
-      "last_seen_at": "2026-12-21T19:25:25.500993"
+      "last_seen_at": "2026-12-22T19:25:26.614373"
     },
     {
       "id": 1215511,
@@ -7708,7 +9927,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:25:11.394275",
-      "last_seen_at": "2026-12-21T19:25:16.254882"
+      "last_seen_at": "2026-12-22T19:25:17.041771"
     },
     {
       "id": 1215452,
@@ -7764,7 +9983,7 @@
       "skills": [],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:23:58.212741",
-      "last_seen_at": "2026-12-21T19:24:56.844609"
+      "last_seen_at": "2026-12-22T19:24:50.996425"
     },
     {
       "id": 1215451,
@@ -7818,7 +10037,7 @@
       "skills": [],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:23:58.212741",
-      "last_seen_at": "2026-12-21T19:24:56.844609"
+      "last_seen_at": "2026-12-22T19:24:50.996425"
     },
     {
       "id": 1215450,
@@ -7868,7 +10087,7 @@
       "skills": [],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:23:58.212741",
-      "last_seen_at": "2026-12-21T19:24:56.844609"
+      "last_seen_at": "2026-12-22T19:24:50.996425"
     },
     {
       "id": 1215448,
@@ -7915,7 +10134,7 @@
       "skills": [],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:23:58.212741",
-      "last_seen_at": "2026-12-21T19:24:56.844609"
+      "last_seen_at": "2026-12-22T19:24:50.996425"
     },
     {
       "id": 1215447,
@@ -7962,7 +10181,7 @@
       "skills": [],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:23:58.212741",
-      "last_seen_at": "2026-12-21T19:24:56.844609"
+      "last_seen_at": "2026-12-22T19:24:50.996425"
     },
     {
       "id": 1215446,
@@ -8006,7 +10225,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:23:58.212741",
-      "last_seen_at": "2026-12-21T19:24:56.844609"
+      "last_seen_at": "2026-12-22T19:24:50.996425"
     },
     {
       "id": 1215420,
@@ -8077,7 +10296,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:22:45.097021",
-      "last_seen_at": "2026-12-21T19:22:42.887766"
+      "last_seen_at": "2026-12-22T19:22:44.625343"
     },
     {
       "id": 1215366,
@@ -8133,7 +10352,7 @@
       "skills": [],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:21:38.845127",
-      "last_seen_at": "2026-12-21T19:21:42.334429"
+      "last_seen_at": "2026-12-22T19:21:46.044380"
     },
     {
       "id": 1215365,
@@ -8187,7 +10406,7 @@
       "skills": [],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:21:38.845127",
-      "last_seen_at": "2026-12-21T19:21:42.334429"
+      "last_seen_at": "2026-12-22T19:21:46.044380"
     },
     {
       "id": 1215364,
@@ -8237,7 +10456,7 @@
       "skills": [],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:21:38.845127",
-      "last_seen_at": "2026-12-21T19:21:42.334429"
+      "last_seen_at": "2026-12-22T19:21:46.044380"
     },
     {
       "id": 1215362,
@@ -8284,7 +10503,7 @@
       "skills": [],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:21:38.845127",
-      "last_seen_at": "2026-12-21T19:21:42.334429"
+      "last_seen_at": "2026-12-22T19:21:46.044380"
     },
     {
       "id": 1215361,
@@ -8331,7 +10550,7 @@
       "skills": [],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:21:38.845127",
-      "last_seen_at": "2026-12-21T19:21:42.334429"
+      "last_seen_at": "2026-12-22T19:21:46.044380"
     },
     {
       "id": 1215360,
@@ -8373,7 +10592,7 @@
       "skills": [],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:21:38.845127",
-      "last_seen_at": "2026-12-21T19:21:42.334429"
+      "last_seen_at": "2026-12-22T19:21:46.044380"
     },
     {
       "id": 1215343,
@@ -8425,7 +10644,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:20:14.748878",
-      "last_seen_at": "2026-12-21T19:20:28.424455"
+      "last_seen_at": "2026-12-22T19:20:44.781968"
     },
     {
       "id": 1215342,
@@ -8497,7 +10716,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:19:33.233823",
-      "last_seen_at": "2026-12-21T19:19:40.928312"
+      "last_seen_at": "2026-12-22T19:19:51.901227"
     },
     {
       "id": 1215333,
@@ -8564,7 +10783,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:19:33.233823",
-      "last_seen_at": "2026-12-21T19:19:40.928312"
+      "last_seen_at": "2026-12-22T19:19:51.901227"
     },
     {
       "id": 1215303,
@@ -8616,7 +10835,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:18:59.005851",
-      "last_seen_at": "2026-12-21T19:19:05.644623"
+      "last_seen_at": "2026-12-22T19:19:08.957721"
     },
     {
       "id": 1215205,
@@ -8688,7 +10907,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:08:00.558903",
-      "last_seen_at": "2026-12-21T19:07:04.890131"
+      "last_seen_at": "2026-12-22T19:07:45.167117"
     },
     {
       "id": 1215123,
@@ -8744,7 +10963,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:05:58.256159",
-      "last_seen_at": "2026-12-21T19:06:03.131071"
+      "last_seen_at": "2026-12-22T19:05:27.716726"
     },
     {
       "id": 1215122,
@@ -8806,7 +11025,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:05:58.256159",
-      "last_seen_at": "2026-12-21T19:06:03.131071"
+      "last_seen_at": "2026-12-22T19:05:27.716726"
     },
     {
       "id": 1215121,
@@ -8863,7 +11082,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:05:58.256159",
-      "last_seen_at": "2026-12-21T19:06:03.131071"
+      "last_seen_at": "2026-12-22T19:05:27.716726"
     },
     {
       "id": 1215120,
@@ -8925,7 +11144,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:05:58.256159",
-      "last_seen_at": "2026-12-21T19:06:03.131071"
+      "last_seen_at": "2026-12-22T19:05:27.716726"
     },
     {
       "id": 1215119,
@@ -8979,7 +11198,7 @@
       "skills": [],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:05:58.256159",
-      "last_seen_at": "2026-12-21T19:06:03.131071"
+      "last_seen_at": "2026-12-22T19:05:27.716726"
     },
     {
       "id": 1215103,
@@ -9037,7 +11256,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:05:58.256159",
-      "last_seen_at": "2026-12-21T19:06:03.131071"
+      "last_seen_at": "2026-12-22T19:05:27.716726"
     },
     {
       "id": 1215096,
@@ -9106,2223 +11325,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T19:05:58.256159",
-      "last_seen_at": "2026-12-21T19:06:03.131071"
-    },
-    {
-      "id": 1215094,
-      "title": "大宗质量管理专员",
-      "company": "中理检验有限公司",
-      "brand": "中理检验",
-      "company_logo_url": null,
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=231970860762667006",
-      "status": "open",
-      "cities": [
-        "北京",
-        "广州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        },
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "广州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "质量安全",
-      "category_l3": null,
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "专业服务"
-      ],
-      "majors": [
-        "应用化学",
-        "材料科学与工程",
-        "计算机科学与技术",
-        "环境科学",
-        "生物医学工程"
-      ],
-      "graduation_requirement": "工作年限=应届生",
-      "major_requirement": "学历与专业：大学本科及以上（如生物医学工程、材料科学与工程、计算机科学与技术、环境科学、应用化学等），具备扎实的理论基础与前沿学术视野。",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "实验室核心实验技术（如质谱分析等，根据实验室方向调整）",
-        "数据分析",
-        "学术写作能力"
-      ],
-      "posted_at": "2026-12-17T16:00:00",
-      "first_seen_at": "2026-12-18T19:05:58.256159",
-      "last_seen_at": "2026-12-21T19:06:03.131071"
-    },
-    {
-      "id": 1215023,
-      "title": "总装技术岗",
-      "company": "中航通飞华南飞机工业有限公司",
-      "brand": "中航通飞华南飞机工业",
-      "company_logo_url": null,
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=231939961509644313",
-      "status": "open",
-      "cities": [
-        "珠海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "珠海"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "机械设计/制造",
-      "category_l3": "工艺工程师",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "机械/制造"
-      ],
-      "majors": [],
-      "graduation_requirement": "应届生",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 9166,
-      "salary_max": 18333,
-      "skills": [],
-      "posted_at": "2026-12-17T16:00:00",
-      "first_seen_at": "2026-12-18T19:01:20.572970",
-      "last_seen_at": "2026-12-21T19:01:26.144183"
-    },
-    {
-      "id": 1215022,
-      "title": "工装技术岗",
-      "company": "中航通飞华南飞机工业有限公司",
-      "brand": "中航通飞华南飞机工业",
-      "company_logo_url": null,
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=231940945292036108",
-      "status": "open",
-      "cities": [
-        "珠海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "珠海"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "机械设计/制造",
-      "category_l3": null,
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "机械/制造"
-      ],
-      "majors": [
-        "工学"
-      ],
-      "graduation_requirement": "应届生",
-      "major_requirement": "117CvKmE.11MzviD/115ZTcrL.114UERok/115ZTcrL.112h19Vi",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 9166,
-      "salary_max": 18333,
-      "skills": [],
-      "posted_at": "2026-12-17T16:00:00",
-      "first_seen_at": "2026-12-18T19:01:20.572970",
-      "last_seen_at": "2026-12-21T19:01:26.144183"
-    },
-    {
-      "id": 1213668,
-      "title": "业务类优才储备（开封区域）",
-      "company": "国药控股河南股份有限公司",
-      "brand": "国药控股河南",
-      "company_logo_url": null,
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=231838728157399054",
-      "status": "open",
-      "cities": [
-        "开封"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "河南",
-          "city": "开封"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "销售",
-      "subcategory": "医疗销售",
-      "category_l3": null,
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [],
-      "graduation_requirement": "应届生",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 4800,
-      "salary_max": 6000,
-      "skills": [],
-      "posted_at": "2026-12-17T09:10:46",
-      "first_seen_at": "2026-12-17T19:23:27.320753",
-      "last_seen_at": "2026-12-21T19:25:26.327494"
-    },
-    {
-      "id": 1213626,
-      "title": "业务类优才储备（开封区域）",
-      "company": "国药控股河南股份有限公司",
-      "brand": "国药控股河南",
-      "company_logo_url": null,
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=231838728157399054",
-      "status": "open",
-      "cities": [
-        "开封"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "河南",
-          "city": "开封"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "销售",
-      "subcategory": "医疗销售",
-      "category_l3": "医药代表",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 4800,
-      "salary_max": 6000,
-      "skills": [],
-      "posted_at": "2026-12-17T09:10:46",
-      "first_seen_at": "2026-12-17T19:21:03.482179",
-      "last_seen_at": "2026-12-21T19:22:13.979718"
-    },
-    {
-      "id": 1213669,
-      "title": "业务类优才储备（平顶山区域）",
-      "company": "国药控股河南股份有限公司",
-      "brand": "国药控股河南",
-      "company_logo_url": null,
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=231838630396561430",
-      "status": "open",
-      "cities": [
-        "平顶山"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "河南",
-          "city": "平顶山"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "销售",
-      "subcategory": "医疗销售",
-      "category_l3": "医药代表",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [],
-      "graduation_requirement": "应届生",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 4800,
-      "salary_max": 6000,
-      "skills": [],
-      "posted_at": "2026-12-17T09:09:16",
-      "first_seen_at": "2026-12-17T19:23:27.320753",
-      "last_seen_at": "2026-12-21T19:25:26.327494"
-    },
-    {
-      "id": 1213627,
-      "title": "业务类优才储备（平顶山区域）",
-      "company": "国药控股河南股份有限公司",
-      "brand": "国药控股河南",
-      "company_logo_url": null,
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=231838630396561430",
-      "status": "open",
-      "cities": [
-        "平顶山"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "河南",
-          "city": "平顶山"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "销售",
-      "subcategory": "医疗销售",
-      "category_l3": null,
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 4800,
-      "salary_max": 6000,
-      "skills": [],
-      "posted_at": "2026-12-17T09:09:16",
-      "first_seen_at": "2026-12-17T19:21:03.482179",
-      "last_seen_at": "2026-12-21T19:22:13.979718"
-    },
-    {
-      "id": 1214874,
-      "title": "人保财险-贵州分公司-综合类-综合方向-2027届校招（贵阳分公司）(J79283)",
-      "company": "中国人保",
-      "brand": "中国人保",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2wjCETifyJH2B9EKG17j1Ni.ico",
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://picc.zhiye.com/campus/detail?jobAdId=a7f8527e-5abe-448b-82b2-033833c881a1",
-      "status": "open",
-      "cities": [
-        "贵阳"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "贵州",
-          "city": "贵阳"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "人力/财务/行政",
-      "subcategory": "行政",
-      "category_l3": "行政专员/助理",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "金融"
-      ],
-      "majors": [
-        "法学"
-      ],
-      "graduation_requirement": "人保财险-贵州分公司-综合类-综合方向-2027届校招（贵阳分公司）(J79283)\n硕士研究生及以上学历，能够按期取得毕业证、学位证。",
-      "major_requirement": "法学相关专业，持有法律职业资格证书优先，综合素质优秀者可不限专业。",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "文字写作",
-        "数据整理",
-        "逻辑分析能力",
-        "沟通协调",
-        "统筹执行",
-        "学习适应能力"
-      ],
-      "posted_at": "2026-12-17T08:04:59",
-      "first_seen_at": "2026-12-17T21:32:19.692534",
-      "last_seen_at": "2026-12-21T21:48:22.737758"
-    },
-    {
-      "id": 1213375,
-      "title": "装备研究院-电气控制开发工程师(010378)",
-      "company": "五矿集团国创中心科技（湖南）有限公司",
-      "brand": "五矿集团国创中心科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3Ojkaq23jzOH1Fdt784dBZV9.ico",
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://www.hotjob.cn/wt/minmetals/web/index?brandCode=1&recruitType=1#postId=290103",
-      "status": "open",
-      "cities": [
-        "长沙"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "湖南",
-          "city": "长沙"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "电子/硬件开发",
-      "category_l3": "系统集成",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "能源",
-        "化工/材料"
-      ],
-      "majors": [
-        "机械工程",
-        "车辆工程",
-        "测控技术与仪器",
-        "电子信息类",
-        "自动化",
-        "机器人工程",
-        "计算机类"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "控制工程、自动化、机器人、机械工程、车辆工程、流体传动与控制、电气工程、测控技术与仪器、计算机、电子信息",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "西门子等主流PLC编程",
-        "逻辑控制程序编写",
-        "通讯组态",
-        "电气原理图、接线图",
-        "端子排、线号管、控制柜接线规范",
-        "实际动手接线能力",
-        "常用传感器、低压电器、驱动器的工作原理与选型接线"
-      ],
-      "posted_at": "2026-12-17T07:52:49",
-      "first_seen_at": "2026-12-17T19:13:35.752895",
-      "last_seen_at": "2026-12-21T19:28:57.762595"
-    },
-    {
-      "id": 1213374,
-      "title": "装备研究院-导航算法工程师(010379)",
-      "company": "五矿集团国创中心科技（湖南）有限公司",
-      "brand": "五矿集团国创中心科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3Ojkaq23jzOH1Fdt784dBZV9.ico",
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://www.hotjob.cn/wt/minmetals/web/index?brandCode=1&recruitType=1#postId=290104",
-      "status": "open",
-      "cities": [
-        "长沙"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "湖南",
-          "city": "长沙"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "人工智能",
-      "category_l3": null,
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "能源",
-        "化工/材料"
-      ],
-      "majors": [
-        "机械工程",
-        "车辆工程",
-        "测控技术与仪器",
-        "电子信息类",
-        "自动化",
-        "机器人工程",
-        "计算机类"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "控制工程、自动化、机器人、机械工程、车辆工程、流体传动与控制、电气工程、测控技术与仪器、计算机、电子信息",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "退化场景SLAM",
-        "多传感器融合定位",
-        "三维建图",
-        "点云处理",
-        "路径规划",
-        "自主探索",
-        "运动控制算法",
-        "仿真与实机验证能力",
-        "C++",
-        "Python",
-        "ROS/ROS2",
-        "PCL",
-        "OpenCV"
-      ],
-      "posted_at": "2026-12-17T07:52:49",
-      "first_seen_at": "2026-12-17T19:13:35.752895",
-      "last_seen_at": "2026-12-21T19:28:57.762595"
-    },
-    {
-      "id": 1213373,
-      "title": "装备研究院-运动控制工程师(010380)",
-      "company": "五矿集团国创中心科技（湖南）有限公司",
-      "brand": "五矿集团国创中心科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3Ojkaq23jzOH1Fdt784dBZV9.ico",
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://www.hotjob.cn/wt/minmetals/web/index?brandCode=1&recruitType=1#postId=290105",
-      "status": "open",
-      "cities": [
-        "长沙"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "湖南",
-          "city": "长沙"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "电气/自动化",
-      "category_l3": "自动化工程师",
-      "education_min": "phd",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "能源",
-        "化工/材料"
-      ],
-      "majors": [
-        "机械工程",
-        "车辆工程",
-        "测控技术与仪器",
-        "电子信息类",
-        "自动化",
-        "机器人工程",
-        "计算机类"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "控制工程、自动化、机器人、机械工程、车辆工程、流体传动与控制、电气工程、测控技术与仪器、计算机、电子信息",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "CANoe",
-        "CANopen",
-        "EtherCAT",
-        "PLC",
-        "电机驱动与功率电子基础"
-      ],
-      "posted_at": "2026-12-17T07:52:49",
-      "first_seen_at": "2026-12-17T19:13:35.752895",
-      "last_seen_at": "2026-12-21T19:28:57.762595"
-    },
-    {
-      "id": 1213372,
-      "title": "装备研究院-线控工程师(010381)",
-      "company": "五矿集团国创中心科技（湖南）有限公司",
-      "brand": "五矿集团国创中心科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3Ojkaq23jzOH1Fdt784dBZV9.ico",
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://www.hotjob.cn/wt/minmetals/web/index?brandCode=1&recruitType=1#postId=290106",
-      "status": "open",
-      "cities": [
-        "长沙"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "湖南",
-          "city": "长沙"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "人工智能",
-      "category_l3": "规控算法",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "能源",
-        "化工/材料"
-      ],
-      "majors": [
-        "机械工程",
-        "车辆工程",
-        "测控技术与仪器",
-        "电子信息类",
-        "自动化",
-        "机器人工程",
-        "计算机类"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "控制工程、自动化、机器人、机械工程、车辆工程、流体传动与控制、电气工程、测控技术与仪器、计算机、电子信息",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "C++/Python",
-        "ROS/ROS2",
-        "MATLAB/Simulink",
-        "运动学动力学建模",
-        "MPC",
-        "阻抗控制"
-      ],
-      "posted_at": "2026-12-17T07:52:49",
-      "first_seen_at": "2026-12-17T19:13:35.752895",
-      "last_seen_at": "2026-12-21T19:28:57.762595"
-    },
-    {
-      "id": 1213371,
-      "title": "装备研究院-车辆控制工程师(010382)",
-      "company": "五矿集团国创中心科技（湖南）有限公司",
-      "brand": "五矿集团国创中心科技",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3Ojkaq23jzOH1Fdt784dBZV9.ico",
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://www.hotjob.cn/wt/minmetals/web/index?brandCode=1&recruitType=1#postId=290107",
-      "status": "open",
-      "cities": [
-        "长沙"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "湖南",
-          "city": "长沙"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "电子/硬件开发",
-      "category_l3": "嵌入式软件工程师",
-      "education_min": "phd",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "能源",
-        "化工/材料"
-      ],
-      "majors": [
-        "机械工程",
-        "车辆工程",
-        "测控技术与仪器",
-        "电子信息类",
-        "自动化",
-        "机器人工程",
-        "计算机类"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "控制工程、自动化、机器人、机械工程、车辆工程、流体传动与控制、电气工程、测控技术与仪器、计算机、电子信息",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "MATLAB/Simulink",
-        "C语言",
-        "电机矢量控制",
-        "车辆动力学",
-        "HIL测试"
-      ],
-      "posted_at": "2026-12-17T07:52:49",
-      "first_seen_at": "2026-12-17T19:13:35.752895",
-      "last_seen_at": "2026-12-21T19:28:57.762595"
-    },
-    {
-      "id": 1216230,
-      "title": "AI视频设计",
-      "company": "上汽集团",
-      "brand": "上汽集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2kH7a2jefP02MMu5T2gdc8O.ico",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://saic-recruit.saicmotor.com/recruit/pc#/position/2093",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "campus",
-      "category": "直播/影视/传媒",
-      "subcategory": "影视媒体",
-      "category_l3": "影视策划",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [
-        "广告学",
-        "传播学",
-        "艺术学",
-        "艺术学理论类"
-      ],
-      "graduation_requirement": "本科及以上，编导、影视制作、广告学、传播学、数字媒体等相关专业，2027年应届毕业生；",
-      "major_requirement": "本科及以上，编导、影视制作、广告学、传播学、数字媒体等相关专业，2027年应届毕业生；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "镜头感知力与审美基础",
-        "基础镜头语言、光影和色彩",
-        "基础文案能力",
-        "脚本、分镜描述"
-      ],
-      "posted_at": "2026-12-17T07:28:42",
-      "first_seen_at": "2026-12-18T20:53:04.840955",
-      "last_seen_at": "2026-12-21T21:06:22.679955"
-    },
-    {
-      "id": 1214248,
-      "title": "2027届校招中交长江（重庆）水利工程有限公司项目现场技术员(J49548)",
-      "company": "中交长江（重庆）水利工程有限公司",
-      "brand": "中交长江水利工程",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/Rb9Nj1qiVxT2XcE4U3OtsWw.png",
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://ccccltd.zhiye.com/campus/detail?jobAdId=1b80ff34-36e4-4b6a-92dd-3d9383a35df8",
-      "status": "open",
-      "cities": [
-        "重庆"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "重庆",
-          "city": "重庆"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "房地产/建筑",
-      "subcategory": "工程管理",
-      "category_l3": "施工员",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "建筑/房地产"
-      ],
-      "majors": [
-        "水利水电工程"
-      ],
-      "graduation_requirement": "2027届校招中交长江（重庆）水利工程有限公司项目现场技术员(J49548)\n2027届应届全日制本科及以上学历；",
-      "major_requirement": "水利水电、水利水电工程等相关专业；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "施工技术规范和技术标准"
-      ],
-      "posted_at": "2026-12-17T02:36:00",
-      "first_seen_at": "2026-12-17T19:58:13.167047",
-      "last_seen_at": "2026-12-21T20:05:35.813287"
-    },
-    {
-      "id": 1214065,
-      "title": "沧县支公司-团体客户经理",
-      "company": "中华联合财产保险股份有限公司沧州中心支公司",
-      "brand": "中华联合财产保险股份有限公司沧州中心支公司",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/9GJHi41B4r04hPc9334ZJ8F.png",
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=231797891524462585",
-      "status": "open",
-      "cities": [
-        "沧州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "河北",
-          "city": "沧州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "销售",
-      "subcategory": "金融销售",
-      "category_l3": "保险顾问",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "金融"
-      ],
-      "majors": [],
-      "graduation_requirement": "应届生",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 4000,
-      "salary_max": 7000,
-      "skills": [],
-      "posted_at": "2026-12-17T02:24:57",
-      "first_seen_at": "2026-12-17T19:45:14.262866",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
-    },
-    {
-      "id": 1214066,
-      "title": "沧县支公司-农险维护岗",
-      "company": "中华联合财产保险股份有限公司沧州中心支公司",
-      "brand": "中华联合财产保险股份有限公司沧州中心支公司",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/9GJHi41B4r04hPc9334ZJ8F.png",
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=231797637567743993",
-      "status": "open",
-      "cities": [
-        "沧州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "河北",
-          "city": "沧州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "金融",
-      "subcategory": "保险",
-      "category_l3": "保险理赔",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "金融"
-      ],
-      "majors": [],
-      "graduation_requirement": "应届生",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 4000,
-      "salary_max": 7000,
-      "skills": [],
-      "posted_at": "2026-12-17T02:22:17",
-      "first_seen_at": "2026-12-17T19:45:14.262866",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
-    },
-    {
-      "id": 1214912,
-      "title": "会计",
-      "company": "上海迅邦投资有限公司",
-      "brand": "上海迅邦投资",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3oefGG2Ry35z4zsqeL1G4wPT.png",
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://norincogroupzhaopin.zhiye.com/campus/detail?jobAdId=dd61a359-c43a-43df-867e-e87dd41fb045",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "人力/财务/行政",
-      "subcategory": "财务",
-      "category_l3": "会计",
-      "education_min": "bachelor",
-      "years_min": 3,
-      "years_max": null,
-      "industries": [
-        "机械/制造"
-      ],
-      "majors": [
-        "会计学"
-      ],
-      "graduation_requirement": "工作经验：具有3年及以上财务工作经验（优秀应届毕业生也可）",
-      "major_requirement": "会计学、财经类相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "3_5",
-      "experience_requirement": "工作经验：具有3年及以上财务工作经验（优秀应届毕业生也可）",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "财务专业知识",
-        "数据分析能力",
-        "OFFICE等办公软件",
-        "财务系统"
-      ],
-      "posted_at": "2026-12-17T01:55:15",
-      "first_seen_at": "2026-12-17T21:56:21.312978",
-      "last_seen_at": "2026-12-21T22:06:22.355599"
-    },
-    {
-      "id": 1213664,
-      "title": "发电厂运行岗位",
-      "company": "国能南部生物发电有限公司",
-      "brand": "国能南部生物发电",
-      "company_logo_url": null,
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=231792638611686678",
-      "status": "open",
-      "cities": [
-        "南充"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "四川",
-          "city": "南充"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "能源/地质",
-      "category_l3": null,
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "能源",
-        "化工/材料"
-      ],
-      "majors": [],
-      "graduation_requirement": "本次招聘仅限2027届毕业生，学历要求为本科，条件优异者可放宽至大专学历",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-17T01:30:00",
-      "first_seen_at": "2026-12-17T19:23:05.622562",
-      "last_seen_at": "2026-12-21T19:24:56.844609"
-    },
-    {
-      "id": 1213619,
-      "title": "发电厂运行岗位",
-      "company": "国能南部生物发电有限公司",
-      "brand": "国能南部生物发电",
-      "company_logo_url": null,
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=231792638611686678",
-      "status": "open",
-      "cities": [
-        "南充"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "四川",
-          "city": "南充"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "能源/地质",
-      "category_l3": null,
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "能源",
-        "化工/材料"
-      ],
-      "majors": [],
-      "graduation_requirement": "本次招聘仅限2027届毕业生，学历要求为本科，条件优异者可放宽至大专学历",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-17T01:30:00",
-      "first_seen_at": "2026-12-17T19:20:44.698512",
-      "last_seen_at": "2026-12-21T19:21:42.334429"
-    },
-    {
-      "id": 1213424,
-      "title": "广西电力职业技术学院",
-      "company": "中国广核集团",
-      "brand": "中国广核集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3njNxENXC111G4BmS17Wr28.png",
-      "company_tags": [],
-      "url": "https://sc.hotjob.cn/wt/CGN/web/index?brandCode=1&recruitType=1#postId=321501",
-      "status": "open",
-      "cities": [
-        "南宁"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广西",
-          "city": "南宁"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": null,
-      "subcategory": null,
-      "category_l3": null,
-      "education_min": null,
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "能源",
-        "化工/材料"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届 / 无经验",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-17T01:02:35",
-      "first_seen_at": "2026-12-17T19:15:22.539567",
-      "last_seen_at": "2026-12-21T19:30:49.995817"
-    },
-    {
-      "id": 1213165,
-      "title": "水泥工艺助理",
-      "company": "中国中材海外科技发展有限公司",
-      "brand": "中国中材海外科技发展",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3gxeVeThEIQ4hTDQQYd3Ik.png",
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=231787496982185238",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "其他生产制造职位",
-      "category_l3": "其他生产制造职位",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "建筑/房地产"
-      ],
-      "majors": [
-        "无机非金属材料工程"
-      ],
-      "graduation_requirement": "应届生",
-      "major_requirement": "无机非金属材料相关专业，本科及以上学历；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 12000,
-      "salary_max": 15000,
-      "skills": [
-        "大学英语四级及以上",
-        "英语沟通能力",
-        "CAD绘图软件",
-        "办公软件"
-      ],
-      "posted_at": "2026-12-17T00:41:47",
-      "first_seen_at": "2026-12-17T19:05:48.169724",
-      "last_seen_at": "2026-12-21T19:06:27.095278"
-    },
-    {
-      "id": 1213166,
-      "title": "新能源业务助理",
-      "company": "中国中材海外科技发展有限公司",
-      "brand": "中国中材海外科技发展",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3gxeVeThEIQ4hTDQQYd3Ik.png",
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=231787428480812310",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "销售",
-      "subcategory": "销售",
-      "category_l3": "渠道销售",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "建筑/房地产"
-      ],
-      "majors": [
-        "贸易经济",
-        "法律英语",
-        "工程管理"
-      ],
-      "graduation_requirement": "应届生",
-      "major_requirement": "新能源、贸易、法律、工程管理等相关专业，本科及以上学历；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 12000,
-      "salary_max": 15000,
-      "skills": [
-        "大学英语六级",
-        "英语沟通能力",
-        "文字功底"
-      ],
-      "posted_at": "2026-12-17T00:41:05",
-      "first_seen_at": "2026-12-17T19:05:48.169724",
-      "last_seen_at": "2026-12-21T19:06:27.095278"
-    },
-    {
-      "id": 1213167,
-      "title": "财务助理",
-      "company": "中国中材海外科技发展有限公司",
-      "brand": "中国中材海外科技发展",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3gxeVeThEIQ4hTDQQYd3Ik.png",
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=231787319009477914",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "人力/财务/行政",
-      "subcategory": "财务",
-      "category_l3": "会计",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "建筑/房地产"
-      ],
-      "majors": [
-        "管理学"
-      ],
-      "graduation_requirement": "应届生",
-      "major_requirement": "财会类相关专业，本科及以上学历;",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 11000,
-      "salary_max": 14000,
-      "skills": [
-        "大学英语四级",
-        "国家和北京财务政策、法律法规、标准及规范"
-      ],
-      "posted_at": "2026-12-17T00:40:01",
-      "first_seen_at": "2026-12-17T19:05:48.169724",
-      "last_seen_at": "2026-12-21T19:06:27.095278"
-    },
-    {
-      "id": 1213169,
-      "title": "工程项目助理",
-      "company": "中国中材海外科技发展有限公司",
-      "brand": "中国中材海外科技发展",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3gxeVeThEIQ4hTDQQYd3Ik.png",
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=231787219520587030",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "房地产/建筑",
-      "subcategory": "工程管理",
-      "category_l3": null,
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "建筑/房地产"
-      ],
-      "majors": [
-        "机械类",
-        "土木工程",
-        "工程管理"
-      ],
-      "graduation_requirement": "应届生",
-      "major_requirement": "大学本科及以上学历，工程管理、土木工程、机械等相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 12000,
-      "salary_max": 15000,
-      "skills": [
-        "大学英语四级及以上",
-        "英语读写能力",
-        "项目管理流程和工具",
-        "办公常用应用软件"
-      ],
-      "posted_at": "2026-12-17T00:38:55",
-      "first_seen_at": "2026-12-17T19:05:48.169724",
-      "last_seen_at": "2026-12-21T19:06:27.095278"
-    },
-    {
-      "id": 1213170,
-      "title": "国际市场助理",
-      "company": "中国中材海外科技发展有限公司",
-      "brand": "中国中材海外科技发展",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3gxeVeThEIQ4hTDQQYd3Ik.png",
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=231787166957569296",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "销售",
-      "subcategory": "外贸销售",
-      "category_l3": "海外销售",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "建筑/房地产"
-      ],
-      "majors": [
-        "工学",
-        "机械类",
-        "材料类",
-        "电气类",
-        "土木工程"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "国际贸易、材料、土木工程、电气、电力、机械等理工类相关专业，本科及以上学历；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 12000,
-      "salary_max": 15000,
-      "skills": [
-        "大学英语六级",
-        "英语沟通能力",
-        "文字功底"
-      ],
-      "posted_at": "2026-12-17T00:38:27",
-      "first_seen_at": "2026-12-17T19:05:48.169724",
-      "last_seen_at": "2026-12-21T19:06:27.095278"
-    },
-    {
-      "id": 1213665,
-      "title": "会计岗",
-      "company": "中电大别山（湖北）电力发展有限公司",
-      "brand": "中电大别山电力发展",
-      "company_logo_url": null,
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=231791078129272091",
-      "status": "open",
-      "cities": [
-        "黄冈"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "湖北",
-          "city": "黄冈"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "人力/财务/行政",
-      "subcategory": "财务",
-      "category_l3": "会计",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "能源",
-        "化工/材料"
-      ],
-      "majors": [
-        "会计学",
-        "财务管理"
-      ],
-      "graduation_requirement": "应届生",
-      "major_requirement": "要求财会、会计、财务管理等相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "财务、会计及税务基础知识",
-        "财务软件",
-        "办公软件"
-      ],
-      "posted_at": "2026-12-17T00:37:22",
-      "first_seen_at": "2026-12-17T19:23:05.622562",
-      "last_seen_at": "2026-12-21T19:24:56.844609"
-    },
-    {
-      "id": 1213620,
-      "title": "会计岗",
-      "company": "中电大别山（湖北）电力发展有限公司",
-      "brand": "中电大别山电力发展",
-      "company_logo_url": null,
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=231791078129272091",
-      "status": "open",
-      "cities": [
-        "黄冈"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "湖北",
-          "city": "黄冈"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "人力/财务/行政",
-      "subcategory": "财务",
-      "category_l3": "会计",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "能源",
-        "化工/材料"
-      ],
-      "majors": [
-        "会计学",
-        "财务管理"
-      ],
-      "graduation_requirement": "应届生",
-      "major_requirement": "要求财会、会计、财务管理等相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "财务、会计及税务基础知识",
-        "财务软件",
-        "办公软件"
-      ],
-      "posted_at": "2026-12-17T00:37:22",
-      "first_seen_at": "2026-12-17T19:20:44.698512",
-      "last_seen_at": "2026-12-21T19:21:42.334429"
-    },
-    {
-      "id": 1215445,
-      "title": "出纳员",
-      "company": "托里国电投发电有限责任公司",
-      "brand": "托里国电投发电",
-      "company_logo_url": null,
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=231866669922781204",
-      "status": "open",
-      "cities": [
-        "塔城"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "新疆",
-          "city": "塔城"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "人力/财务/行政",
-      "subcategory": "财务",
-      "category_l3": "出纳",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "能源",
-        "化工/材料"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 7000,
-      "salary_max": 10000,
-      "skills": [
-        "银行账户管理",
-        "按规定收付款项",
-        "银行对账",
-        "编制银行存款余额调节表"
-      ],
-      "posted_at": "2026-12-16T16:00:00",
-      "first_seen_at": "2026-12-18T19:23:58.212741",
-      "last_seen_at": "2026-12-21T19:24:56.844609"
-    },
-    {
-      "id": 1215359,
-      "title": "出纳员",
-      "company": "托里国电投发电有限责任公司",
-      "brand": "托里国电投发电",
-      "company_logo_url": null,
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=231866669922781204",
-      "status": "open",
-      "cities": [
-        "塔城"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "新疆",
-          "city": "塔城"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "人力/财务/行政",
-      "subcategory": "财务",
-      "category_l3": "出纳",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "能源",
-        "化工/材料"
-      ],
-      "majors": [],
-      "graduation_requirement": "应届生",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 7000,
-      "salary_max": 10000,
-      "skills": [
-        "银行账户管理",
-        "银行对账",
-        "编制银行存款余额调节表"
-      ],
-      "posted_at": "2026-12-16T16:00:00",
-      "first_seen_at": "2026-12-18T19:21:38.845127",
-      "last_seen_at": "2026-12-21T19:21:42.334429"
-    },
-    {
-      "id": 1214109,
-      "title": "海南水发2027年管培生",
-      "company": "海南省水利水务发展集团有限公司",
-      "brand": "海南省水利水务发展集团",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/46US9y3OXlJf4DdmKGx2CvB.ico",
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=231833530307446782",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "campus",
-      "category": "其他",
-      "subcategory": "其他职位类别",
-      "category_l3": "其他职位",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "能源",
-        "化工/材料"
-      ],
-      "majors": [
-        "法学类",
-        "土木类",
-        "水利类",
-        "环境科学与工程类",
-        "工商管理类",
-        "公共管理类"
-      ],
-      "graduation_requirement": "海南水发2027年管培生\n学历及专业要求：2026年以来毕业的高等院校统招硕士研究生及以上学历毕业生（未实际缴存社保），其中水利类专业管培生5名；土木类、环境科学与工程类专业管培生5名；法学类、工商管理类、公共管理类专业8名",
-      "major_requirement": "学历及专业要求：2026年以来毕业的高等院校统招硕士研究生及以上学历毕业生（未实际缴存社保），其中水利类专业管培生5名；土木类、环境科学与工程类专业管培生5名；法学类、工商管理类、公共管理类专业8名",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [
-        2026,
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "沟通协调能力",
-        "发现问题和解决问题能力",
-        "文字功底",
-        "学习能力",
-        "办公软件"
-      ],
-      "posted_at": "2026-12-16T16:00:00",
-      "first_seen_at": "2026-12-17T19:45:14.262866",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
-    },
-    {
-      "id": 1214097,
-      "title": "2027年应届管培生",
-      "company": "上海汽车集团股份有限公司乘用车郑州分公司",
-      "brand": "上海汽车集团股份有限公司乘用车郑州分公司",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2kH7a2jefP02MMu5T2gdc8O.ico",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=231799601592538986",
-      "status": "open",
-      "cities": [
-        "郑州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "河南",
-          "city": "郑州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "其他",
-      "subcategory": "其他职位类别",
-      "category_l3": "其他职位",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [
-        "机电技术教育",
-        "电气类",
-        "电气工程及其自动化"
-      ],
-      "graduation_requirement": "2027年应届管培生",
-      "major_requirement": "电气/机电/汽车相关学历",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 6000,
-      "salary_max": 11000,
-      "skills": [
-        "英语成绩通过4/6级",
-        "Office软件",
-        "表达沟通能力",
-        "读图、识图能力"
-      ],
-      "posted_at": "2026-12-16T16:00:00",
-      "first_seen_at": "2026-12-17T19:45:14.262866",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
-    },
-    {
-      "id": 1214048,
-      "title": "技术助理/分析师（地质、采矿、选矿相关专业）",
-      "company": "白银有色（北京）国际投资有限公司",
-      "brand": "白银有色国际投资",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/pheBV34sEwUSD99i3UqGmD.ico",
-      "company_tags": [],
-      "url": "https://www.iguopin.com/job/detail?id=231799062859352061",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "能源/地质",
-      "category_l3": "地质工程师",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "金融"
-      ],
-      "majors": [
-        "矿业类",
-        "采矿工程"
-      ],
-      "graduation_requirement": "应届生",
-      "major_requirement": "地质、采矿、选矿相关专业，硕士研究生；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "矿床地质",
-        "采矿方法",
-        "选矿工艺",
-        "资源储量估算",
-        "资料整理",
-        "基础分析",
-        "矿山开发、建设、运营基本情况",
-        "Office办公软件",
-        "英语听、说、读、写",
-        "阅读英文技术报告和标准文件"
-      ],
-      "posted_at": "2026-12-16T16:00:00",
-      "first_seen_at": "2026-12-17T19:45:14.262866",
-      "last_seen_at": "2026-12-21T20:56:22.838487"
-    },
-    {
-      "id": 1213670,
-      "title": "质量控制员",
-      "company": "上海益诺思生物技术股份有限公司",
-      "brand": "上海益诺思生物技术",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1LlrrH4l0UwOlm4T53d8Xfg.png",
-      "company_tags": [
-        "soe",
-        "listed"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=231829418564126710",
-      "status": "open",
-      "cities": [
-        "南通"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "江苏",
-          "city": "南通"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "医疗健康",
-      "subcategory": "生物医药",
-      "category_l3": null,
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "医药/医疗"
-      ],
-      "majors": [
-        "化学",
-        "医学",
-        "药学"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "医学、化学、药学、生物学等相关专业，本科",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "GLP/GCP管理相关规定",
-        "本岗位的SOPs",
-        "生物分析相关SOPs要求",
-        "药学及生物分析相关知识",
-        "GLP培训",
-        "办公软件"
-      ],
-      "posted_at": "2026-12-16T16:00:00",
-      "first_seen_at": "2026-12-17T19:23:27.320753",
-      "last_seen_at": "2026-12-21T19:25:26.327494"
-    },
-    {
-      "id": 1213666,
-      "title": "财务管理",
-      "company": "霸州中电环保发电有限公司",
-      "brand": "霸州中电环保发电",
-      "company_logo_url": null,
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=231737569983857953",
-      "status": "open",
-      "cities": [
-        "廊坊"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "河北",
-          "city": "廊坊"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "人力/财务/行政",
-      "subcategory": "财务",
-      "category_l3": "出纳",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "能源",
-        "化工/材料"
-      ],
-      "majors": [],
-      "graduation_requirement": "应届生",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 7000,
-      "salary_max": 12000,
-      "skills": [],
-      "posted_at": "2026-12-16T16:00:00",
-      "first_seen_at": "2026-12-17T19:23:05.622562",
-      "last_seen_at": "2026-12-21T19:24:56.844609"
-    },
-    {
-      "id": 1213663,
-      "title": "运行岗位",
-      "company": "国能浚县生物发电有限公司",
-      "brand": "国能浚县生物发电",
-      "company_logo_url": null,
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=231800374887978857",
-      "status": "open",
-      "cities": [
-        "鹤壁"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "河南",
-          "city": "鹤壁"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "电气/自动化",
-      "category_l3": null,
-      "education_min": "college",
-      "years_min": null,
-      "years_max": null,
-      "industries": [],
-      "majors": [],
-      "graduation_requirement": "应届生",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-16T16:00:00",
-      "first_seen_at": "2026-12-17T19:23:05.622562",
-      "last_seen_at": "2026-12-21T19:24:56.844609"
-    },
-    {
-      "id": 1213662,
-      "title": "生产运行-信息技术类",
-      "company": "国能浚县生物发电有限公司",
-      "brand": "国能浚县生物发电",
-      "company_logo_url": null,
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=231801064985200636",
-      "status": "open",
-      "cities": [
-        "鹤壁"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "河南",
-          "city": "鹤壁"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "运维/技术支持",
-      "category_l3": "运维工程师",
-      "education_min": "college",
-      "years_min": null,
-      "years_max": null,
-      "industries": [],
-      "majors": [],
-      "graduation_requirement": "工作年限=应届生",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "生产信息系统维护"
-      ],
-      "posted_at": "2026-12-16T16:00:00",
-      "first_seen_at": "2026-12-17T19:23:05.622562",
-      "last_seen_at": "2026-12-21T19:24:56.844609"
-    },
-    {
-      "id": 1213659,
-      "title": "计算机、电子信息类岗位",
-      "company": "国家电投集团江西电力有限公司",
-      "brand": "国家电投集团江西电力",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1BJubV2SjR1X1oBbp4k5woa.png",
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=231834474311059475",
-      "status": "open",
-      "cities": [
-        "汕头"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "江西",
-          "city": ""
-        },
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "汕头"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "技术",
-      "subcategory": "运维/技术支持",
-      "category_l3": null,
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "能源",
-        "化工/材料"
-      ],
-      "majors": [
-        "电子信息类",
-        "计算机类"
-      ],
-      "graduation_requirement": "2027届毕业生",
-      "major_requirement": "学历要求本科及以上，计算机类,电子信息类相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [],
-      "posted_at": "2026-12-16T16:00:00",
-      "first_seen_at": "2026-12-17T19:23:05.622562",
-      "last_seen_at": "2026-12-21T19:24:56.844609"
-    },
-    {
-      "id": 1213658,
-      "title": "新能源运维岗(济南检修分公司)",
-      "company": "北京国能绿能科技有限公司",
-      "brand": "北京国能绿能科技",
-      "company_logo_url": null,
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=231704096485147927",
-      "status": "open",
-      "cities": [
-        "济南"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "山东",
-          "city": "济南"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "生产制造",
-      "subcategory": "能源/地质",
-      "category_l3": "风电/光伏运维工程师",
-      "education_min": "college",
-      "years_min": null,
-      "years_max": null,
-      "industries": [],
-      "majors": [
-        "机械类",
-        "能源动力类",
-        "电气类",
-        "自动化类"
-      ],
-      "graduation_requirement": "2027年度内取得大专毕业证及以上学历、学位证的国内普通高等院校统招毕业生；毕业两年内未与用人单位签订正式劳动合同，且未缴纳职工社会保险的高校毕业生；",
-      "major_requirement": "电气类、能源动力类、自动化类、机械类等相关专业",
-      "major_status": "required",
-      "overseas_students": false,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 4000,
-      "salary_max": 12000,
-      "skills": [
-        "风电、光伏、储能等新能源场站/设备的运行、维护原理",
-        "故障处理",
-        "安全管理知识",
-        "计算机",
-        "数据整理与分析能力"
-      ],
-      "posted_at": "2026-12-16T16:00:00",
-      "first_seen_at": "2026-12-17T19:23:05.622562",
-      "last_seen_at": "2026-12-21T19:24:56.844609"
-    },
-    {
-      "id": 1213656,
-      "title": "财务会计岗",
-      "company": "国电投（苏州）共享服务有限公司",
-      "brand": "国电投共享服务",
-      "company_logo_url": null,
-      "company_tags": [
-        "soe"
-      ],
-      "url": "https://www.iguopin.com/job/detail?id=231693681088791831",
-      "status": "open",
-      "cities": [
-        "苏州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "江苏",
-          "city": "苏州"
-        }
-      ],
-      "recruit_type": "campus",
-      "category": "人力/财务/行政",
-      "subcategory": "财务",
-      "category_l3": "总账会计",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "专业服务"
-      ],
-      "majors": [],
-      "graduation_requirement": "2027届境内普通高等学校应届毕业生或通过国家教育部学历学位认证的国(境)外院校留学生，且应取得毕业证书和学历学位证书；",
-      "major_requirement": "热爱本专业",
-      "major_status": "unknown",
-      "overseas_students": true,
-      "experience_level": "fresh",
-      "experience_requirement": "应届生",
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "英语CET六级",
-        "英语听说读写能力",
-        "office等办公软件",
-        "语言沟通能力",
-        "文字表达能力"
-      ],
-      "posted_at": "2026-12-16T16:00:00",
-      "first_seen_at": "2026-12-17T19:23:05.622562",
-      "last_seen_at": "2026-12-21T19:24:56.844609"
+      "last_seen_at": "2026-12-22T19:05:27.716726"
     }
   ]
 }
