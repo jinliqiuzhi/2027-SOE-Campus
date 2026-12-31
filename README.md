@@ -1,8 +1,8 @@
 # 2027 国企央企校招岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的央企、省市国企及国有控股企业官网校招岗位（兼顾 2026 春招补录与 2027 校招），共 **188** 个，每天自动更新。
+最近 30 天企业官网新发布的央企、省市国企及国有控股企业官网校招岗位（兼顾 2026 春招补录与 2027 校招），共 **129** 个，每天自动更新。
 
-最近更新：**2026-12-30**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2026-12-31**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>188</b> 条。前往 <b><a href="https://jinliqiuzhi.com/qiuzhao/2027/yangqi.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_special_soe">锦鲤求职 · 国企央企校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>129</b> 条。前往 <b><a href="https://jinliqiuzhi.com/qiuzhao/2027/yangqi.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_special_soe">锦鲤求职 · 国企央企校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/qiuzhao/2027/yangqi.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_special_soe">
@@ -30,20 +30,23 @@
 
 ## 目录
 
-- [技术](#技术)（51）
-- [人力/财务/行政](#人力财务行政)（47）
-- [生产制造](#生产制造)（34）
-- [金融](#金融)（12）
-- [房地产/建筑](#房地产建筑)（11）
-- [销售](#销售)（9）
-- [采购/贸易](#采购贸易)（7）
-- [供应链/物流](#供应链物流)（6）
-- [其他](#其他)（11）
+- [技术](#技术)（34）
+- [人力/财务/行政](#人力财务行政)（28）
+- [生产制造](#生产制造)（20）
+- [房地产/建筑](#房地产建筑)（14）
+- [金融](#金融)（9）
+- [销售](#销售)（8）
+- [采购/贸易](#采购贸易)（5）
+- [产品](#产品)（4）
+- [其他](#其他)（7）
 
 ## 技术
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **北京天顺长城液压科技** | **[研发工程师（液压、自动化、智能化方向）](https://jinliqiuzhi.com/jobs/1231480.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%8A%80%E6%9C%AF)** | 北京 | 2026-12-30 | — |
+| **纳克微束** | **[电子光学工程师(J11240)](https://jinliqiuzhi.com/jobs/1232300.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%8A%80%E6%9C%AF)** | 北京 | 2026-12-30 | — |
+| **东莞市振华新能源科技** | **[电气助理工程师](https://jinliqiuzhi.com/jobs/1231102.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%8A%80%E6%9C%AF)** | 东莞 | 2026-12-30 | — |
 | **中国核动力研究设计院** | **[核动力院（先进核能技术全重重点实验室）-先进核反应堆计算、分析及设计(J31339)](https://jinliqiuzhi.com/jobs/1230112.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%8A%80%E6%9C%AF)** | 成都 | 2026-12-29 | — |
 | ↳ | **[核动力院（先进核能技术全重重点实验室）-核能系统先进控制及数智化技术研究(J31341)](https://jinliqiuzhi.com/jobs/1230113.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%8A%80%E6%9C%AF)** | 成都 | 2026-12-29 | — |
 | **中国电信** | **[IT与技术研发类（25年春招）](https://jinliqiuzhi.com/jobs/1230535.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%8A%80%E6%9C%AF)** | 南通 | 2026-12-29 | — |
@@ -52,15 +55,16 @@
 | **海门分公司** | **[网络运营与支撑类（25年春招）](https://jinliqiuzhi.com/jobs/1229567.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%8A%80%E6%9C%AF)** | 南通 | 2026-12-29 | — |
 | **清华大学出版社** | **[软件工程师2026](https://jinliqiuzhi.com/jobs/1229427.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%8A%80%E6%9C%AF)** | 北京 | 2026-12-29 | — |
 | **中科环保** | **[博士后研究人员](https://jinliqiuzhi.com/jobs/1230969.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%8A%80%E6%9C%AF)** | 北京 | 2026-12-29 | — |
-| **中远海运科技** | **[AI 研发工程师（算法与智能体）交安校招](https://jinliqiuzhi.com/jobs/1229825.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%8A%80%E6%9C%AF)** | 上海 | 2026-12-29 | — |
+| **中远海运科技** | **[项目经理（供应链27年校招）](https://jinliqiuzhi.com/jobs/1231626.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%8A%80%E6%9C%AF)** | 广州 | 2026-12-29 | — |
+| ↳ | **[项目经理（供应链27年校招）](https://jinliqiuzhi.com/jobs/1231094.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%8A%80%E6%9C%AF)** | 广州 | 2026-12-29 | — |
+| ↳ | **[AI 研发工程师（算法与智能体）交安校招](https://jinliqiuzhi.com/jobs/1229825.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%8A%80%E6%9C%AF)** | 上海 | 2026-12-29 | — |
 | **云南锡铟实验室** | **[成果管理岗](https://jinliqiuzhi.com/jobs/1229647.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%8A%80%E6%9C%AF)** | 昆明 | 2026-12-29 | — |
 | ↳ | **[分析研发岗](https://jinliqiuzhi.com/jobs/1229646.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%8A%80%E6%9C%AF)** | 红河哈尼族彝族自治州、昆明 | 2026-12-29 | — |
 | **中建数字科技** | **[中建数科2027届开发工程师](https://jinliqiuzhi.com/jobs/1229446.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%8A%80%E6%9C%AF)** | 北京 | 2026-12-29 | — |
 | **北自所科技发展** | **[具身智能仿真工程师](https://jinliqiuzhi.com/jobs/1229288.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%8A%80%E6%9C%AF)** | 北京 | 2026-12-29 | — |
 | **中国能源建设集团浙江火电建设** | **[博士后（自动焊接机器人系统）](https://jinliqiuzhi.com/jobs/1229276.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%8A%80%E6%9C%AF)** | 杭州 | 2026-12-29 | — |
 | ↳ | **[博士后（计算机视觉）](https://jinliqiuzhi.com/jobs/1229275.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%8A%80%E6%9C%AF)** | 杭州 | 2026-12-29 | — |
-| **中远海运科技** | **[AI 研发工程师（算法与智能体）交安校招](https://jinliqiuzhi.com/jobs/1229243.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%8A%80%E6%9C%AF)** | 上海 | 2026-12-29 | — |
-| **中国能源建设集团浙江火电建设** | **[博士后（自动焊接机器人系统）](https://jinliqiuzhi.com/jobs/1229216.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%8A%80%E6%9C%AF)** | 杭州 | 2026-12-29 | — |
+| ↳ | **[博士后（自动焊接机器人系统）](https://jinliqiuzhi.com/jobs/1229216.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%8A%80%E6%9C%AF)** | 杭州 | 2026-12-29 | — |
 | **北自所科技发展** | **[具身智能仿真工程师](https://jinliqiuzhi.com/jobs/1229181.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%8A%80%E6%9C%AF)** | 北京 | 2026-12-29 | — |
 | **上海振华重工** | **[2027届校招研究总院实验室算法部署工程师（深度学习模型部署方向）(J49633)](https://jinliqiuzhi.com/jobs/1228130.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%8A%80%E6%9C%AF)** | 上海 | 2026-12-28 | — |
 | ↳ | **[2027届校招研究总院实验室算法部署工程师（深度学习模型部署方向）(J49632)](https://jinliqiuzhi.com/jobs/1228131.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%8A%80%E6%9C%AF)** | 上海 | 2026-12-28 | — |
@@ -74,32 +78,21 @@
 | ↳ | **[技术开发岗](https://jinliqiuzhi.com/jobs/1227750.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%8A%80%E6%9C%AF)** | 石家庄 | 2026-12-28 | — |
 | **长春一汽国际招标** | **[系统开发工程师](https://jinliqiuzhi.com/jobs/1228042.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%8A%80%E6%9C%AF)** | 长春 | 2026-12-28 | — |
 | **河钢股份** | **[信息分析](https://jinliqiuzhi.com/jobs/1228567.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%8A%80%E6%9C%AF)** | 北京 | 2026-12-28 | — |
-| **国家电投集团湖北电力** | **[计算机类岗位](https://jinliqiuzhi.com/jobs/1227706.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%8A%80%E6%9C%AF)** | — | 2026-12-28 | — |
-| **华润双鹤** | **[管培生（北京-AI 解决方案）](https://jinliqiuzhi.com/jobs/1227373.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%8A%80%E6%9C%AF)** | 北京 | 2026-12-28 | — |
-| **中远海运** | **[引擎开发工程师](https://jinliqiuzhi.com/jobs/1227324.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%8A%80%E6%9C%AF)** | 广州、深圳 | 2026-12-28 | — |
-| ↳ | **[AI算法工程师（气象导航方向）](https://jinliqiuzhi.com/jobs/1227323.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%8A%80%E6%9C%AF)** | 广州、深圳 | 2026-12-28 | — |
-| ↳ | **[电子海图制图算法工程师](https://jinliqiuzhi.com/jobs/1227322.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%8A%80%E6%9C%AF)** | 广州、深圳 | 2026-12-28 | — |
-| ↳ | **[嵌入式软件开发工程师](https://jinliqiuzhi.com/jobs/1227321.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%8A%80%E6%9C%AF)** | 广州、深圳 | 2026-12-28 | — |
-| **寰宇东方国际集装箱** | **[科创数转部数字化转型工程师](https://jinliqiuzhi.com/jobs/1227330.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%8A%80%E6%9C%AF)** | 宁波 | 2026-12-26 | — |
-| **北京建筑机械化研究院** | **[运动规划与控制岗](https://jinliqiuzhi.com/jobs/1225420.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%8A%80%E6%9C%AF)** | 北京 | 2026-12-25 | — |
-| **中兴微电子** | **[JW27049-数字IC开发工程师（AI内核工程师）](https://jinliqiuzhi.com/jobs/1226294.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%8A%80%E6%9C%AF)** | 成都、北京、深圳 | 2026-12-25 | — |
-| ↳ | **[JW27051-IC算法工程师（知识库/检索增强）](https://jinliqiuzhi.com/jobs/1226293.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%8A%80%E6%9C%AF)** | 成都、西安、深圳 | 2026-12-25 | — |
-| ↳ | **[JW27050-IC软件开发工程师（AI编译器）](https://jinliqiuzhi.com/jobs/1226292.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%8A%80%E6%9C%AF)** | 成都、北京、深圳 | 2026-12-25 | — |
-| **上海中远海运资讯科技** | **[开发工程师](https://jinliqiuzhi.com/jobs/1225401.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%8A%80%E6%9C%AF)** | 上海 | 2026-12-25 | — |
-| ↳ | **[系统工程师](https://jinliqiuzhi.com/jobs/1225400.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%8A%80%E6%9C%AF)** | 上海 | 2026-12-25 | — |
-| **东方国际集装箱** | **[数字化转型工程师](https://jinliqiuzhi.com/jobs/1225390.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%8A%80%E6%9C%AF)** | 锦州 | 2026-12-25 | — |
-| **凤台中电生物质发电** | **[信息技术岗](https://jinliqiuzhi.com/jobs/1225739.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%8A%80%E6%9C%AF)** | 淮南 | 2026-12-24 | — |
-| ↳ | **[信息技术岗](https://jinliqiuzhi.com/jobs/1225684.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%8A%80%E6%9C%AF)** | 淮南 | 2026-12-24 | — |
-| **北京环境特性研究所** | **[软件开发工程师](https://jinliqiuzhi.com/jobs/1223676.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%8A%80%E6%9C%AF)** | 北京 | 2026-12-24 | — |
-| **中国联通** | **[新一代移动通信方向博士后](https://jinliqiuzhi.com/jobs/1223947.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%8A%80%E6%9C%AF)** | 北京 | 2026-12-24 | — |
-| ↳ | **[新一代移动通信方向博士后](https://jinliqiuzhi.com/jobs/1223939.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%8A%80%E6%9C%AF)** | 北京 | 2026-12-24 | — |
-| ↳ | **[新一代移动通信方向博士后](https://jinliqiuzhi.com/jobs/1223897.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%8A%80%E6%9C%AF)** | 北京 | 2026-12-24 | — |
-| **东方通信** | **[算法工程师](https://jinliqiuzhi.com/jobs/1230984.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%8A%80%E6%9C%AF)** | 杭州 | 2026-12-24 | — |
 
 ## 人力/财务/行政
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **武汉武锅能源工程** | **[企业管理](https://jinliqiuzhi.com/jobs/1231538.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E4%BA%BA%E5%8A%9B%2F%E8%B4%A2%E5%8A%A1%2F%E8%A1%8C%E6%94%BF)** | 武汉 | 2026-12-30 | — |
+| **陕建股份** | **[法务专干](https://jinliqiuzhi.com/jobs/1232767.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E4%BA%BA%E5%8A%9B%2F%E8%B4%A2%E5%8A%A1%2F%E8%A1%8C%E6%94%BF)** | — | 2026-12-30 | — |
+| ↳ | **[财务出纳](https://jinliqiuzhi.com/jobs/1232768.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E4%BA%BA%E5%8A%9B%2F%E8%B4%A2%E5%8A%A1%2F%E8%A1%8C%E6%94%BF)** | — | 2026-12-30 | — |
+| **中国电子系统工程第二建设** | **[法务专员（海外业务）](https://jinliqiuzhi.com/jobs/1231101.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E4%BA%BA%E5%8A%9B%2F%E8%B4%A2%E5%8A%A1%2F%E8%A1%8C%E6%94%BF)** | 无锡 | 2026-12-30 | — |
+| **云南国际信托** | **[【部门专岗】人力资源部-人力岗](https://jinliqiuzhi.com/jobs/1232954.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E4%BA%BA%E5%8A%9B%2F%E8%B4%A2%E5%8A%A1%2F%E8%A1%8C%E6%94%BF)** | 昆明 | 2026-12-30 | — |
+| **中青博联整合营销顾问** | **[【2027校招】文员-北京](https://jinliqiuzhi.com/jobs/1231625.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E4%BA%BA%E5%8A%9B%2F%E8%B4%A2%E5%8A%A1%2F%E8%A1%8C%E6%94%BF)** | 北京 | 2026-12-30 | — |
+| ↳ | **[【2027校招】文员-北京](https://jinliqiuzhi.com/jobs/1231378.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E4%BA%BA%E5%8A%9B%2F%E8%B4%A2%E5%8A%A1%2F%E8%A1%8C%E6%94%BF)** | 北京 | 2026-12-30 | — |
+| **广州发展集团** | **[法律合规岗](https://jinliqiuzhi.com/jobs/1231103.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E4%BA%BA%E5%8A%9B%2F%E8%B4%A2%E5%8A%A1%2F%E8%A1%8C%E6%94%BF)** | 广州 | 2026-12-30 | — |
+| **格力电器** | **[2027届春招校园大使](https://jinliqiuzhi.com/jobs/1232399.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E4%BA%BA%E5%8A%9B%2F%E8%B4%A2%E5%8A%A1%2F%E8%A1%8C%E6%94%BF)** | — | 2026-12-30 | — |
+| **中远海运物流供应链有限公司西南分公司** | **[财务专员（数字化、大数据方向）](https://jinliqiuzhi.com/jobs/1231092.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E4%BA%BA%E5%8A%9B%2F%E8%B4%A2%E5%8A%A1%2F%E8%A1%8C%E6%94%BF)** | 重庆 | 2026-12-30 | — |
 | **越秀地产** | **[企业管理管培生](https://jinliqiuzhi.com/jobs/1229386.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E4%BA%BA%E5%8A%9B%2F%E8%B4%A2%E5%8A%A1%2F%E8%A1%8C%E6%94%BF)** | 广州 | 2026-12-29 | — |
 | **中国电信** | **[综合支撑类（25年春招）](https://jinliqiuzhi.com/jobs/1230536.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E4%BA%BA%E5%8A%9B%2F%E8%B4%A2%E5%8A%A1%2F%E8%A1%8C%E6%94%BF)** | 南通 | 2026-12-29 | — |
 | ↳ | **[综合支撑类（25年春招）](https://jinliqiuzhi.com/jobs/1229564.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E4%BA%BA%E5%8A%9B%2F%E8%B4%A2%E5%8A%A1%2F%E8%A1%8C%E6%94%BF)** | 南通 | 2026-12-29 | — |
@@ -118,43 +111,19 @@
 | ↳ | **[财务管理岗](https://jinliqiuzhi.com/jobs/1227381.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E4%BA%BA%E5%8A%9B%2F%E8%B4%A2%E5%8A%A1%2F%E8%A1%8C%E6%94%BF)** | 成都 | 2026-12-28 | — |
 | ↳ | **[财务管理岗](https://jinliqiuzhi.com/jobs/1227377.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E4%BA%BA%E5%8A%9B%2F%E8%B4%A2%E5%8A%A1%2F%E8%A1%8C%E6%94%BF)** | 成都 | 2026-12-28 | — |
 | **河钢股份** | **[资金融资与出纳](https://jinliqiuzhi.com/jobs/1228568.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E4%BA%BA%E5%8A%9B%2F%E8%B4%A2%E5%8A%A1%2F%E8%A1%8C%E6%94%BF)** | 北京 | 2026-12-28 | — |
-| **国家电投集团湖北电力** | **[法学类岗位](https://jinliqiuzhi.com/jobs/1227707.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E4%BA%BA%E5%8A%9B%2F%E8%B4%A2%E5%8A%A1%2F%E8%A1%8C%E6%94%BF)** | — | 2026-12-28 | — |
-| **北京天玛智控科技** | **[纪检专员](https://jinliqiuzhi.com/jobs/1227692.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E4%BA%BA%E5%8A%9B%2F%E8%B4%A2%E5%8A%A1%2F%E8%A1%8C%E6%94%BF)** | 北京 | 2026-12-28 | — |
-| **国家电投集团湖北电力** | **[法学类岗位](https://jinliqiuzhi.com/jobs/1227646.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E4%BA%BA%E5%8A%9B%2F%E8%B4%A2%E5%8A%A1%2F%E8%A1%8C%E6%94%BF)** | — | 2026-12-28 | — |
-| **上海中远海运集装箱运输** | **[财务分析与管理岗（2027）](https://jinliqiuzhi.com/jobs/1227325.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E4%BA%BA%E5%8A%9B%2F%E8%B4%A2%E5%8A%A1%2F%E8%A1%8C%E6%94%BF)** | 上海 | 2026-12-28 | — |
-| **中远海运物流供应链有限公司西南分公司** | **[法务与风险管理部-法风专员](https://jinliqiuzhi.com/jobs/1227319.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E4%BA%BA%E5%8A%9B%2F%E8%B4%A2%E5%8A%A1%2F%E8%A1%8C%E6%94%BF)** | 重庆 | 2026-12-28 | — |
-| **北京天玛智控科技** | **[纪检专员](https://jinliqiuzhi.com/jobs/1227316.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E4%BA%BA%E5%8A%9B%2F%E8%B4%A2%E5%8A%A1%2F%E8%A1%8C%E6%94%BF)** | 北京 | 2026-12-28 | — |
-| **芜湖发电** | **[财务管理](https://jinliqiuzhi.com/jobs/1227710.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E4%BA%BA%E5%8A%9B%2F%E8%B4%A2%E5%8A%A1%2F%E8%A1%8C%E6%94%BF)** | 芜湖 | 2026-12-27 | — |
-| ↳ | **[财务管理](https://jinliqiuzhi.com/jobs/1227649.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E4%BA%BA%E5%8A%9B%2F%E8%B4%A2%E5%8A%A1%2F%E8%A1%8C%E6%94%BF)** | 芜湖 | 2026-12-27 | — |
-| **北京天顺长城液压科技** | **[核算会计](https://jinliqiuzhi.com/jobs/1227670.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E4%BA%BA%E5%8A%9B%2F%E8%B4%A2%E5%8A%A1%2F%E8%A1%8C%E6%94%BF)** | 北京 | 2026-12-26 | — |
-| **招商船舶** | **[人力资源专员(J34669)](https://jinliqiuzhi.com/jobs/1226104.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E4%BA%BA%E5%8A%9B%2F%E8%B4%A2%E5%8A%A1%2F%E8%A1%8C%E6%94%BF)** | 扬州 | 2026-12-25 | — |
-| **北京建筑机械化研究院** | **[会计岗](https://jinliqiuzhi.com/jobs/1225419.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E4%BA%BA%E5%8A%9B%2F%E8%B4%A2%E5%8A%A1%2F%E8%A1%8C%E6%94%BF)** | 廊坊 | 2026-12-25 | — |
-| **国电投共享服务** | **[审计助理](https://jinliqiuzhi.com/jobs/1227704.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E4%BA%BA%E5%8A%9B%2F%E8%B4%A2%E5%8A%A1%2F%E8%A1%8C%E6%94%BF)** | 苏州 | 2026-12-25 | — |
-| ↳ | **[审计助理](https://jinliqiuzhi.com/jobs/1227643.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E4%BA%BA%E5%8A%9B%2F%E8%B4%A2%E5%8A%A1%2F%E8%A1%8C%E6%94%BF)** | 苏州 | 2026-12-25 | — |
-| **江西铜业集团** | **[综合统计](https://jinliqiuzhi.com/jobs/1226471.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E4%BA%BA%E5%8A%9B%2F%E8%B4%A2%E5%8A%A1%2F%E8%A1%8C%E6%94%BF)** | 南昌 | 2026-12-25 | — |
-| **江铜集团** | **[出纳](https://jinliqiuzhi.com/jobs/1226469.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E4%BA%BA%E5%8A%9B%2F%E8%B4%A2%E5%8A%A1%2F%E8%A1%8C%E6%94%BF)** | 南昌 | 2026-12-25 | — |
-| ↳ | **[会计](https://jinliqiuzhi.com/jobs/1226468.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E4%BA%BA%E5%8A%9B%2F%E8%B4%A2%E5%8A%A1%2F%E8%A1%8C%E6%94%BF)** | 南昌 | 2026-12-25 | — |
-| **国能浚县生物发电** | **[财务岗](https://jinliqiuzhi.com/jobs/1225738.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E4%BA%BA%E5%8A%9B%2F%E8%B4%A2%E5%8A%A1%2F%E8%A1%8C%E6%94%BF)** | 鹤壁 | 2026-12-25 | — |
-| ↳ | **[财务岗](https://jinliqiuzhi.com/jobs/1225683.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E4%BA%BA%E5%8A%9B%2F%E8%B4%A2%E5%8A%A1%2F%E8%A1%8C%E6%94%BF)** | 鹤壁 | 2026-12-25 | — |
-| **上海中远海运资讯科技** | **[人力资源岗](https://jinliqiuzhi.com/jobs/1225402.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E4%BA%BA%E5%8A%9B%2F%E8%B4%A2%E5%8A%A1%2F%E8%A1%8C%E6%94%BF)** | 上海 | 2026-12-25 | — |
-| ↳ | **[工会业务岗](https://jinliqiuzhi.com/jobs/1225399.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E4%BA%BA%E5%8A%9B%2F%E8%B4%A2%E5%8A%A1%2F%E8%A1%8C%E6%94%BF)** | 上海 | 2026-12-25 | — |
-| **厦门中远海运集装箱运输** | **[法务风控岗](https://jinliqiuzhi.com/jobs/1225386.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E4%BA%BA%E5%8A%9B%2F%E8%B4%A2%E5%8A%A1%2F%E8%A1%8C%E6%94%BF)** | 厦门 | 2026-12-25 | — |
-| ↳ | **[综合管理岗（党群工作/行政工作方向）](https://jinliqiuzhi.com/jobs/1225385.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E4%BA%BA%E5%8A%9B%2F%E8%B4%A2%E5%8A%A1%2F%E8%A1%8C%E6%94%BF)** | 厦门 | 2026-12-25 | — |
-| **凤台中电生物质发电** | **[财务岗](https://jinliqiuzhi.com/jobs/1225740.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E4%BA%BA%E5%8A%9B%2F%E8%B4%A2%E5%8A%A1%2F%E8%A1%8C%E6%94%BF)** | 淮南 | 2026-12-24 | — |
-| ↳ | **[财务岗](https://jinliqiuzhi.com/jobs/1225685.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E4%BA%BA%E5%8A%9B%2F%E8%B4%A2%E5%8A%A1%2F%E8%A1%8C%E6%94%BF)** | 淮南 | 2026-12-24 | — |
-| **国能蒙城生物发电** | **[财务管理岗位](https://jinliqiuzhi.com/jobs/1223952.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E4%BA%BA%E5%8A%9B%2F%E8%B4%A2%E5%8A%A1%2F%E8%A1%8C%E6%94%BF)** | 亳州 | 2026-12-24 | — |
-| ↳ | **[财务管理岗位](https://jinliqiuzhi.com/jobs/1223908.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E4%BA%BA%E5%8A%9B%2F%E8%B4%A2%E5%8A%A1%2F%E8%A1%8C%E6%94%BF)** | 亳州 | 2026-12-24 | — |
-| **易普力** | **[财务管理](https://jinliqiuzhi.com/jobs/1223921.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E4%BA%BA%E5%8A%9B%2F%E8%B4%A2%E5%8A%A1%2F%E8%A1%8C%E6%94%BF)** | 长沙 | 2026-12-24 | — |
-| ↳ | **[财务管理](https://jinliqiuzhi.com/jobs/1223695.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E4%BA%BA%E5%8A%9B%2F%E8%B4%A2%E5%8A%A1%2F%E8%A1%8C%E6%94%BF)** | 长沙 | 2026-12-24 | — |
-| ↳ | **[财务管理](https://jinliqiuzhi.com/jobs/1223636.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E4%BA%BA%E5%8A%9B%2F%E8%B4%A2%E5%8A%A1%2F%E8%A1%8C%E6%94%BF)** | 长沙 | 2026-12-24 | — |
 
 ## 生产制造
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
-| **中国电建** | **[系统工艺工程师(J10622)](https://jinliqiuzhi.com/jobs/1229545.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E7%94%9F%E4%BA%A7%E5%88%B6%E9%80%A0)** | 北京 | 2026-12-29 | — |
-| ↳ | **[系统工艺工程师(J10622)](https://jinliqiuzhi.com/jobs/1229459.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E7%94%9F%E4%BA%A7%E5%88%B6%E9%80%A0)** | 北京 | 2026-12-29 | — |
-| ↳ | **[电气工程师-南京(J10624)](https://jinliqiuzhi.com/jobs/1229547.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E7%94%9F%E4%BA%A7%E5%88%B6%E9%80%A0)** | 南京 | 2026-12-29 | — |
+| **武汉武锅能源工程** | **[焊接工艺员](https://jinliqiuzhi.com/jobs/1231543.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E7%94%9F%E4%BA%A7%E5%88%B6%E9%80%A0)** | 武汉 | 2026-12-30 | — |
+| ↳ | **[工程经理](https://jinliqiuzhi.com/jobs/1231545.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E7%94%9F%E4%BA%A7%E5%88%B6%E9%80%A0)** | 武汉 | 2026-12-30 | — |
+| ↳ | **[机械设计工程师](https://jinliqiuzhi.com/jobs/1231546.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E7%94%9F%E4%BA%A7%E5%88%B6%E9%80%A0)** | 武汉 | 2026-12-30 | — |
+| ↳ | **[锅炉设计](https://jinliqiuzhi.com/jobs/1231536.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E7%94%9F%E4%BA%A7%E5%88%B6%E9%80%A0)** | 武汉 | 2026-12-30 | — |
+| **上汽集团** | **[减振器开发工程师（2027届校招）](https://jinliqiuzhi.com/jobs/1232114.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E7%94%9F%E4%BA%A7%E5%88%B6%E9%80%A0)** | — | 2026-12-30 | — |
+| **华润三九** | **[生产管培生-设备方向](https://jinliqiuzhi.com/jobs/1231191.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E7%94%9F%E4%BA%A7%E5%88%B6%E9%80%A0)** | 深圳 | 2026-12-30 | — |
+| **中国电建** | **[物探工程师(J10574)](https://jinliqiuzhi.com/jobs/1231507.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E7%94%9F%E4%BA%A7%E5%88%B6%E9%80%A0)** | 北京 | 2026-12-29 | — |
+| ↳ | **[物探工程师(J10574)](https://jinliqiuzhi.com/jobs/1231417.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E7%94%9F%E4%BA%A7%E5%88%B6%E9%80%A0)** | 北京 | 2026-12-29 | — |
 | **泰和新材** | **[纺纱技术专员(J10966)](https://jinliqiuzhi.com/jobs/1230920.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E7%94%9F%E4%BA%A7%E5%88%B6%E9%80%A0)** | 烟台 | 2026-12-29 | — |
 | **中科环保** | **[电气助理工程师](https://jinliqiuzhi.com/jobs/1230970.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E7%94%9F%E4%BA%A7%E5%88%B6%E9%80%A0)** | 北京 | 2026-12-29 | — |
 | ↳ | **[热控助理工程师](https://jinliqiuzhi.com/jobs/1230971.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E7%94%9F%E4%BA%A7%E5%88%B6%E9%80%A0)** | 北京 | 2026-12-29 | — |
@@ -167,30 +136,31 @@
 | **国药控股** | **[质量管理员](https://jinliqiuzhi.com/jobs/1227719.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E7%94%9F%E4%BA%A7%E5%88%B6%E9%80%A0)** | 上海 | 2026-12-28 | — |
 | ↳ | **[质量管理员](https://jinliqiuzhi.com/jobs/1227664.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E7%94%9F%E4%BA%A7%E5%88%B6%E9%80%A0)** | 上海 | 2026-12-28 | — |
 | **安泰天龙钨钼科技** | **[测试工程师(J12423)](https://jinliqiuzhi.com/jobs/1228579.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E7%94%9F%E4%BA%A7%E5%88%B6%E9%80%A0)** | 北京 | 2026-12-28 | — |
-| **上海寰宇物流科技** | **[产品工程师（启东）](https://jinliqiuzhi.com/jobs/1227320.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E7%94%9F%E4%BA%A7%E5%88%B6%E9%80%A0)** | 南通 | 2026-12-28 | — |
-| **寰宇东方国际集装箱** | **[安全环保监管部安全环保管理岗](https://jinliqiuzhi.com/jobs/1227329.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E7%94%9F%E4%BA%A7%E5%88%B6%E9%80%A0)** | 宁波 | 2026-12-26 | — |
-| **华润双鹤** | **[生产管培生（上海-制剂工艺方向）](https://jinliqiuzhi.com/jobs/1226905.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E7%94%9F%E4%BA%A7%E5%88%B6%E9%80%A0)** | 上海 | 2026-12-26 | — |
-| ↳ | **[生产管培生（南京-智能制造方向）](https://jinliqiuzhi.com/jobs/1226904.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E7%94%9F%E4%BA%A7%E5%88%B6%E9%80%A0)** | 南京 | 2026-12-26 | — |
-| **北京建筑机械化研究院** | **[电气控制设计岗](https://jinliqiuzhi.com/jobs/1225421.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E7%94%9F%E4%BA%A7%E5%88%B6%E9%80%A0)** | 北京 | 2026-12-25 | — |
-| ↳ | **[机械设计岗](https://jinliqiuzhi.com/jobs/1225422.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E7%94%9F%E4%BA%A7%E5%88%B6%E9%80%A0)** | 廊坊 | 2026-12-25 | — |
-| ↳ | **[机械设计岗](https://jinliqiuzhi.com/jobs/1225423.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E7%94%9F%E4%BA%A7%E5%88%B6%E9%80%A0)** | 北京 | 2026-12-25 | — |
-| **广州发展能源物流集团** | **[检修储备](https://jinliqiuzhi.com/jobs/1225456.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E7%94%9F%E4%BA%A7%E5%88%B6%E9%80%A0)** | 广州 | 2026-12-25 | — |
-| **重庆红宇精密工业集团** | **[引信工程师](https://jinliqiuzhi.com/jobs/1226731.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E7%94%9F%E4%BA%A7%E5%88%B6%E9%80%A0)** | 重庆 | 2026-12-25 | — |
-| ↳ | **[引信工程师(J15614)](https://jinliqiuzhi.com/jobs/1225432.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E7%94%9F%E4%BA%A7%E5%88%B6%E9%80%A0)** | 重庆 | 2026-12-25 | — |
-| **中国能源建设集团广东火电工程** | **[电气设计岗](https://jinliqiuzhi.com/jobs/1225438.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E7%94%9F%E4%BA%A7%E5%88%B6%E9%80%A0)** | 广州 | 2026-12-25 | — |
-| **东方国际集装箱** | **[设备管理部机械工程师](https://jinliqiuzhi.com/jobs/1225396.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E7%94%9F%E4%BA%A7%E5%88%B6%E9%80%A0)** | 连云港 | 2026-12-25 | — |
-| **寰宇东方国际集装箱** | **[产品设计岗](https://jinliqiuzhi.com/jobs/1225395.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E7%94%9F%E4%BA%A7%E5%88%B6%E9%80%A0)** | 南通 | 2026-12-25 | — |
-| ↳ | **[生产管理岗](https://jinliqiuzhi.com/jobs/1225394.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E7%94%9F%E4%BA%A7%E5%88%B6%E9%80%A0)** | 南通 | 2026-12-25 | — |
-| **东方国际集装箱** | **[机械工程师](https://jinliqiuzhi.com/jobs/1225393.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E7%94%9F%E4%BA%A7%E5%88%B6%E9%80%A0)** | 锦州 | 2026-12-25 | — |
-| ↳ | **[研发工程师](https://jinliqiuzhi.com/jobs/1225392.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E7%94%9F%E4%BA%A7%E5%88%B6%E9%80%A0)** | 锦州 | 2026-12-25 | — |
-| **上海港机重工** | **[2027届校招港机重工智能制造岗(J49606)](https://jinliqiuzhi.com/jobs/1224554.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E7%94%9F%E4%BA%A7%E5%88%B6%E9%80%A0)** | 上海 | 2026-12-24 | — |
-| **中国核工业第五建设** | **[中核五公司-27届秋招-焊接技术(J31775)](https://jinliqiuzhi.com/jobs/1224655.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E7%94%9F%E4%BA%A7%E5%88%B6%E9%80%A0)** | — | 2026-12-24 | — |
-| **ICRD上海集成电路研发中心** | **[MASK工艺工程师（2027届校招）](https://jinliqiuzhi.com/jobs/1224115.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E7%94%9F%E4%BA%A7%E5%88%B6%E9%80%A0)** | — | 2026-12-24 | — |
+
+## 房地产/建筑
+
+| 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
+|---|---|---|---|---|
+| **陕建股份** | **[专业工程师](https://jinliqiuzhi.com/jobs/1232765.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%88%BF%E5%9C%B0%E4%BA%A7%2F%E5%BB%BA%E7%AD%91)** | — | 2026-12-30 | — |
+| ↳ | **[预算员](https://jinliqiuzhi.com/jobs/1232766.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%88%BF%E5%9C%B0%E4%BA%A7%2F%E5%BB%BA%E7%AD%91)** | — | 2026-12-30 | — |
+| **招商局交通科技** | **[道路中心技术研发博士专招岗(J34699)](https://jinliqiuzhi.com/jobs/1231982.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%88%BF%E5%9C%B0%E4%BA%A7%2F%E5%BB%BA%E7%AD%91)** | 重庆 | 2026-12-30 | — |
+| ↳ | **[道路中心技术研发岗(J34698)](https://jinliqiuzhi.com/jobs/1231983.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%88%BF%E5%9C%B0%E4%BA%A7%2F%E5%BB%BA%E7%AD%91)** | 重庆 | 2026-12-30 | — |
+| **中国电建** | **[水工监测工程师(J10573)](https://jinliqiuzhi.com/jobs/1231506.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%88%BF%E5%9C%B0%E4%BA%A7%2F%E5%BB%BA%E7%AD%91)** | 北京 | 2026-12-29 | — |
+| ↳ | **[水工监测工程师(J10573)](https://jinliqiuzhi.com/jobs/1231416.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%88%BF%E5%9C%B0%E4%BA%A7%2F%E5%BB%BA%E7%AD%91)** | 北京 | 2026-12-29 | — |
+| ↳ | **[岩土试验工程师(J10575)](https://jinliqiuzhi.com/jobs/1231508.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%88%BF%E5%9C%B0%E4%BA%A7%2F%E5%BB%BA%E7%AD%91)** | 北京 | 2026-12-29 | — |
+| **越秀地产** | **[战略投资管培生](https://jinliqiuzhi.com/jobs/1229385.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%88%BF%E5%9C%B0%E4%BA%A7%2F%E5%BB%BA%E7%AD%91)** | 广州 | 2026-12-29 | — |
+| **国家电投集团湖北电力** | **[管理科学与工程类岗位](https://jinliqiuzhi.com/jobs/1227705.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%88%BF%E5%9C%B0%E4%BA%A7%2F%E5%BB%BA%E7%AD%91)** | — | 2026-12-28 | — |
+| ↳ | **[管理科学与工程类岗位](https://jinliqiuzhi.com/jobs/1227644.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%88%BF%E5%9C%B0%E4%BA%A7%2F%E5%BB%BA%E7%AD%91)** | — | 2026-12-28 | — |
+| **中建六局第四建设** | **[技术工程师](https://jinliqiuzhi.com/jobs/1227617.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%88%BF%E5%9C%B0%E4%BA%A7%2F%E5%BB%BA%E7%AD%91)** | 广州 | 2026-12-28 | — |
+| ↳ | **[技术工程师](https://jinliqiuzhi.com/jobs/1227335.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%88%BF%E5%9C%B0%E4%BA%A7%2F%E5%BB%BA%E7%AD%91)** | — | 2026-12-28 | — |
+| ↳ | **[商务工程师](https://jinliqiuzhi.com/jobs/1227618.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%88%BF%E5%9C%B0%E4%BA%A7%2F%E5%BB%BA%E7%AD%91)** | — | 2026-12-28 | — |
+| ↳ | **[商务工程师](https://jinliqiuzhi.com/jobs/1227336.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%88%BF%E5%9C%B0%E4%BA%A7%2F%E5%BB%BA%E7%AD%91)** | — | 2026-12-28 | — |
 
 ## 金融
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **国任保险** | **[2027校招-总公司-诉责险核保岗](https://jinliqiuzhi.com/jobs/1232770.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E9%87%91%E8%9E%8D)** | 深圳 | 2026-12-30 | — |
 | **浙江三狮南方新材料** | **[风控管培生](https://jinliqiuzhi.com/jobs/1229636.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E9%87%91%E8%9E%8D)** | — | 2026-12-29 | — |
 | ↳ | **[风控管培生](https://jinliqiuzhi.com/jobs/1229246.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E9%87%91%E8%9E%8D)** | — | 2026-12-29 | — |
 | **产险山东分公司** | **[山东淄博-农险团队专员（2027）](https://jinliqiuzhi.com/jobs/1227700.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E9%87%91%E8%9E%8D)** | 淄博 | 2026-12-28 | — |
@@ -199,40 +169,19 @@
 | **南山控股** | **[证券事务管培生(J34681)](https://jinliqiuzhi.com/jobs/1228343.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E9%87%91%E8%9E%8D)** | 深圳 | 2026-12-28 | — |
 | **国信证券** | **[量化策略研发岗(J14118)](https://jinliqiuzhi.com/jobs/1228871.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E9%87%91%E8%9E%8D)** | 深圳 | 2026-12-28 | — |
 | **河钢股份** | **[市场研究分析与衍生品交易](https://jinliqiuzhi.com/jobs/1228566.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E9%87%91%E8%9E%8D)** | 北京 | 2026-12-28 | — |
-| **兴业银行** | **[运营支持类-2027校园招聘](https://jinliqiuzhi.com/jobs/1226129.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E9%87%91%E8%9E%8D)** | 济南 | 2026-12-25 | — |
-| **人保寿险甘肃分公司** | **[人保寿险-甘肃分公司-综合类-基础管理岗-2027届校招（陇南）(J81184)](https://jinliqiuzhi.com/jobs/1225075.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E9%87%91%E8%9E%8D)** | 陇南 | 2026-12-24 | — |
-| **中国人保** | **[人保寿险-甘肃分公司-综合类-基础管理岗-2027届校招（天水）(J81183)](https://jinliqiuzhi.com/jobs/1225076.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E9%87%91%E8%9E%8D)** | 天水 | 2026-12-24 | — |
-| **人保寿险甘肃分公司** | **[人保寿险-甘肃分公司-综合类-基础管理岗-2027届校招（兰州）(J81182)](https://jinliqiuzhi.com/jobs/1225077.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E9%87%91%E8%9E%8D)** | 兰州 | 2026-12-24 | — |
-
-## 房地产/建筑
-
-| 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
-|---|---|---|---|---|
-| **越秀地产** | **[战略投资管培生](https://jinliqiuzhi.com/jobs/1229385.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%88%BF%E5%9C%B0%E4%BA%A7%2F%E5%BB%BA%E7%AD%91)** | 广州 | 2026-12-29 | — |
-| **中国电建** | **[地下洞库结构工程师/岩土工程师(J10623)](https://jinliqiuzhi.com/jobs/1229546.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%88%BF%E5%9C%B0%E4%BA%A7%2F%E5%BB%BA%E7%AD%91)** | 北京 | 2026-12-29 | — |
-| ↳ | **[地下洞库结构工程师/岩土工程师(J10623)](https://jinliqiuzhi.com/jobs/1229461.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%88%BF%E5%9C%B0%E4%BA%A7%2F%E5%BB%BA%E7%AD%91)** | 北京 | 2026-12-29 | — |
-| **国家电投集团湖北电力** | **[管理科学与工程类岗位](https://jinliqiuzhi.com/jobs/1227705.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%88%BF%E5%9C%B0%E4%BA%A7%2F%E5%BB%BA%E7%AD%91)** | — | 2026-12-28 | — |
-| ↳ | **[管理科学与工程类岗位](https://jinliqiuzhi.com/jobs/1227644.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%88%BF%E5%9C%B0%E4%BA%A7%2F%E5%BB%BA%E7%AD%91)** | — | 2026-12-28 | — |
-| **中建六局第四建设** | **[技术工程师](https://jinliqiuzhi.com/jobs/1227617.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%88%BF%E5%9C%B0%E4%BA%A7%2F%E5%BB%BA%E7%AD%91)** | 广州 | 2026-12-28 | — |
-| ↳ | **[技术工程师](https://jinliqiuzhi.com/jobs/1227335.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%88%BF%E5%9C%B0%E4%BA%A7%2F%E5%BB%BA%E7%AD%91)** | — | 2026-12-28 | — |
-| ↳ | **[商务工程师](https://jinliqiuzhi.com/jobs/1227618.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%88%BF%E5%9C%B0%E4%BA%A7%2F%E5%BB%BA%E7%AD%91)** | — | 2026-12-28 | — |
-| ↳ | **[商务工程师](https://jinliqiuzhi.com/jobs/1227336.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%88%BF%E5%9C%B0%E4%BA%A7%2F%E5%BB%BA%E7%AD%91)** | — | 2026-12-28 | — |
-| **中国能源建设集团广东火电工程** | **[电气设计岗](https://jinliqiuzhi.com/jobs/1225361.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%88%BF%E5%9C%B0%E4%BA%A7%2F%E5%BB%BA%E7%AD%91)** | 广州 | 2026-12-25 | — |
-| **中国核工业第五建设** | **[中核五公司-27届秋招-质量管理(J31774)](https://jinliqiuzhi.com/jobs/1224657.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%88%BF%E5%9C%B0%E4%BA%A7%2F%E5%BB%BA%E7%AD%91)** | — | 2026-12-24 | — |
 
 ## 销售
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
+| **光迅科技** | **[大客户销售工程师（国内）](https://jinliqiuzhi.com/jobs/1232439.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E9%94%80%E5%94%AE)** | — | 2026-12-30 | — |
+| ↳ | **[大客户销售工程师（国际）](https://jinliqiuzhi.com/jobs/1232438.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E9%94%80%E5%94%AE)** | — | 2026-12-30 | — |
+| **青岛中远海运物流** | **[济南分公司货运部营销专员](https://jinliqiuzhi.com/jobs/1231093.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E9%94%80%E5%94%AE)** | 济南 | 2026-12-30 | — |
 | **浙江三狮南方新材料** | **[市场营销管培生（27届本科及以上）(J10990)](https://jinliqiuzhi.com/jobs/1229633.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E9%94%80%E5%94%AE)** | 上海 | 2026-12-29 | — |
 | ↳ | **[市场营销管培生（27届本科及以上）(J10990)](https://jinliqiuzhi.com/jobs/1229245.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E9%94%80%E5%94%AE)** | 上海 | 2026-12-29 | — |
 | **中国中材海外科技发展** | **[国际市场助理（津巴布韦）](https://jinliqiuzhi.com/jobs/1229244.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E9%94%80%E5%94%AE)** | — | 2026-12-29 | — |
 | **中国船舶燃料** | **[燃油业务开发-上海](https://jinliqiuzhi.com/jobs/1229242.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E9%94%80%E5%94%AE)** | 上海 | 2026-12-29 | — |
 | **太保财险** | **[山东潍坊-协同专员(交叉销售)（2027）](https://jinliqiuzhi.com/jobs/1227701.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E9%94%80%E5%94%AE)** | 潍坊 | 2026-12-28 | — |
-| **中国航空技术北京** | **[法语-市场开发](https://jinliqiuzhi.com/jobs/1227254.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E9%94%80%E5%94%AE)** | 北京 | 2026-12-28 | — |
-| ↳ | **[葡萄牙语-市场开发](https://jinliqiuzhi.com/jobs/1227253.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E9%94%80%E5%94%AE)** | 北京 | 2026-12-28 | — |
-| **兴业银行** | **[市场营销类-2027校园招聘](https://jinliqiuzhi.com/jobs/1226130.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E9%94%80%E5%94%AE)** | 济南 | 2026-12-25 | — |
-| **东方国际集装箱** | **[销售管理岗](https://jinliqiuzhi.com/jobs/1225391.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E9%94%80%E5%94%AE)** | 锦州 | 2026-12-25 | — |
 
 ## 采购/贸易
 
@@ -243,35 +192,27 @@
 | **中国电子系统工程第二建设** | **[采购专员（机电工程）](https://jinliqiuzhi.com/jobs/1227338.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E9%87%87%E8%B4%AD%2F%E8%B4%B8%E6%98%93)** | 无锡 | 2026-12-28 | — |
 | **河钢股份** | **[合同签订及执行](https://jinliqiuzhi.com/jobs/1228565.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E9%87%87%E8%B4%AD%2F%E8%B4%B8%E6%98%93)** | 北京 | 2026-12-28 | — |
 | ↳ | **[大宗商品贸易中台](https://jinliqiuzhi.com/jobs/1228562.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E9%87%87%E8%B4%AD%2F%E8%B4%B8%E6%98%93)** | 北京 | 2026-12-28 | — |
-| **寰宇东方国际集装箱** | **[综合管理部采购管理岗](https://jinliqiuzhi.com/jobs/1227328.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E9%87%87%E8%B4%AD%2F%E8%B4%B8%E6%98%93)** | 宁波 | 2026-12-26 | — |
-| **广州发展能源物流集团** | **[海外业务员（大宗贸易）](https://jinliqiuzhi.com/jobs/1225458.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E9%87%87%E8%B4%AD%2F%E8%B4%B8%E6%98%93)** | 广州 | 2026-12-25 | — |
 
-## 供应链/物流
+## 产品
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
-| **中国外运** | **[外运物流-华南区域-深圳公司-单证高级专员(J34672)](https://jinliqiuzhi.com/jobs/1226745.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E4%BE%9B%E5%BA%94%E9%93%BE%2F%E7%89%A9%E6%B5%81)** | 深圳 | 2026-12-25 | — |
-| ↳ | **[外运物流-华南区域-深圳公司-单证高级专员(J34671)](https://jinliqiuzhi.com/jobs/1226746.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E4%BE%9B%E5%BA%94%E9%93%BE%2F%E7%89%A9%E6%B5%81)** | 深圳 | 2026-12-25 | — |
-| ↳ | **[外运物流-华南区域-深圳公司-运输调度高级专员(J34670)](https://jinliqiuzhi.com/jobs/1226747.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E4%BE%9B%E5%BA%94%E9%93%BE%2F%E7%89%A9%E6%B5%81)** | 深圳、惠州 | 2026-12-25 | — |
-| **江西铜业集团** | **[仓储管理](https://jinliqiuzhi.com/jobs/1226470.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E4%BE%9B%E5%BA%94%E9%93%BE%2F%E7%89%A9%E6%B5%81)** | 南昌 | 2026-12-25 | — |
-| **上海泛亚航运** | **[智能航运岗](https://jinliqiuzhi.com/jobs/1225388.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E4%BE%9B%E5%BA%94%E9%93%BE%2F%E7%89%A9%E6%B5%81)** | 天津、深圳 | 2026-12-25 | — |
-| **厦门中远海运集装箱运输** | **[供应链管理岗（含福建省内网点）](https://jinliqiuzhi.com/jobs/1225383.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E4%BE%9B%E5%BA%94%E9%93%BE%2F%E7%89%A9%E6%B5%81)** | — | 2026-12-25 | — |
+| **中远海运科技** | **[产品经理（供应链27年校招）](https://jinliqiuzhi.com/jobs/1231627.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E4%BA%A7%E5%93%81)** | 广州 | 2026-12-29 | — |
+| ↳ | **[产品经理（供应链27年校招）](https://jinliqiuzhi.com/jobs/1231095.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E4%BA%A7%E5%93%81)** | 广州 | 2026-12-29 | — |
+| **华润双鹤药业** | **[管培生（北京-AI 解决方案）](https://jinliqiuzhi.com/jobs/1229268.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E4%BA%A7%E5%93%81)** | 北京 | 2026-12-29 | — |
+| **长春一汽国际招标** | **[产品设计工程师（生态产品方向）](https://jinliqiuzhi.com/jobs/1230505.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E4%BA%A7%E5%93%81)** | 长春 | 2026-12-28 | — |
 
 ## 其他
 
 | 公司 | 岗位（点击投递） | 城市 | 发布日 | 截止 |
 |---|---|---|---|---|
-| **湖北航天工业学校** | **[翻译兼项目管理岗（法语）](https://jinliqiuzhi.com/jobs/1227344.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E5%92%A8%E8%AF%A2%2F%E7%BF%BB%E8%AF%91%2F%E6%B3%95%E5%BE%8B)** | 武汉 | 2026-12-28 | — |
-| **中理检验** | **[认证服务部技术岗](https://jinliqiuzhi.com/jobs/1225662.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E5%92%A8%E8%AF%A2%2F%E7%BF%BB%E8%AF%91%2F%E6%B3%95%E5%BE%8B)** | 北京 | 2026-12-25 | — |
-| ↳ | **[认证服务部技术岗](https://jinliqiuzhi.com/jobs/1225403.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E5%92%A8%E8%AF%A2%2F%E7%BF%BB%E8%AF%91%2F%E6%B3%95%E5%BE%8B)** | 北京 | 2026-12-25 | — |
-| **华润双鹤药业** | **[管培生（北京-AI 解决方案）](https://jinliqiuzhi.com/jobs/1229268.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E4%BA%A7%E5%93%81)** | 北京 | 2026-12-29 | — |
-| **长春一汽国际招标** | **[产品设计工程师（生态产品方向）](https://jinliqiuzhi.com/jobs/1230505.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E4%BA%A7%E5%93%81)** | 长春 | 2026-12-28 | — |
-| **人保寿险湖南分公司益阳中心支公司** | **[人保寿险-湖南分公司-益阳中心支公司-客户服务中心客户服务岗（柜面）-2027届校招(J81199)](https://jinliqiuzhi.com/jobs/1228950.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E5%AE%A2%E6%9C%8D%2F%E8%BF%90%E8%90%A5)** | 益阳 | 2026-12-28 | — |
-| **厦门中远海运集装箱运输** | **[客服单证操作岗（含福建省内网点）](https://jinliqiuzhi.com/jobs/1225384.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E5%AE%A2%E6%9C%8D%2F%E8%BF%90%E8%90%A5)** | — | 2026-12-25 | — |
-| **山东电力工程咨询院** | **[工业设计岗](https://jinliqiuzhi.com/jobs/1227708.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E8%AE%BE%E8%AE%A1)** | 济南 | 2026-12-28 | — |
-| ↳ | **[工业设计岗](https://jinliqiuzhi.com/jobs/1227647.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E8%AE%BE%E8%AE%A1)** | 济南 | 2026-12-28 | — |
+| **Zijin Mining** | **[在华留学生专项 Zijin Mining International Student Talent Program](https://jinliqiuzhi.com/jobs/1232699.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E5%85%B6%E4%BB%96)** | — | 2026-12-30 | — |
+| **烟台中远海运物流供应链** | **[运营操作岗](https://jinliqiuzhi.com/jobs/1231096.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E4%BE%9B%E5%BA%94%E9%93%BE%2F%E7%89%A9%E6%B5%81)** | 烟台 | 2026-12-30 | — |
+| **青岛中远海运物流** | **[多式联运部操作](https://jinliqiuzhi.com/jobs/1231091.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E4%BE%9B%E5%BA%94%E9%93%BE%2F%E7%89%A9%E6%B5%81)** | 西安 | 2026-12-30 | — |
+| ↳ | **[工程物流部单证操作](https://jinliqiuzhi.com/jobs/1231090.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E4%BE%9B%E5%BA%94%E9%93%BE%2F%E7%89%A9%E6%B5%81)** | 西安 | 2026-12-30 | — |
+| **广州地铁集团** | **[驻哥伦比亚项目专员](https://jinliqiuzhi.com/jobs/1232769.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E5%92%A8%E8%AF%A2%2F%E7%BF%BB%E8%AF%91%2F%E6%B3%95%E5%BE%8B)** | — | 2026-12-30 | — |
 | **越秀地产** | **[运营管培生](https://jinliqiuzhi.com/jobs/1229387.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E5%8C%BB%E7%96%97%E5%81%A5%E5%BA%B7)** | 广州 | 2026-12-29 | — |
-| **人保寿险甘肃省分公司** | **[人保寿险-甘肃分公司-综合类-队伍培训岗-2027届校招（省分本部）(J81180)](https://jinliqiuzhi.com/jobs/1225078.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%95%99%E8%82%B2%E5%9F%B9%E8%AE%AD)** | 兰州 | 2026-12-24 | — |
+| **人保寿险湖南分公司益阳中心支公司** | **[人保寿险-湖南分公司-益阳中心支公司-客户服务中心客户服务岗（柜面）-2027届校招(J81199)](https://jinliqiuzhi.com/jobs/1228950.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E5%AE%A2%E6%9C%8D%2F%E8%BF%90%E8%90%A5)** | 益阳 | 2026-12-28 | — |
 
 ## 按方向看（锦鲤求职全职类岗位矩阵）
 
