@@ -1,8 +1,8 @@
 # 2027 国企央企校招岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的央企、省市国企及国有控股企业官网校招岗位（兼顾 2026 春招补录与 2027 校招），共 **158** 个，每天自动更新。
+最近 30 天企业官网新发布的央企、省市国企及国有控股企业官网校招岗位（兼顾 2026 春招补录与 2027 校招），共 **151** 个，每天自动更新。
 
-最近更新：**2027-01-01**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2027-01-02**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>158</b> 条。前往 <b><a href="https://jinliqiuzhi.com/qiuzhao/2027/yangqi.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_special_soe">锦鲤求职 · 国企央企校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>151</b> 条。前往 <b><a href="https://jinliqiuzhi.com/qiuzhao/2027/yangqi.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_special_soe">锦鲤求职 · 国企央企校招全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/qiuzhao/2027/yangqi.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_special_soe">
@@ -30,9 +30,9 @@
 
 ## 目录
 
-- [生产制造](#生产制造)（71）
+- [生产制造](#生产制造)（69）
 - [人力/财务/行政](#人力财务行政)（24）
-- [技术](#技术)（22）
+- [技术](#技术)（17）
 - [房地产/建筑](#房地产建筑)（10）
 - [供应链/物流](#供应链物流)（6）
 - [销售](#销售)（5）
@@ -83,7 +83,6 @@
 | **国家电投集团内蒙古白音华煤电有限公司赤峰新城热电分公司** | **[运行分场集控巡检员（一线生产岗位）](https://jinliqiuzhi.com/jobs/1233380.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E7%94%9F%E4%BA%A7%E5%88%B6%E9%80%A0)** | 赤峰 | 2026-12-31 | — |
 | **内蒙古霍煤鸿骏铝电有限责任公司扎哈淖尔分公司** | **[电解工（一线生产岗位）](https://jinliqiuzhi.com/jobs/1233372.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E7%94%9F%E4%BA%A7%E5%88%B6%E9%80%A0)** | 通辽 | 2026-12-31 | — |
 | ↳ | **[生产岗位](https://jinliqiuzhi.com/jobs/1233371.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E7%94%9F%E4%BA%A7%E5%88%B6%E9%80%A0)** | 通辽 | 2026-12-31 | — |
-| **中电投蒙东能源集团有限责任公司通辽盛发热电分公司** | **[集控运行值班员（一线生产岗位）](https://jinliqiuzhi.com/jobs/1233366.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E7%94%9F%E4%BA%A7%E5%88%B6%E9%80%A0)** | 通辽 | 2026-12-31 | — |
 | **国家电投集团内蒙古白音华煤电有限公司铝电分公司自备电厂** | **[维检工（一线生产岗位）](https://jinliqiuzhi.com/jobs/1233364.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E7%94%9F%E4%BA%A7%E5%88%B6%E9%80%A0)** | 锡林郭勒 | 2026-12-31 | — |
 | ↳ | **[集控值班员（一线生产岗位）](https://jinliqiuzhi.com/jobs/1233363.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E7%94%9F%E4%BA%A7%E5%88%B6%E9%80%A0)** | 锡林郭勒 | 2026-12-31 | — |
 | **中电投锦州港口** | **[港口设备操作司机（一线生产岗位）](https://jinliqiuzhi.com/jobs/1233362.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E7%94%9F%E4%BA%A7%E5%88%B6%E9%80%A0)** | 锦州 | 2026-12-31 | — |
@@ -101,7 +100,6 @@
 | **国家电投集团内蒙古白音华煤电有限公司赤峰新城热电分公司** | **[运行分场集控巡检员（一线生产岗位）](https://jinliqiuzhi.com/jobs/1233277.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E7%94%9F%E4%BA%A7%E5%88%B6%E9%80%A0)** | 赤峰 | 2026-12-31 | — |
 | **内蒙古霍煤鸿骏铝电有限责任公司扎哈淖尔分公司** | **[电解工（一线生产岗位）](https://jinliqiuzhi.com/jobs/1233268.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E7%94%9F%E4%BA%A7%E5%88%B6%E9%80%A0)** | 通辽 | 2026-12-31 | — |
 | ↳ | **[生产岗位](https://jinliqiuzhi.com/jobs/1233267.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E7%94%9F%E4%BA%A7%E5%88%B6%E9%80%A0)** | 通辽 | 2026-12-31 | — |
-| **中电投蒙东能源集团有限责任公司通辽盛发热电分公司** | **[集控运行值班员（一线生产岗位）](https://jinliqiuzhi.com/jobs/1233261.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E7%94%9F%E4%BA%A7%E5%88%B6%E9%80%A0)** | 通辽 | 2026-12-31 | — |
 | **国家电投集团内蒙古白音华煤电有限公司铝电分公司自备电厂** | **[维检工（一线生产岗位）](https://jinliqiuzhi.com/jobs/1233259.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E7%94%9F%E4%BA%A7%E5%88%B6%E9%80%A0)** | 锡林郭勒 | 2026-12-31 | — |
 | ↳ | **[集控值班员（一线生产岗位）](https://jinliqiuzhi.com/jobs/1233258.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E7%94%9F%E4%BA%A7%E5%88%B6%E9%80%A0)** | 锡林郭勒 | 2026-12-31 | — |
 | **中电投锦州港口** | **[港口设备操作司机（一线生产岗位）](https://jinliqiuzhi.com/jobs/1233257.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E7%94%9F%E4%BA%A7%E5%88%B6%E9%80%A0)** | 锦州 | 2026-12-31 | — |
@@ -157,11 +155,6 @@
 | **内蒙古霍煤鸿骏铝电** | **[数智化运维工（一线生产岗位）](https://jinliqiuzhi.com/jobs/1233400.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%8A%80%E6%9C%AF)** | 通辽 | 2026-12-31 | — |
 | **内蒙古电投能源股份有限公司北露天煤矿** | **[数智化运维工（一线生产岗位）](https://jinliqiuzhi.com/jobs/1233391.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%8A%80%E6%9C%AF)** | 通辽 | 2026-12-31 | — |
 | **扎鲁特旗扎哈淖尔煤业** | **[边坡监测设备运维工（一线生产岗位）](https://jinliqiuzhi.com/jobs/1233356.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%8A%80%E6%9C%AF)** | 通辽 | 2026-12-31 | — |
-| **中国东方电气集团** | **[项目管理](https://jinliqiuzhi.com/jobs/1233134.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%8A%80%E6%9C%AF)** | 成都 | 2026-12-31 | — |
-| ↳ | **[项目管理](https://jinliqiuzhi.com/jobs/1233112.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%8A%80%E6%9C%AF)** | 成都 | 2026-12-31 | — |
-| ↳ | **[项目管理](https://jinliqiuzhi.com/jobs/1233111.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%8A%80%E6%9C%AF)** | 成都 | 2026-12-31 | — |
-| ↳ | **[项目管理](https://jinliqiuzhi.com/jobs/1233110.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%8A%80%E6%9C%AF)** | 成都 | 2026-12-31 | — |
-| ↳ | **[项目管理](https://jinliqiuzhi.com/jobs/1233075.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%8A%80%E6%9C%AF)** | 成都 | 2026-12-31 | — |
 | **北京天顺长城液压科技** | **[研发工程师（液压、自动化、智能化方向）](https://jinliqiuzhi.com/jobs/1231480.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%8A%80%E6%9C%AF)** | 北京 | 2026-12-30 | — |
 | **纳克微束** | **[电子光学工程师(J11240)](https://jinliqiuzhi.com/jobs/1232300.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%8A%80%E6%9C%AF)** | 北京 | 2026-12-30 | — |
 | **东莞市振华新能源科技** | **[电气助理工程师](https://jinliqiuzhi.com/jobs/1231102.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_special_soe&utm_content=%E6%8A%80%E6%9C%AF)** | 东莞 | 2026-12-30 | — |
